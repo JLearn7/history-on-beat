@@ -1,24 +1,6 @@
 {
   "videos": [
     {
-      "slug": "ada-blackjack",
-      "story": "Ada Blackjack",
-      "song": "Versatile",
-      "src": "videos/ada-blackjack.mp4?v=b048b82b3928",
-      "poster": "videos/ada-blackjack.jpg?v=b048b82b3928",
-      "tiktok": "",
-      "youtube": "",
-      "instagram": "",
-      "status": "ready",
-      "drop": "Dec 30, 2026, 2:15 PM ET",
-      "posted": "",
-      "statusText": "Ready – drops Dec 30, 2026, 2:15 PM ET",
-      "sourceHash": "55d9144ddeb63649d9e5cbc7ab11b35d7b13f3516274a9b1e9e971fe97773ab1",
-      "encoding": "web-720x1280-9mb-v1",
-      "version": "b048b82b3928",
-      "size": 8947679
-    },
-    {
       "slug": "poon-lim",
       "story": "Poon Lim",
       "song": "Vandela",
@@ -28,9 +10,9 @@
       "youtube": "",
       "instagram": "",
       "status": "ready",
-      "drop": "Dec 30, 2026, 6:15 PM ET",
+      "drop": "Dec 30, 2026, 2:15 PM ET",
       "posted": "",
-      "statusText": "Ready – drops Dec 30, 2026, 6:15 PM ET",
+      "statusText": "Ready – drops Dec 30, 2026, 2:15 PM ET",
       "sourceHash": "e135d645fcc5955d032c3ad0d69dafbe45e8546ec38ca014dc384c853261e2f2",
       "encoding": "web-720x1280-9mb-v1",
       "version": "0d9d06204b17",
@@ -46,9 +28,9 @@
       "youtube": "",
       "instagram": "",
       "status": "ready",
-      "drop": "Dec 31, 2026, 9:15 AM ET",
+      "drop": "Dec 30, 2026, 6:15 PM ET",
       "posted": "",
-      "statusText": "Ready – drops Dec 31, 2026, 9:15 AM ET",
+      "statusText": "Ready – drops Dec 30, 2026, 6:15 PM ET",
       "sourceHash": "1b2d7582b7e417dabb20900acffdb6697a97702d63855d7f8187e9c04fb1e129",
       "encoding": "web-720x1280-9mb-v1",
       "version": "eb0bc69f79e2",
@@ -64,13 +46,69 @@
       "youtube": "",
       "instagram": "",
       "status": "ready",
-      "drop": "Dec 31, 2026, 2:15 PM ET",
+      "drop": "Dec 31, 2026, 9:15 AM ET",
       "posted": "",
-      "statusText": "Ready – drops Dec 31, 2026, 2:15 PM ET",
+      "statusText": "Ready – drops Dec 31, 2026, 9:15 AM ET",
       "sourceHash": "729ee8289b4c9dca82927cfa4ee644635f86ec93ff30beeaf7e5174d2669fea8",
       "encoding": "web-720x1280-9mb-v1",
       "version": "1deb8711ecca",
       "size": 8924836
+    },
+    {
+      "slug": "elizabeth-whitney-williams",
+      "story": "Elizabeth Whitney Williams",
+      "song": "Amostra",
+      "src": "videos/elizabeth-whitney-williams.mp4?v=3fb54f5943b9",
+      "poster": "videos/elizabeth-whitney-williams.jpg?v=3fb54f5943b9",
+      "tiktok": "",
+      "youtube": "",
+      "instagram": "",
+      "status": "ready",
+      "drop": "Dec 31, 2026, 2:15 PM ET",
+      "posted": "",
+      "statusText": "Ready – drops Dec 31, 2026, 2:15 PM ET",
+      "sourceHash": "7239679d5f2abe1d2e2b7fa1f5b306aee8f75041b5f2b823c437bb80505a7a8f",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "3fb54f5943b9",
+      "size": 8946631
+    },
+    {
+      "slug": "alexandra-david-neel",
+      "story": "Alexandra David-Néel",
+      "song": "Bailão",
+      "src": "videos/alexandra-david-neel.mp4?v=355c73f66fbe",
+      "poster": "videos/alexandra-david-neel.jpg?v=355c73f66fbe",
+      "tiktok": "",
+      "youtube": "",
+      "instagram": "",
+      "status": "ready",
+      "drop": "Dec 31, 2026, 6:15 PM ET",
+      "posted": "",
+      "statusText": "Ready – drops Dec 31, 2026, 6:15 PM ET",
+      "sourceHash": "1092c34c735039a7cd283fb4e9606f8a2352b2d2f021ad010499c72a38886811",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "355c73f66fbe",
+      "size": 8940728
+    },
+    {
+      "slug": "ada-blackjack",
+      "story": "Ada Blackjack",
+      "song": "Versatile",
+      "src": "videos/ada-blackjack.mp4?v=b048b82b3928",
+      "poster": "videos/ada-blackjack.jpg?v=b048b82b3928",
+      "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725104203340745998",
+      "youtube": "https://youtube.com/shorts/B4azy1XuAfE",
+      "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhk369khKxJ/",
+      "facebook": "https://www.facebook.com/reel/1882654156383910/",
+      "status": "posted",
+      "drop": "",
+      "posted": "Dec 30, 2026",
+      "postedISO": "2026-12-30",
+      "statusText": "Posted Dec 30, 2026",
+      "sourceHash": "55d9144ddeb63649d9e5cbc7ab11b35d7b13f3516274a9b1e9e971fe97773ab1",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "b048b82b3928",
+      "size": 8947679
     },
     {
       "slug": "roy-sullivan",
@@ -93,21 +131,21 @@
     }
   ],
   "stats": {
-    "updated": "Dec 30, 2026, 12:58 AM ET",
+    "updated": "Dec 30, 2026, 11:08 AM ET",
     "platforms": [
       {
         "platform": "TikTok",
         "profile": "https://www.tiktok.com/@historyonbeaty",
         "followers": "0",
-        "views": "181",
-        "posts": "1"
+        "views": "387",
+        "posts": "2"
       },
       {
         "platform": "YouTube",
         "profile": "https://www.youtube.com/@historyonbeaty",
         "followers": "4",
-        "views": "223",
-        "posts": "1"
+        "views": "880",
+        "posts": "2"
       },
       {
         "platform": "Instagram",
@@ -119,8 +157,19 @@
     ]
   },
   "posts": {
-    "updated": "Dec 30, 2026, 9:25 AM ET",
+    "updated": "Dec 30, 2026, 12:42 PM ET",
     "rows": [
+      {
+        "story": "Ada Blackjack",
+        "song": "Versatile",
+        "date": "Dec 30, 2026",
+        "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725104203340745998",
+        "youtube": "https://youtube.com/shorts/B4azy1XuAfE",
+        "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhk369khKxJ/",
+        "viewsTiktok": "183",
+        "viewsYoutube": "0",
+        "viewsInstagram": ""
+      },
       {
         "story": "Roy Sullivan",
         "song": "Versatile",
@@ -128,88 +177,61 @@
         "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7724935102232382733",
         "youtube": "https://youtube.com/shorts/1DnMnZUQRWA",
         "instagram": "https://www.instagram.com/reel/Dhjv4j_hgL0/",
-        "viewsTiktok": "181",
-        "viewsYoutube": "223",
+        "viewsTiktok": "204",
+        "viewsYoutube": "880",
         "viewsInstagram": "163"
       }
     ]
   },
   "pipeline": {
-    "updated": "Dec 30, 2026, 9:25 AM ET",
+    "updated": "Dec 30, 2026, 12:42 PM ET",
     "nextDrop": "Dec 30, 2026, 2:15 PM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
       {
-        "story": "Ada Blackjack",
-        "song": "Versatile",
-        "stage": "Ready",
-        "drop": "Dec 30, 2026, 2:15 PM ET"
-      },
-      {
         "story": "Poon Lim",
         "song": "Vandela",
         "stage": "Ready",
-        "drop": "Dec 30, 2026, 6:15 PM ET"
+        "drop": "Dec 30, 2026, 2:15 PM ET"
       },
       {
         "story": "Bessie Coleman",
         "song": "Imitadora",
         "stage": "Ready",
-        "drop": "Dec 31, 2026, 9:15 AM ET"
+        "drop": "Dec 30, 2026, 6:15 PM ET"
       },
       {
         "story": "Peter Strelzyk",
         "song": "Versatile",
         "stage": "Ready",
-        "drop": "Dec 31, 2026, 2:15 PM ET"
+        "drop": "Dec 31, 2026, 9:15 AM ET"
       },
       {
         "story": "Elizabeth Whitney Williams",
         "song": "Amostra",
-        "stage": "Rendering",
-        "drop": "Dec 31, 2026, 6:15 PM ET"
+        "stage": "Ready",
+        "drop": "Dec 31, 2026, 2:15 PM ET"
       },
       {
         "story": "Alexandra David-Néel",
-        "song": "",
-        "stage": "Picked",
-        "drop": "Jan 1, 2027, 9:15 AM ET"
+        "song": "Bailão",
+        "stage": "Ready",
+        "drop": "Dec 31, 2026, 6:15 PM ET"
       }
     ]
   },
   "notes": {
-    "updated": "Dec 30, 2026, 12:56 AM ET",
-    "trends": "First stats pull, early Dec 30: Roy Sullivan has 181 views on TikTok and 223 on YouTube. Instagram view counts were not publicly available. Roy went up with Versatile, the main sound of Supreme Scenes and PLmadafaka.",
+    "updated": "Dec 30, 2026, 11:08 AM ET",
+    "trends": "Individual TikTok and YouTube video views were refreshed on Dec 30, 2026, around 11:08 AM ET. Roy Sullivan has 204 views on TikTok and 880 on YouTube. Ada Blackjack has 183 views on TikTok, and YouTube still shows 0 views. Instagram counts and the YouTube subscriber count were last recorded early on Dec 30.",
     "competitors": "Competitor check on Dec 29 (290 posts, 7 accounts): Supreme Scenes posts from 10 AM to midnight ET, busiest 7 to 8 PM. @bizzarehistory.tv posts at fixed times around 9:55 AM and 5:53 PM. Our drops at 9:15 AM, 2:15 PM and 6:15 PM ET are set just before those clusters.",
-    "plan": "Same video on TikTok, YouTube and Instagram, 3 drops a day at 9:15 AM, 2:15 PM and 6:15 PM ET. Next up: Ada Blackjack (9:15 AM), Poon Lim (2:15 PM) and Bessie Coleman (6:15 PM) on Dec 30. On Thu Dec 31, pick the best organic video for a roughly $25 TikTok Promote with the More followers goal."
+    "plan": "Same video on TikTok, YouTube, Instagram and Facebook, 3 drops a day at 9:15 AM, 2:15 PM and 6:15 PM ET. Ada Blackjack was posted this morning. Next up: Poon Lim (2:15 PM ET) and Bessie Coleman (6:15 PM ET) on Dec 30. On Thu Dec 31, pick the best organic video for a roughly $25 TikTok Promote with the More followers goal."
   },
   "problems": {
-    "updated": "Dec 30, 2026, 9:25 AM ET",
-    "items": [
-      {
-        "text": "ada-blackjack failed on tiktok: browser is signed out of TikTok @historyonbeaty",
-        "where": "9:15 AM drop",
-        "since": "Dec 30, 2026, 9:24 AM ET"
-      },
-      {
-        "text": "ada-blackjack failed on youtube: browser is signed out of Google/YouTube Studio for historyonbeaty@gmail.com",
-        "where": "9:15 AM drop",
-        "since": "Dec 30, 2026, 9:24 AM ET"
-      },
-      {
-        "text": "ada-blackjack failed on instagram: browser is signed out of Instagram @historyonbeaty",
-        "where": "9:15 AM drop",
-        "since": "Dec 30, 2026, 9:24 AM ET"
-      },
-      {
-        "text": "ada-blackjack failed on facebook: browser is signed out of the channel Facebook account",
-        "where": "9:15 AM drop",
-        "since": "Dec 30, 2026, 9:24 AM ET"
-      }
-    ]
+    "updated": "Dec 30, 2026, 12:42 PM ET",
+    "items": []
   },
   "research": {
-    "updated": "Dec 30, 2026, 9:25 AM ET",
+    "updated": "Dec 30, 2026, 12:42 PM ET",
     "briefDate": "Dec 30, 2026, 5:26 AM ET",
     "topVideos": [
       {
@@ -370,8 +392,8 @@
         "title": "Versatile (Hardstylish Remix Slowed)",
         "weight": "40%",
         "bpm": "98",
-        "posted": "Roy Sullivan",
-        "queued": "Ada Blackjack, Peter Strelzyk"
+        "posted": "Roy Sullivan, Ada Blackjack",
+        "queued": "Peter Strelzyk"
       },
       {
         "song": "Imitadora",
@@ -403,7 +425,7 @@
         "weight": "10%",
         "bpm": "130",
         "posted": "",
-        "queued": ""
+        "queued": "Alexandra David-Néel"
       },
       {
         "song": "Sacanagem",
