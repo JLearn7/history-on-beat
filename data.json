@@ -158,7 +158,7 @@
     ]
   },
   "posts": {
-    "updated": "Dec 30, 2026, 4:20 PM ET",
+    "updated": "Dec 30, 2026, 4:50 PM ET",
     "rows": [
       {
         "story": "Ada Blackjack",
@@ -196,7 +196,7 @@
     ]
   },
   "pipeline": {
-    "updated": "Dec 30, 2026, 4:20 PM ET",
+    "updated": "Dec 30, 2026, 4:50 PM ET",
     "nextDrop": "Dec 30, 2026, 6:15 PM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
@@ -233,11 +233,11 @@
     "plan": "Same video on TikTok, YouTube, Instagram and Facebook, 3 drops a day at 9:15 AM, 2:15 PM and 6:15 PM ET. Ada Blackjack was posted this morning. Next up: Poon Lim (2:15 PM ET) and Bessie Coleman (6:15 PM ET) on Dec 30. On Thu Dec 31, pick the best organic video for a roughly $25 TikTok Promote with the More followers goal."
   },
   "problems": {
-    "updated": "Dec 30, 2026, 4:20 PM ET",
+    "updated": "Dec 30, 2026, 4:50 PM ET",
     "items": []
   },
   "research": {
-    "updated": "Dec 30, 2026, 4:20 PM ET",
+    "updated": "Dec 30, 2026, 4:50 PM ET",
     "briefDate": "Dec 30, 2026, 5:26 AM ET",
     "topVideos": [
       {
@@ -511,6 +511,26 @@
       }
     ],
     "videos": [
+      {
+        "slug": "ep02-roomba-lada",
+        "title": "Ep 2: The Roomba Lada",
+        "status": "ready",
+        "statusText": "Ready",
+        "added": "2026-12-30T16:50:16-05:00",
+        "posted": "",
+        "posts": {
+          "tiktok": "",
+          "youtube": "",
+          "instagram": "",
+          "facebook": ""
+        },
+        "sourceHash": "61da1d7872d6e908d945c0942705b9bfee58d30e6ba718203a8ac53a5a73c37b",
+        "encoding": "web-720x1280-9mb-v1",
+        "src": "videos/vasya-ep02-roomba-lada.mp4?v=60b7a0949dbb",
+        "poster": "videos/vasya-ep02-roomba-lada.jpg?v=60b7a0949dbb",
+        "version": "60b7a0949dbb",
+        "size": 9092464
+      },
       {
         "slug": "pilot",
         "title": "Pilot: Mister Fluffy",
