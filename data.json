@@ -1,24 +1,6 @@
 {
   "videos": [
     {
-      "slug": "poon-lim",
-      "story": "Poon Lim",
-      "song": "Vandela",
-      "src": "videos/poon-lim.mp4?v=0d9d06204b17",
-      "poster": "videos/poon-lim.jpg?v=0d9d06204b17",
-      "tiktok": "",
-      "youtube": "",
-      "instagram": "",
-      "status": "ready",
-      "drop": "Dec 30, 2026, 2:15 PM ET",
-      "posted": "",
-      "statusText": "Ready – drops Dec 30, 2026, 2:15 PM ET",
-      "sourceHash": "e135d645fcc5955d032c3ad0d69dafbe45e8546ec38ca014dc384c853261e2f2",
-      "encoding": "web-720x1280-9mb-v1",
-      "version": "0d9d06204b17",
-      "size": 8945799
-    },
-    {
       "slug": "bessie-coleman",
       "story": "Bessie Coleman",
       "song": "Imitadora",
@@ -91,6 +73,25 @@
       "size": 8940728
     },
     {
+      "slug": "poon-lim",
+      "story": "Poon Lim",
+      "song": "Vandela",
+      "src": "videos/poon-lim.mp4?v=0d9d06204b17",
+      "poster": "videos/poon-lim.jpg?v=0d9d06204b17",
+      "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725178566203444493",
+      "youtube": "https://youtube.com/shorts/T7zg_cQ4IgQ",
+      "instagram": "https://www.instagram.com/historyonbeaty/reel/DhlZDBMBvBP/",
+      "status": "posted",
+      "drop": "",
+      "posted": "Dec 30, 2026",
+      "postedISO": "2026-12-30",
+      "statusText": "Posted Dec 30, 2026",
+      "sourceHash": "e135d645fcc5955d032c3ad0d69dafbe45e8546ec38ca014dc384c853261e2f2",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "0d9d06204b17",
+      "size": 8945799
+    },
+    {
       "slug": "ada-blackjack",
       "story": "Ada Blackjack",
       "song": "Versatile",
@@ -157,7 +158,7 @@
     ]
   },
   "posts": {
-    "updated": "Dec 30, 2026, 12:42 PM ET",
+    "updated": "Dec 30, 2026, 2:25 PM ET",
     "rows": [
       {
         "story": "Ada Blackjack",
@@ -168,6 +169,17 @@
         "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhk369khKxJ/",
         "viewsTiktok": "183",
         "viewsYoutube": "0",
+        "viewsInstagram": ""
+      },
+      {
+        "story": "Poon Lim",
+        "song": "Vandela",
+        "date": "Dec 30, 2026",
+        "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725178566203444493",
+        "youtube": "https://youtube.com/shorts/T7zg_cQ4IgQ",
+        "instagram": "https://www.instagram.com/historyonbeaty/reel/DhlZDBMBvBP/",
+        "viewsTiktok": "",
+        "viewsYoutube": "",
         "viewsInstagram": ""
       },
       {
@@ -184,16 +196,10 @@
     ]
   },
   "pipeline": {
-    "updated": "Dec 30, 2026, 12:42 PM ET",
-    "nextDrop": "Dec 30, 2026, 2:15 PM ET",
+    "updated": "Dec 30, 2026, 2:25 PM ET",
+    "nextDrop": "Dec 30, 2026, 6:15 PM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
-      {
-        "story": "Poon Lim",
-        "song": "Vandela",
-        "stage": "Ready",
-        "drop": "Dec 30, 2026, 2:15 PM ET"
-      },
       {
         "story": "Bessie Coleman",
         "song": "Imitadora",
@@ -227,11 +233,11 @@
     "plan": "Same video on TikTok, YouTube, Instagram and Facebook, 3 drops a day at 9:15 AM, 2:15 PM and 6:15 PM ET. Ada Blackjack was posted this morning. Next up: Poon Lim (2:15 PM ET) and Bessie Coleman (6:15 PM ET) on Dec 30. On Thu Dec 31, pick the best organic video for a roughly $25 TikTok Promote with the More followers goal."
   },
   "problems": {
-    "updated": "Dec 30, 2026, 12:42 PM ET",
+    "updated": "Dec 30, 2026, 2:25 PM ET",
     "items": []
   },
   "research": {
-    "updated": "Dec 30, 2026, 12:42 PM ET",
+    "updated": "Dec 30, 2026, 2:25 PM ET",
     "briefDate": "Dec 30, 2026, 5:26 AM ET",
     "topVideos": [
       {
@@ -408,8 +414,8 @@
         "title": "MONTAGEM VANDELA (Slowed)",
         "weight": "15%",
         "bpm": "98",
-        "posted": "",
-        "queued": "Poon Lim"
+        "posted": "Poon Lim",
+        "queued": ""
       },
       {
         "song": "Amostra",
