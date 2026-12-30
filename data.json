@@ -10,9 +10,9 @@
       "youtube": "",
       "instagram": "",
       "status": "ready",
-      "drop": "Dec 30, 2026, 9:15 AM ET",
+      "drop": "Dec 30, 2026, 2:15 PM ET",
       "posted": "",
-      "statusText": "Ready – drops Dec 30, 2026, 9:15 AM ET",
+      "statusText": "Ready – drops Dec 30, 2026, 2:15 PM ET",
       "sourceHash": "55d9144ddeb63649d9e5cbc7ab11b35d7b13f3516274a9b1e9e971fe97773ab1",
       "encoding": "web-720x1280-9mb-v1",
       "version": "b048b82b3928",
@@ -28,9 +28,9 @@
       "youtube": "",
       "instagram": "",
       "status": "ready",
-      "drop": "Dec 30, 2026, 2:15 PM ET",
+      "drop": "Dec 30, 2026, 6:15 PM ET",
       "posted": "",
-      "statusText": "Ready – drops Dec 30, 2026, 2:15 PM ET",
+      "statusText": "Ready – drops Dec 30, 2026, 6:15 PM ET",
       "sourceHash": "e135d645fcc5955d032c3ad0d69dafbe45e8546ec38ca014dc384c853261e2f2",
       "encoding": "web-720x1280-9mb-v1",
       "version": "0d9d06204b17",
@@ -46,13 +46,31 @@
       "youtube": "",
       "instagram": "",
       "status": "ready",
-      "drop": "Dec 30, 2026, 6:15 PM ET",
+      "drop": "Dec 31, 2026, 9:15 AM ET",
       "posted": "",
-      "statusText": "Ready – drops Dec 30, 2026, 6:15 PM ET",
+      "statusText": "Ready – drops Dec 31, 2026, 9:15 AM ET",
       "sourceHash": "1b2d7582b7e417dabb20900acffdb6697a97702d63855d7f8187e9c04fb1e129",
       "encoding": "web-720x1280-9mb-v1",
       "version": "eb0bc69f79e2",
       "size": 8909770
+    },
+    {
+      "slug": "peter-strelzyk",
+      "story": "Peter Strelzyk",
+      "song": "Versatile",
+      "src": "videos/peter-strelzyk.mp4?v=51ada1133471",
+      "poster": "videos/peter-strelzyk.jpg?v=51ada1133471",
+      "tiktok": "",
+      "youtube": "",
+      "instagram": "",
+      "status": "ready",
+      "drop": "Dec 31, 2026, 2:15 PM ET",
+      "posted": "",
+      "statusText": "Ready – drops Dec 31, 2026, 2:15 PM ET",
+      "sourceHash": "729ee8289b4c9dca82927cfa4ee644635f86ec93ff30beeaf7e5174d2669fea8",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "51ada1133471",
+      "size": 8925222
     },
     {
       "slug": "roy-sullivan",
@@ -101,7 +119,7 @@
     ]
   },
   "posts": {
-    "updated": "Dec 30, 2026, 6:21 AM ET",
+    "updated": "Dec 30, 2026, 9:24 AM ET",
     "rows": [
       {
         "story": "Roy Sullivan",
@@ -117,45 +135,45 @@
     ]
   },
   "pipeline": {
-    "updated": "Dec 30, 2026, 6:21 AM ET",
-    "nextDrop": "Dec 30, 2026, 9:15 AM ET",
+    "updated": "Dec 30, 2026, 9:24 AM ET",
+    "nextDrop": "Dec 30, 2026, 2:15 PM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
       {
         "story": "Ada Blackjack",
         "song": "Versatile",
         "stage": "Ready",
-        "drop": "Dec 30, 2026, 9:15 AM ET"
+        "drop": "Dec 30, 2026, 2:15 PM ET"
       },
       {
         "story": "Poon Lim",
         "song": "Vandela",
         "stage": "Ready",
-        "drop": "Dec 30, 2026, 2:15 PM ET"
+        "drop": "Dec 30, 2026, 6:15 PM ET"
       },
       {
         "story": "Bessie Coleman",
         "song": "Imitadora",
         "stage": "Ready",
-        "drop": "Dec 30, 2026, 6:15 PM ET"
+        "drop": "Dec 31, 2026, 9:15 AM ET"
       },
       {
         "story": "Peter Strelzyk",
         "song": "Versatile",
-        "stage": "Rendering",
-        "drop": "Dec 31, 2026, 9:15 AM ET"
+        "stage": "Ready",
+        "drop": "Dec 31, 2026, 2:15 PM ET"
       },
       {
         "story": "Elizabeth Whitney Williams",
-        "song": "",
-        "stage": "Picked",
-        "drop": "Dec 31, 2026, 2:15 PM ET"
+        "song": "Amostra",
+        "stage": "Rendering",
+        "drop": "Dec 31, 2026, 6:15 PM ET"
       },
       {
         "story": "Alexandra David-Néel",
         "song": "",
         "stage": "Picked",
-        "drop": "Dec 31, 2026, 6:15 PM ET"
+        "drop": "Jan 1, 2027, 9:15 AM ET"
       }
     ]
   },
@@ -166,11 +184,32 @@
     "plan": "Same video on TikTok, YouTube and Instagram, 3 drops a day at 9:15 AM, 2:15 PM and 6:15 PM ET. Next up: Ada Blackjack (9:15 AM), Poon Lim (2:15 PM) and Bessie Coleman (6:15 PM) on Dec 30. On Thu Dec 31, pick the best organic video for a roughly $25 TikTok Promote with the More followers goal."
   },
   "problems": {
-    "updated": "Dec 30, 2026, 6:21 AM ET",
-    "items": []
+    "updated": "Dec 30, 2026, 9:24 AM ET",
+    "items": [
+      {
+        "text": "ada-blackjack failed on tiktok: browser is signed out of TikTok @historyonbeaty",
+        "where": "9:15 AM drop",
+        "since": "Dec 30, 2026, 9:24 AM ET"
+      },
+      {
+        "text": "ada-blackjack failed on youtube: browser is signed out of Google/YouTube Studio for historyonbeaty@gmail.com",
+        "where": "9:15 AM drop",
+        "since": "Dec 30, 2026, 9:24 AM ET"
+      },
+      {
+        "text": "ada-blackjack failed on instagram: browser is signed out of Instagram @historyonbeaty",
+        "where": "9:15 AM drop",
+        "since": "Dec 30, 2026, 9:24 AM ET"
+      },
+      {
+        "text": "ada-blackjack failed on facebook: browser is signed out of the channel Facebook account",
+        "where": "9:15 AM drop",
+        "since": "Dec 30, 2026, 9:24 AM ET"
+      }
+    ]
   },
   "research": {
-    "updated": "Dec 30, 2026, 6:21 AM ET",
+    "updated": "Dec 30, 2026, 9:24 AM ET",
     "briefDate": "Dec 30, 2026, 5:26 AM ET",
     "topVideos": [
       {
@@ -356,7 +395,7 @@
         "weight": "10%",
         "bpm": "88",
         "posted": "",
-        "queued": ""
+        "queued": "Elizabeth Whitney Williams"
       },
       {
         "song": "Bailão",
