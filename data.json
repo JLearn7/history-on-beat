@@ -158,7 +158,7 @@
     ]
   },
   "posts": {
-    "updated": "Dec 30, 2026, 4:16 PM ET",
+    "updated": "Dec 30, 2026, 4:20 PM ET",
     "rows": [
       {
         "story": "Ada Blackjack",
@@ -196,7 +196,7 @@
     ]
   },
   "pipeline": {
-    "updated": "Dec 30, 2026, 4:16 PM ET",
+    "updated": "Dec 30, 2026, 4:20 PM ET",
     "nextDrop": "Dec 30, 2026, 6:15 PM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
@@ -233,11 +233,11 @@
     "plan": "Same video on TikTok, YouTube, Instagram and Facebook, 3 drops a day at 9:15 AM, 2:15 PM and 6:15 PM ET. Ada Blackjack was posted this morning. Next up: Poon Lim (2:15 PM ET) and Bessie Coleman (6:15 PM ET) on Dec 30. On Thu Dec 31, pick the best organic video for a roughly $25 TikTok Promote with the More followers goal."
   },
   "problems": {
-    "updated": "Dec 30, 2026, 4:16 PM ET",
+    "updated": "Dec 30, 2026, 4:20 PM ET",
     "items": []
   },
   "research": {
-    "updated": "Dec 30, 2026, 4:16 PM ET",
+    "updated": "Dec 30, 2026, 4:20 PM ET",
     "briefDate": "Dec 30, 2026, 5:26 AM ET",
     "topVideos": [
       {
@@ -514,15 +514,15 @@
       {
         "slug": "pilot",
         "title": "Pilot: Mister Fluffy",
-        "status": "ready",
-        "statusText": "Ready",
+        "status": "posted",
+        "statusText": "Posted Dec 30, 2026",
         "added": "2026-12-30T16:15:05-05:00",
-        "posted": "",
+        "posted": "2026-12-30",
         "posts": {
-          "tiktok": "",
-          "youtube": "",
+          "tiktok": "https://www.tiktok.com/@vasyafrombrighton/video/7725208701774122271",
+          "youtube": "https://youtube.com/shorts/ls4WY70HfKA",
           "instagram": "",
-          "facebook": ""
+          "facebook": "https://www.facebook.com/reel/29858159907133932"
         },
         "sourceHash": "b6ccf98cf043394aef0d7d4dffa6e21e512949342ecae75bb65760ea4576ac4e",
         "encoding": "web-720x1280-9mb-v1",
