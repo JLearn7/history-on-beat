@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<title>History On Beat · Dashboard</title>
+<style>
+  :root {
+    --bg: #f3f0e9;
+    --card: #faf8f3;
+    --ink: #1b1916;
+    --muted: #6b645b;
+    --line: #d9d3c7;
+    --line-strong: #1b1916;
+    --accent: #8a3b1e;
+    --bad: #9b2c1f;
+    --btn-ink: #faf8f3;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141311;
+      --card: #1c1a17;
+      --ink: #f1ece3;
+      --muted: #a39b8f;
+      --line: #34302a;
+      --line-strong: #f1ece3;
+      --accent: #e0956f;
+      --bad: #f08a78;
+      --btn-ink: #141311;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 20px;
+    line-height: 1.5;
+  }
+  .serif { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif; }
+  a { color: inherit; text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  [hidden] { display: none !important; }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px 80px; }
+  @media (min-width: 760px) { .wrap { padding: 0 40px 100px; } }
+
+  /* Lock screen */
+  .lock { min-height: 100vh; display: flex; flex-direction: column; padding: 40px 20px; }
+  .lock-head { max-width: 1120px; width: 100%; margin: 0 auto; }
+  .lock-box {
+    width: 100%; max-width: 520px; margin: 48px auto 0;
+    background: var(--card); border: 1px solid var(--line); padding: 32px 24px;
+  }
+  @media (min-width: 760px) { .lock-box { padding: 44px 44px; margin-top: 72px; } }
+  .eyebrow { font-size: 15px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; }
+  .lock h1 { font-size: 44px; line-height: 1.1; margin: 0 0 18px; font-weight: 500; }
+  .lock p.lead { font-size: 21px; color: var(--muted); margin: 0 0 28px; }
+  label { display: block; font-size: 19px; margin-bottom: 8px; }
+  input[type=password] {
+    width: 100%; font: inherit; font-size: 22px; padding: 14px 16px;
+    border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 0;
+  }
+  input[type=password]:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
+  button.primary {
+    width: 100%; margin-top: 16px; font: inherit; font-size: 21px; padding: 16px;
+    background: var(--line-strong); color: var(--btn-ink); border: 0; cursor: pointer;
+  }
+  .err { color: var(--bad); margin: 14px 0 0; font-size: 19px; }
+
+  /* Header */
+  header.top { padding: 44px 0 28px; border-bottom: 1px solid var(--line); }
+  header.top h1 { font-size: 48px; line-height: 1.05; margin: 0 0 14px; font-weight: 500; letter-spacing: -0.01em; }
+  @media (min-width: 760px) { header.top h1 { font-size: 60px; } }
+  .handle { font-size: 21px; color: var(--muted); margin: 0; }
+  .handle a { color: var(--ink); }
+  .updated { font-size: 17px; color: var(--muted); margin: 10px 0 0; }
+
+  nav.toc { display: flex; flex-wrap: wrap; gap: 8px 20px; padding: 18px 0; border-bottom: 1px solid var(--line); font-size: 18px; }
+  nav.toc a { color: var(--muted); text-decoration: none; }
+  nav.toc a:hover { color: var(--ink); text-decoration: underline; }
+
+  section { padding: 44px 0 8px; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: 0; }
+  .sec-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 20px; margin-bottom: 6px; }
+  h2 { font-size: 34px; line-height: 1.15; margin: 0; font-weight: 500; }
+  @media (min-width: 760px) { h2 { font-size: 36px; } }
+  h3 { font-size: 24px; margin: 28px 0 8px; font-weight: 600; }
+  .stamp { font-size: 17px; color: var(--muted); }
+  .note { font-size: 17px; color: var(--muted); margin: 4px 0 18px; }
+  .muted { color: var(--muted); }
+
+  /* Next drop */
+  .next { padding: 40px 0 36px; border-bottom: 1px solid var(--line); }
+  .next .story { font-size: 44px; line-height: 1.08; margin: 4px 0 10px; font-weight: 500; }
+  @media (min-width: 760px) { .next .story { font-size: 56px; } }
+  .next .meta { font-size: 21px; color: var(--muted); margin: 0 0 14px; }
+  .next .sched { font-size: 20px; margin: 0; }
+
+  /* Cards */
+  .grid { display: grid; gap: 16px; grid-template-columns: 1fr; margin: 8px 0 28px; }
+  @media (min-width: 760px) { .grid.three { grid-template-columns: repeat(3, 1fr); } .grid.two { grid-template-columns: repeat(2, 1fr); } }
+  .card { background: var(--card); border: 1px solid var(--line); padding: 22px 22px 18px; }
+  .card h3.card-title { font-size: 28px; margin: 0 0 12px; font-weight: 500; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .card h3.card-title a { text-decoration-thickness: 1px; }
+  .kv { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .kv:last-child { border-bottom: 0; }
+  .kv .k { color: var(--muted); font-size: 19px; }
+  .kv .v { font-size: 22px; text-align: right; font-variant-numeric: tabular-nums; }
+  .kv .v.big { font-size: 44px; line-height: 1.05; font-weight: 500; }
+  .kv.stack { flex-direction: column; align-items: flex-start; gap: 2px; }
+  .kv.stack .v { text-align: left; }
+  .small { display: block; font-size: 15px; color: var(--muted); margin-top: 2px; line-height: 1.35; }
+  @media (max-width: 420px) { .kv.metric { flex-direction: column; align-items: flex-start; gap: 2px; } .kv.metric .v, .kv.metric .v .small { text-align: left; } }
+  .kv .v .small, .links .small { text-align: right; }
+  .sub { display: block; font-size: 15px; color: var(--muted); line-height: 1.35; margin-top: 2px; }
+
+  /* Published posts */
+  .post { background: var(--card); border: 1px solid var(--line); padding: 22px; margin: 0 0 16px; }
+  .post .name { font-size: 30px; margin: 0 0 4px; font-weight: 500; }
+  .post .meta { color: var(--muted); font-size: 19px; margin: 0 0 14px; }
+  .links { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  @media (min-width: 640px) { .links { grid-template-columns: repeat(3, 1fr); } }
+  .links .pl a { font-size: 19px; }
+  .links .pl .views { font-size: 40px; line-height: 1.1; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .links .pl .none { color: var(--muted); font-size: 19px; }
+
+  /* Pipeline */
+  .pipe { background: var(--card); border: 1px solid var(--line); padding: 18px 22px; margin: 0 0 12px; display: grid; gap: 4px 24px; }
+  @media (min-width: 760px) { .pipe { grid-template-columns: 140px 1fr auto; align-items: center; } }
+  .stage { font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+  .stage.failed { color: var(--bad); }
+  .pipe .name { font-size: 28px; font-weight: 500; line-height: 1.2; }
+  .pipe .meta { color: var(--muted); font-size: 19px; }
+  .pipe .when { font-size: 19px; }
+  @media (min-width: 760px) { .pipe .when { text-align: right; } }
+
+  /* Chart */
+  .chart { background: var(--card); border: 1px solid var(--line); padding: 16px 12px 12px; margin: 8px 0 28px; }
+  .chart svg { display: block; width: 100%; height: auto; }
+  .chart .cap { font-size: 17px; color: var(--muted); padding: 6px 8px 4px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 17px; color: var(--muted); padding: 0 8px 8px; }
+  .legend span::before { content: ""; display: inline-block; width: 22px; height: 3px; margin-right: 8px; vertical-align: middle; background: currentColor; }
+  .legend .tt { color: var(--ink); }
+  .legend .yt { color: var(--accent); }
+  .legend .ig { color: var(--muted); }
+
+  /* Tables -> cards on phone */
+  .table { width: 100%; border-collapse: collapse; margin: 8px 0 28px; font-size: 19px; }
+  .table th { text-align: left; font-weight: 500; color: var(--muted); font-size: 17px; padding: 10px 12px; border-bottom: 1px solid var(--line-strong); }
+  .table td { padding: 14px 12px; border-bottom: 1px solid var(--line); vertical-align: top; font-variant-numeric: tabular-nums; }
+  .table td.num, .table th.num { text-align: right; }
+  @media (max-width: 759px) {
+    .table, .table tbody, .table tr, .table td { display: block; width: 100%; }
+    .table thead { display: none; }
+    .table tr { background: var(--card); border: 1px solid var(--line); padding: 8px 18px; margin-bottom: 14px; }
+    .table td { display: block; padding: 10px 0; text-align: left; border-bottom: 1px solid var(--line); }
+    .table td .sub, .table td .small { display: inline; margin-left: 8px; }
+    .table td:last-child { border-bottom: 0; }
+    .table td::before { content: attr(data-label); display: block; color: var(--muted); font-size: 17px; }
+    .table td.main { display: block; text-align: left; font-size: 24px; padding: 10px 0; }
+    .table td.num, .table th.num { text-align: left; }
+    .table td.main::before { display: none; }
+  }
+
+  /* Top videos */
+  .vid { background: var(--card); border: 1px solid var(--line); padding: 18px 22px; margin: 0 0 12px; }
+  .vid .tag { font-size: 15px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 0 0 4px; }
+  .vid .tag b { color: var(--accent); font-weight: 600; }
+  .vid .title { font-size: 25px; line-height: 1.25; margin: 0 0 6px; font-weight: 500; }
+  .vid .meta { font-size: 19px; color: var(--muted); margin: 0; }
+
+  /* Notes */
+  .notes h3 { font-size: 24px; margin: 26px 0 6px; }
+  .notes p { font-size: 21px; line-height: 1.55; margin: 0; max-width: 70ch; }
+
+  .big-number { font-size: 64px; line-height: 1; margin: 10px 0 6px; font-weight: 500; }
+
+  .problem { border-left: 4px solid var(--bad); background: var(--card); padding: 14px 18px; margin: 0 0 12px; }
+  .problem .meta { color: var(--muted); font-size: 17px; }
+
+  footer { padding: 36px 0 0; color: var(--muted); font-size: 17px; }
+  .load-err { padding: 30px 0; color: var(--bad); font-size: 21px; }
+</style>
+</head>
+<body>
+
+<div id="lock" class="lock" hidden>
+  <div class="lock-head">
+    <p class="eyebrow">Faceless 3D history</p>
+    <div class="serif" style="font-size:40px;line-height:1.1">History On Beat</div>
+  </div>
+  <form class="lock-box" id="lock-form" autocomplete="on">
+    <p class="eyebrow">Locked</p>
+    <h1 class="serif">Dashboard</h1>
+    <p class="lead">Enter the dashboard password to continue.</p>
+    <label for="pw">Password</label>
+    <input id="pw" name="password" type="password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" required>
+    <button class="primary" type="submit">Open dashboard</button>
+    <p class="err" id="lock-err" hidden>That password isn't right. Try again.</p>
+  </form>
+</div>
+
+<main id="app" class="wrap" hidden>
+  <header class="top">
+    <p class="eyebrow">Faceless 3D history</p>
+    <h1 class="serif">History On Beat</h1>
+    <p class="handle"><a href="https://www.tiktok.com/@historyonbeaty">@historyonbeaty</a> &nbsp; TikTok, YouTube, Instagram</p>
+    <p class="updated" id="updated"></p>
+  </header>
+  <nav class="toc" aria-label="Sections">
+    <a href="#platforms">Platforms</a>
+    <a href="#chart">Chart</a>
+    <a href="#published">Published</a>
+    <a href="#pipeline">Pipeline</a>
+    <a href="#droptimes">Drop times</a>
+    <a href="#songs">Songs</a>
+    <a href="#competitors">Competitors</a>
+    <a href="#top">Top videos</a>
+    <a href="#bank">Story bank</a>
+    <a href="#notes">Notes</a>
+  </nav>
+  <div id="content"></div>
+  <footer>History On Beat dashboard. Numbers come only from recorded stats; a dash means not recorded yet.</footer>
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var HASH = "081908b764e8205ed1faa62309593a4565030aa973ae4cab55a60009c07d02ba";
+  var KEY = "hob-unlocked";
+  var FIRST = "first stats pull Dec 30, 10 PM ET";
+
+  function sha256(text) {
+    var bytes = new TextEncoder().encode(text);
+    return crypto.subtle.digest("SHA-256", bytes).then(function (buf) {
+      return Array.prototype.map.call(new Uint8Array(buf), function (b) { return ("0" + b.toString(16)).slice(-2); }).join("");
+    });
+  }
+  function stored() { try { return localStorage.getItem(KEY) === HASH; } catch (e) { return false; } }
+  function remember() { try { localStorage.setItem(KEY, HASH); } catch (e) {} }
+
+  var lock = document.getElementById("lock");
+  var app = document.getElementById("app");
+
+  function unlock() {
+    lock.hidden = true;
+    app.hidden = false;
+    load();
+  }
+
+  document.getElementById("lock-form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var val = document.getElementById("pw").value;
+    sha256(val).then(function (h) {
+      if (h === HASH) { remember(); unlock(); }
+      else { document.getElementById("lock-err").hidden = false; }
+    }).catch(function () {
+      document.getElementById("lock-err").hidden = false;
+      document.getElementById("lock-err").textContent = "This browser can't check the password here. Open the link over https.";
+    });
+  });
+
+  // ---------- helpers ----------
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function has(v) { return v != null && String(v).trim() !== ""; }
+  function num(v) {
+    if (!has(v)) return null;
+    var n = Number(String(v).replace(/[^0-9.\-]/g, ""));
+    return isFinite(n) ? n : null;
+  }
+  function fmt(v) {
+    var n = num(v);
+    if (n == null) return has(v) ? esc(v) : '<span class="dash">—</span>';
+    var pct = /%\s*$/.test(String(v)) ? "%" : "";
+    return n.toLocaleString("en-US") + pct;
+  }
+  function missingNote(v) { return has(v) ? "" : '<span class="small">' + FIRST + "</span>"; }
+  function safeUrl(u) { return /^https?:\/\//i.test(u || "") ? esc(u) : ""; }
+
+  function section(id, title, stamp, body, note) {
+    return '<section id="' + id + '"><div class="sec-head"><h2 class="serif">' + esc(title) + "</h2>" +
+      (stamp ? '<span class="stamp">' + esc(stamp) + "</span>" : "") + "</div>" +
+      (note ? '<p class="note">' + note + "</p>" : "") + body + "</section>";
+  }
+
+  // ---------- sections ----------
+  function renderNext(p) {
+    p = p || {};
+    var rows = p.rows || [];
+    var next = null;
+    for (var i = 0; i < rows.length; i++) { if (rows[i].stage !== "Failed") { next = rows[i]; break; } }
+    var h = '<div class="next">';
+    h += '<p class="eyebrow">Next drop' + (p.nextDrop ? " · " + esc(p.nextDrop) : "") + "</p>";
+    if (next) {
+      h += '<div class="story serif">' + esc(next.story) + "</div>";
+      h += '<p class="meta">' + [next.song, next.stage, next.drop].filter(has).map(esc).join(" · ") + "</p>";
+    } else {
+      h += '<div class="story serif">Nothing queued</div>';
+    }
+    if (has(p.schedule)) h += '<p class="sched">' + esc(p.schedule) + "</p>";
+    h += "</div>";
+    return h;
+  }
+
+  function renderProblems(pr) {
+    var items = (pr && pr.items) || [];
+    if (!items.length) return "";
+    var body = items.map(function (it) {
+      var meta = [it.where, it.since].filter(has).map(esc).join(" · ");
+      return '<div class="problem">' + esc(it.text) + (meta ? '<div class="meta">' + meta + "</div>" : "") + "</div>";
+    }).join("");
+    return section("problems", "Problems", pr.updated, body);
+  }
+
+  function renderPlatforms(s) {
+    s = s || {};
+    var pls = s.platforms || [];
+    var anyMissing = false;
+    var cards = pls.map(function (p) {
+      var v = num(p.views), n = num(p.posts);
+      var avg = (v != null && n) ? Math.round(v / n).toLocaleString("en-US") : '<span class="dash">—</span>';
+      [p.followers, p.views].forEach(function (x) { if (!has(x)) anyMissing = true; });
+      var url = safeUrl(p.profile);
+      var name = url ? '<a href="' + url + '">' + esc(p.platform) + "</a>" : esc(p.platform);
+      return '<div class="card"><h3 class="card-title serif">' + name + "</h3>" +
+        '<div class="kv metric"><span class="k">Followers</span><span class="v big">' + fmt(p.followers) + missingNote(p.followers) + "</span></div>" +
+        '<div class="kv metric"><span class="k">Total views</span><span class="v big">' + fmt(p.views) + missingNote(p.views) + "</span></div>" +
+        '<div class="kv"><span class="k">Avg views per post</span><span class="v">' + avg + "</span></div>" +
+        '<div class="kv"><span class="k">Posts</span><span class="v">' + fmt(p.posts) + "</span></div>" +
+        "</div>";
+    }).join("");
+    return section("platforms", "Platforms", s.updated || (anyMissing ? "Stats not pulled yet" : ""),
+      '<div class="grid three">' + cards + "</div>",
+      anyMissing ? FIRST : "");
+  }
+
+  function renderChart(hist) {
+    var days = ((hist && hist.days) || []).slice().sort(function (a, b) { return String(a.date).localeCompare(String(b.date)); });
+    var plats = [["tiktok", "TikTok", "tt"], ["youtube", "YouTube", "yt"], ["instagram", "Instagram", "ig"]];
+    var W = 900, H = 380, L = 70, R = 20, T = 20, B = 50;
+    function series(field) {
+      return plats.map(function (p) {
+        return { key: p[0], label: p[1], cls: p[2], pts: days.map(function (d, i) {
+          var o = d[p[0]] || {};
+          return { i: i, v: num(o[field]) };
+        }).filter(function (q) { return q.v != null; }) };
+      });
+    }
+    var views = series("views");
+    var followers = series("followers");
+    var useViews = views.some(function (s) { return s.pts.length; });
+    var data = useViews ? views : followers;
+    var fieldName = useViews ? "views" : "followers";
+    var all = [];
+    data.forEach(function (s) { s.pts.forEach(function (q) { all.push(q.v); }); });
+
+    var svg = '<svg viewBox="0 0 ' + W + " " + H + '" role="img" aria-label="Daily ' + fieldName + '">';
+    var maxV = all.length ? Math.max.apply(null, all) : 0;
+    var top = maxV > 0 ? maxV * 1.1 : 1;
+    for (var g = 0; g <= 3; g++) {
+      var y = T + (H - T - B) * g / 3;
+      svg += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y + '" y2="' + y + '" stroke="var(--line)" stroke-width="1.5"/>';
+      if (all.length) {
+        var val = top * (3 - g) / 3;
+        svg += '<text x="' + (L - 10) + '" y="' + (y + 6) + '" text-anchor="end" font-size="18" fill="var(--muted)">' + compact(val) + "</text>";
+      }
+    }
+    var n = days.length;
+    function X(i) { return n <= 1 ? (L + W - R) / 2 : L + (W - L - R) * i / (n - 1); }
+    function Y(v) { return T + (H - T - B) * (1 - v / top); }
+    var colors = { tt: "var(--ink)", yt: "var(--accent)", ig: "var(--muted)" };
+    var dashes = { tt: "", yt: ' stroke-dasharray="10 6"', ig: ' stroke-dasharray="2 6"' };
+    data.forEach(function (s) {
+      if (!s.pts.length) return;
+      var pts = s.pts.map(function (q) { return X(q.i).toFixed(1) + "," + Y(q.v).toFixed(1); }).join(" ");
+      svg += '<polyline fill="none" stroke="' + colors[s.cls] + '" stroke-width="3.5"' + dashes[s.cls] + ' points="' + pts + '"/>';
+      s.pts.forEach(function (q) { svg += '<circle cx="' + X(q.i).toFixed(1) + '" cy="' + Y(q.v).toFixed(1) + '" r="5" fill="' + colors[s.cls] + '"/>'; });
+    });
+    if (n) {
+      var idx = n <= 1 ? [0] : [0, n - 1];
+      if (n > 4) idx = [0, Math.floor((n - 1) / 2), n - 1];
+      idx.forEach(function (i) {
+        svg += '<text x="' + X(i).toFixed(1) + '" y="' + (H - 14) + '" text-anchor="middle" font-size="18" fill="var(--muted)">' + esc(shortDate(days[i].date)) + "</text>";
+      });
+    }
+    svg += "</svg>";
+    var legend = '<div class="legend">' + plats.map(function (p) { return '<span class="' + p[2] + '">' + p[1] + "</span>"; }).join("") + "</div>";
+    var cap = all.length
+      ? '<div class="cap">Daily total ' + fieldName + " per platform.</div>"
+      : '<div class="cap">The line fills in once daily history exists. ' + FIRST + ".</div>";
+    var stored = n + (n === 1 ? " day stored" : " days stored");
+    return section("chart", "Daily views and followers", stored, '<div class="chart">' + legend + svg + cap + "</div>");
+  }
+  function compact(v) {
+    if (v >= 1e6) return (v / 1e6).toFixed(v >= 1e7 ? 0 : 1).replace(/\.0$/, "") + "M";
+    if (v >= 1e3) return (v / 1e3).toFixed(v >= 1e4 ? 0 : 1).replace(/\.0$/, "") + "K";
+    return String(Math.round(v));
+  }
+  function shortDate(d) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || "");
+    if (!m) return d || "";
+    var names = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    return names[+m[2] - 1] + " " + (+m[3]);
+  }
+
+  function renderPosts(p) {
+    p = p || {};
+    var rows = p.rows || [];
+    var body;
+    if (!rows.length) body = '<p class="muted">Nothing published yet.</p>';
+    else body = rows.map(function (r) {
+      var pls = [["TikTok", r.tiktok, r.viewsTiktok], ["YouTube", r.youtube, r.viewsYoutube], ["Instagram", r.instagram, r.viewsInstagram]];
+      var links = pls.map(function (x) {
+        var url = safeUrl(x[1]);
+        var label = url ? '<a href="' + url + '">' + x[0] + "</a>" : '<span class="none">' + x[0] + " · not posted</span>";
+        return '<div class="pl">' + label + '<div class="views">' + (url ? fmt(x[2]) : '<span class="dash">—</span>') + "</div>" +
+          (url ? (has(x[2]) ? '<span class="small">views</span>' : '<span class="small">views · ' + FIRST + "</span>") : "") + "</div>";
+      }).join("");
+      return '<div class="post"><div class="name serif">' + esc(r.story) + '</div><p class="meta">' +
+        [r.song, r.date].filter(has).map(esc).join(" · ") + '</p><div class="links">' + links + "</div></div>";
+    }).join("");
+    return section("published", "Published", p.updated, body, rows.length ? rows.length + (rows.length === 1 ? " story" : " stories") + " posted" : "");
+  }
+
+  function renderPipeline(p) {
+    p = p || {};
+    var rows = p.rows || [];
+    var body = "";
+    if (has(p.nextDrop)) body += '<p class="note">Next drop: ' + esc(p.nextDrop) + (has(p.schedule) ? ". " + esc(p.schedule) : "") + "</p>";
+    if (!rows.length) body += '<p class="muted">Nothing in the pipeline.</p>';
+    body += rows.map(function (r) {
+      var failed = r.stage === "Failed";
+      return '<div class="pipe"><div class="stage' + (failed ? " failed" : "") + '">' + esc(r.stage) + "</div>" +
+        '<div><div class="name serif">' + esc(r.story) + '</div><div class="meta">' + esc(r.song || "") + "</div></div>" +
+        '<div class="when">' + (failed ? '<span class="small" style="font-size:17px">' : "") + esc(r.drop || "") + (failed ? "</span>" : "") + "</div></div>";
+    }).join("");
+    return section("pipeline", "Pipeline", p.updated, body);
+  }
+
+  function dropSlot(stamp) {
+    var m = /(\d{1,2}:\d{2}\s*[AP]M)\s*ET/.exec(stamp || "");
+    return m ? m[1].replace(/\s+/, " ") + " ET" : "";
+  }
+  function renderDropTimes(posts, pipe) {
+    var slots = ["9:15 AM ET", "2:15 PM ET", "6:15 PM ET"];
+    var rows = (posts && posts.rows) || [];
+    var cards = slots.map(function (slot) {
+      var vals = [];
+      rows.forEach(function (r) {
+        if (dropSlot(r.dropTime || r.drop) !== slot) return;
+        [r.viewsTiktok, r.viewsYoutube, r.viewsInstagram].forEach(function (v) { var n = num(v); if (n != null) vals.push(n); });
+      });
+      var avg = vals.length ? Math.round(vals.reduce(function (a, b) { return a + b; }, 0) / vals.length).toLocaleString("en-US") : '<span class="dash">—</span>';
+      var upcoming = ((pipe && pipe.rows) || []).filter(function (r) { return dropSlot(r.drop) === slot; }).map(function (r) { return r.story; });
+      return '<div class="card"><div class="serif" style="font-size:26px;margin-bottom:8px">' + slot + "</div>" +
+        '<div class="serif" style="font-size:44px;line-height:1.1">' + avg + "</div>" +
+        (vals.length ? '<span class="small">avg views per post, ' + vals.length + " recorded</span>" : '<span class="small">' + FIRST + "</span>") +
+        (upcoming.length ? '<p style="margin:12px 0 0;font-size:19px">Next: ' + upcoming.map(esc).join(", ") + "</p>" : "") +
+        "</div>";
+    }).join("");
+    return section("droptimes", "Drop time performance", "", '<div class="grid three">' + cards + "</div>", "Average views per post at each drop time.");
+  }
+
+  function renderSongs(r) {
+    var songs = (r && r.songs) || [];
+    var body = '<div class="grid two">' + songs.map(function (s) {
+      return '<div class="card"><h3 class="card-title serif">' + esc(s.song) + "</h3>" +
+        (has(s.title) ? '<p class="muted" style="margin:-4px 0 8px;font-size:19px">' + esc(s.title) + "</p>" : "") +
+        '<div class="kv"><span class="k">Weight</span><span class="v">' + fmt(s.weight) + "</span></div>" +
+        '<div class="kv"><span class="k">BPM</span><span class="v">' + fmt(s.bpm) + "</span></div>" +
+        '<div class="kv"><span class="k">Posted</span><span class="v">' + (has(s.posted) ? esc(s.posted) : '<span class="dash">—</span>') + "</span></div>" +
+        '<div class="kv"><span class="k">Queued</span><span class="v">' + (has(s.queued) ? esc(s.queued) : '<span class="dash">—</span>') + "</span></div>" +
+        '<div class="kv"><span class="k">Views</span><span class="v">' + fmt(s.views) + (has(s.views) ? "" : '<span class="small">' + FIRST + "</span>") + "</span></div>" +
+        "</div>";
+    }).join("") + "</div>";
+    return section("songs", "Song performance", "", body, songs.length + " songs in rotation. Weight is how often each song gets picked.");
+  }
+
+  function renderCompetitors(r, notes) {
+    r = r || {};
+    var accts = r.accounts || [];
+    var times = r.postingTimes || {};
+    var body = "";
+    if (notes && has(notes.competitors)) body += '<p class="notes" style="font-size:21px;max-width:70ch;margin:6px 0 18px">' + esc(notes.competitors) + "</p>";
+    body += '<table class="table"><thead><tr><th>Account</th><th>Followers</th><th class="num">Median views</th><th>Usual posting times (ET)</th><th class="num">Posts 24h</th><th class="num">Posts 72h</th><th>Last post</th></tr></thead><tbody>';
+    body += accts.map(function (a) {
+      var key = String(a.account || "").replace(/^@/, "");
+      var t = times[key] || {};
+      var url = safeUrl(a.profile) || (key ? "https://www.tiktok.com/@" + encodeURIComponent(key) : "");
+      if (key === "hardesthistory") url = "https://www.youtube.com/@hardesthistory";
+      return "<tr>" +
+        '<td class="main">' + (url ? '<a href="' + url + '">' + esc(a.account) + "</a>" : esc(a.account)) + "</td>" +
+        '<td data-label="Followers">' + fmt(a.followers) + (has(a.followers) ? "" : '<span class="sub">' + FIRST + "</span>") + "</td>" +
+        '<td class="num" data-label="Median views">' + fmt(a.medianViews) + "</td>" +
+        '<td data-label="Usual posting times">' + (has(t.times) ? esc(t.times) : '<span class="dash">—</span>') + (has(t.perDay) ? '<span class="sub">' + esc(t.perDay) + " posts/day</span>" : "") + "</td>" +
+        '<td class="num" data-label="Posts 24h">' + fmt(a.posts24h) + "</td>" +
+        '<td class="num" data-label="Posts 72h">' + fmt(a.posts72h) + "</td>" +
+        '<td data-label="Last post" style="white-space:nowrap">' + (has(a.lastPost) ? esc(a.lastPost) : '<span class="dash">—</span>') + "</td>" +
+        "</tr>";
+    }).join("");
+    body += "</tbody></table>";
+    return section("competitors", "Competitors", r.briefDate, body);
+  }
+
+  function renderTop(r) {
+    var vids = (r && r.topVideos) || [];
+    var body = vids.length ? vids.map(function (v) {
+      var url = safeUrl(v.url);
+      var title = url ? '<a href="' + url + '">' + esc(v.title) + "</a>" : esc(v.title);
+      var mult = has(v.vsMedian) ? " · <b>" + esc(v.vsMedian) + " median</b>" : "";
+      var meta = [has(v.views) ? fmt(v.views) + " views" : "", has(v.likes) ? fmt(v.likes) + " likes" : "", v.posted].filter(has).join(" · ");
+      return '<div class="vid"><p class="tag">' + esc(v.account) + " · " + esc(v.platform) + mult + '</p><p class="title serif">' + title + '</p><p class="meta">' + meta + "</p></div>";
+    }).join("") : '<p class="muted">No competitor videos recorded yet.</p>';
+    return section("top", "Competitor videos vs their median", r && r.briefDate, body, "How far each video beat (or missed) that account's usual views.");
+  }
+
+  function renderBank(r) {
+    r = r || {};
+    var done = r.storiesDone || [];
+    var body = '<div class="big-number serif">' + fmt(r.bankSize) + '</div><p class="muted" style="margin:0 0 12px">stories in the bank</p>' +
+      (done.length ? '<p style="margin:0 0 24px">Done or queued: ' + done.map(esc).join(", ") + "</p>" : "");
+    return section("bank", "Story bank", "", body);
+  }
+
+  function renderNotes(n) {
+    n = n || {};
+    var body = '<div class="notes">';
+    [["Trends", n.trends], ["Competitors", n.competitors], ["Plan", n.plan]].forEach(function (x) {
+      body += "<h3>" + x[0] + "</h3><p>" + (has(x[1]) ? esc(x[1]) : '<span class="muted">Nothing noted yet.</span>') + "</p>";
+    });
+    body += "</div><div style='height:24px'></div>";
+    return section("notes", "Trends and plan", n.updated, body);
+  }
+
+  function load() {
+    var bust = "?t=" + Date.now();
+    Promise.all([
+      fetch("data.json" + bust, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("data.json " + r.status); return r.json(); }),
+      fetch("history.json" + bust, { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : { days: [] }; }).catch(function () { return { days: [] }; })
+    ]).then(function (res) {
+      var d = res[0], hist = res[1];
+      var stamps = [d.pipeline && d.pipeline.updated, d.posts && d.posts.updated].filter(has);
+      document.getElementById("updated").textContent = stamps.length ? "Updated " + stamps[0] : "";
+      document.getElementById("content").innerHTML =
+        renderNext(d.pipeline) +
+        renderProblems(d.problems) +
+        renderPlatforms(d.stats) +
+        renderChart(hist) +
+        renderPosts(d.posts) +
+        renderPipeline(d.pipeline) +
+        renderDropTimes(d.posts, d.pipeline) +
+        renderSongs(d.research) +
+        renderCompetitors(d.research, d.notes) +
+        renderTop(d.research) +
+        renderBank(d.research) +
+        renderNotes(d.notes);
+    }).catch(function (e) {
+      document.getElementById("content").innerHTML = '<p class="load-err">Could not load the dashboard data (' + esc(e.message) + "). Reload to try again.</p>";
+    });
+  }
+
+  if (stored()) unlock();
+  else { lock.hidden = false; setTimeout(function () { var p = document.getElementById("pw"); if (p) p.focus(); }, 50); }
+})();
+</script>
+</body>
+</html>
