@@ -184,6 +184,30 @@
   .problem { border-left: 4px solid var(--bad); background: var(--card); padding: 14px 18px; margin: 0 0 12px; }
   .problem .meta { color: var(--muted); font-size: 17px; }
 
+  /* Videos */
+  .video-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; margin: 20px 0 28px; }
+  .video-card { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; background: var(--card); border: 1px solid var(--line); overflow: hidden; }
+  .video-card video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: contain; background: #141311; }
+  .video-info { padding: 20px; min-width: 0; overflow-wrap: break-word; }
+  .video-card h3 { font-size: 28px; line-height: 1.15; margin: 0 0 14px; font-weight: 500; }
+  .video-info p { font-size: 20px; line-height: 1.4; margin: 0 0 12px; }
+  .video-info .video-song { color: var(--muted); }
+  .video-info .video-status { color: var(--accent); font-weight: 600; margin-bottom: 0; }
+  .video-info .video-status.posted { color: var(--ink); }
+  .video-links { display: flex; flex-wrap: wrap; gap: 4px 20px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 19px; }
+  .video-links a { display: inline-block; padding: 5px 0; }
+  @media (min-width: 560px) {
+    .video-card { grid-template-columns: minmax(0, 44%) minmax(0, 1fr); }
+    .video-card video { align-self: center; }
+    .video-info { align-self: center; padding: 24px; }
+  }
+  @media (min-width: 1000px) {
+    .video-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .video-card { grid-template-columns: minmax(0, 45%) minmax(0, 1fr); }
+    .video-info { padding: 20px; }
+    .video-links { flex-direction: column; gap: 0; }
+  }
+
   footer { padding: 36px 0 0; color: var(--muted); font-size: 17px; }
   .load-err { padding: 30px 0; color: var(--bad); font-size: 21px; }
 </style>
@@ -214,6 +238,7 @@
     <p class="updated" id="updated"></p>
   </header>
   <nav class="toc" aria-label="Sections">
+    <a href="#videos">Videos</a>
     <a href="#platforms">Platforms</a>
     <a href="#chart">Chart</a>
     <a href="#published">Published</a>
@@ -311,6 +336,46 @@
     h += "</div>";
     return h;
   }
+
+  function renderVideos(videos) {
+    videos = videos || [];
+    function media(u) {
+      return /^videos\/[A-Za-z0-9_-]+\.(mp4|jpg)(\?v=[A-Za-z0-9]+)?$/.test(u || "") ? esc(u) : "";
+    }
+    var ready = videos.filter(function (v) { return v.status === "ready"; }).length;
+    var posted = videos.length - ready;
+    var body;
+    if (!videos.length) {
+      body = '<p class="note">No videos are ready yet.</p>';
+    } else {
+      body = '<div class="video-grid">' + videos.map(function (v) {
+        var src = media(v.src), poster = media(v.poster);
+        var links = [];
+        if (v.status === "posted") {
+          [["tiktok", "TikTok"], ["youtube", "YouTube"], ["instagram", "Instagram"], ["facebook", "Facebook"]].forEach(function (p) {
+            var url = safeUrl(v[p[0]]);
+            if (url) links.push('<a href="' + url + '" target="_blank" rel="noopener noreferrer">' + p[1] + "</a>");
+          });
+        }
+        return '<article class="video-card">' +
+          '<video controls playsinline preload="metadata" width="720" height="1280" src="' + src + '"' +
+          (poster ? ' poster="' + poster + '"' : "") + ' aria-label="' + esc(v.story) + '">Your browser cannot play this video.</video>' +
+          '<div class="video-info"><h3 class="serif">' + esc(v.story) + "</h3>" +
+          '<p class="video-song">Song: ' + (has(v.song) ? esc(v.song) : "—") + "</p>" +
+          '<p class="video-status' + (v.status === "posted" ? " posted" : "") + '">' + esc(v.statusText) + "</p>" +
+          (links.length ? '<div class="video-links">' + links.join("") + "</div>" : "") +
+          "</div></article>";
+      }).join("") + "</div>";
+    }
+    return section("videos", "Videos", videos.length ? ready + " ready · " + posted + " posted" : "", body);
+  }
+
+  document.addEventListener("play", function (e) {
+    if (!e.target || e.target.tagName !== "VIDEO") return;
+    Array.prototype.forEach.call(document.querySelectorAll("#videos video"), function (v) {
+      if (v !== e.target) v.pause();
+    });
+  }, true);
 
   function renderProblems(pr) {
     var items = (pr && pr.items) || [];
@@ -552,6 +617,7 @@
       var stamps = [d.pipeline && d.pipeline.updated, d.posts && d.posts.updated].filter(has);
       document.getElementById("updated").textContent = stamps.length ? "Updated " + stamps[0] : "";
       document.getElementById("content").innerHTML =
+        renderVideos(d.videos) +
         renderNext(d.pipeline) +
         renderProblems(d.problems) +
         renderPlatforms(d.stats) +
