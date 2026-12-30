@@ -214,6 +214,39 @@
 
   footer { padding: 36px 0 0; color: var(--muted); font-size: 17px; }
   .load-err { padding: 30px 0; color: var(--bad); font-size: 21px; }
+
+  /* Channel tabs */
+  .channel-tabs { display: flex; gap: 8px 32px; flex-wrap: wrap; padding-top: 22px; border-bottom: 1px solid var(--line); }
+  .channel-tabs a { display: block; padding: 12px 0; margin-bottom: -1px; border-bottom: 4px solid transparent; color: var(--muted); text-decoration: none; font-size: 23px; font-weight: 500; line-height: 1.3; }
+  .channel-tabs a:hover { color: var(--ink); }
+  .channel-tabs a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--line-strong); font-weight: 600; }
+  .channel-tabs a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  @media (max-width: 420px) { .channel-tabs { column-gap: 24px; } .channel-tabs a { font-size: 21px; } }
+
+  /* Vasya */
+  .vasya-accounts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 20px 0 28px; background: var(--card); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+  .vasya-accounts > div { padding: 16px 18px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); min-width: 0; }
+  .vasya-accounts a { font-size: 24px; }
+  .vasya-accounts .account-note { font-size: 19px; color: var(--muted); margin: 2px 0 0; }
+  @media (min-width: 760px) { .vasya-accounts { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .vasya-video { display: grid; grid-template-columns: minmax(0, 1fr); background: var(--card); border: 1px solid var(--line); margin: 20px 0 28px; overflow: hidden; }
+  .vasya-video video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: contain; background: #141311; align-self: center; }
+  .vasya-video-info { padding: 22px; min-width: 0; overflow-wrap: break-word; }
+  .vasya-video-info h3 { font-size: 32px; line-height: 1.15; margin: 0 0 12px; font-weight: 500; }
+  .vasya-video-info .video-status { font-size: 21px; font-weight: 600; color: var(--accent); margin: 0 0 20px; }
+  .vasya-video-info .video-status.posted { color: var(--ink); }
+  .vasya-posts { margin: 0; border-top: 1px solid var(--line); }
+  .vasya-posts > div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 21px; }
+  .vasya-posts > div:last-child { border-bottom: 0; }
+  .vasya-posts dt { font-weight: 500; }
+  .vasya-posts dd { margin: 0; }
+  .vasya-posts .none { color: var(--muted); }
+  .vasya-posts h4 { margin: 16px 0 2px; font-size: 20px; font-weight: 600; }
+  @media (min-width: 640px) {
+    .vasya-video.has-media { grid-template-columns: minmax(0, 340px) minmax(0, 1fr); }
+    .vasya-video-info { padding: 28px; align-self: center; }
+  }
+
 </style>
 </head>
 <body>
@@ -235,6 +268,11 @@
 </div>
 
 <main id="app" class="wrap" hidden>
+  <nav class="channel-tabs" aria-label="Channels">
+    <a href="#history" id="tab-history" aria-current="page">History On Beat</a>
+    <a href="#vasya" id="tab-vasya">Vasya</a>
+  </nav>
+  <div id="history-panel">
   <header class="top">
     <p class="eyebrow">Faceless 3D history</p>
     <h1 class="serif">History On Beat</h1>
@@ -256,6 +294,18 @@
   </nav>
   <div id="content"></div>
   <footer>History On Beat dashboard. Numbers come only from recorded stats; a dash means not recorded yet.</footer>
+  </div>
+
+  <div id="vasya-panel" hidden>
+    <header class="top">
+      <p class="eyebrow">Comedy shorts</p>
+      <h1 class="serif">Vasya</h1>
+      <p class="handle">@vasyafrombrighton</p>
+      <p class="updated" id="vasya-updated"></p>
+    </header>
+    <div id="vasya-content"></div>
+    <footer>Vasya dashboard.</footer>
+  </div>
 </main>
 
 <script>
@@ -391,7 +441,7 @@
 
   document.addEventListener("play", function (e) {
     if (!e.target || e.target.tagName !== "VIDEO") return;
-    Array.prototype.forEach.call(document.querySelectorAll("#videos video"), function (v) {
+    Array.prototype.forEach.call(document.querySelectorAll("#videos video, #vasya-videos video"), function (v) {
       if (v !== e.target) v.pause();
     });
   }, true);
@@ -626,6 +676,84 @@
     return section("notes", "Trends and plan", n.updated, body);
   }
 
+  // ---------- Vasya and channel tabs ----------
+  var VASYA_PLATFORMS = [["tiktok", "TikTok"], ["youtube", "YouTube"], ["instagram", "Instagram"], ["facebook", "Facebook"]];
+
+  function renderVasya(data) {
+    data = data || {};
+    var accounts = data.accounts || [];
+    var videos = data.videos || [];
+    function media(u) {
+      return /^videos\/[A-Za-z0-9_-]+\.(mp4|jpg)(\?v=[A-Za-z0-9]+)?$/.test(u || "") ? esc(u) : "";
+    }
+    var accountHtml = '<div class="vasya-accounts">' + accounts.map(function (a) {
+      var url = safeUrl(a.url);
+      return '<div>' + (url ? '<a href="' + url + '" target="_blank" rel="noopener noreferrer">' + esc(a.name) + '</a>' : esc(a.name)) +
+        (a.status === "setting up" ? '<p class="account-note">Setting up</p>' : "") + '</div>';
+    }).join("") + "</div>";
+
+    function postList(v) {
+      return '<dl class="vasya-posts">' + VASYA_PLATFORMS.map(function (p) {
+        var url = safeUrl((v.posts || {})[p[0]]);
+        var missing = p[0] === "instagram" && accounts.some(function (a) { return a.platform === "instagram" && a.status === "setting up"; })
+          ? "Account setting up" : "Not posted";
+        return "<div><dt>" + p[1] + "</dt><dd>" +
+          (url ? '<a href="' + url + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(p[1] + " post: " + v.title) + '">View post</a>'
+               : '<span class="none">' + missing + "</span>") +
+          "</dd></div>";
+      }).join("") + "</dl>";
+    }
+
+    function card(v) {
+      var src = v.archived || v.status === "rendering" ? "" : media(v.src);
+      var poster = media(v.poster);
+      var labels = { ready: "Ready", posted: "Posted", rendering: "Rendering" };
+      var status = v.status === "posted" && has(v.statusText) ? v.statusText : (labels[v.status] || v.status || "");
+      return '<article class="vasya-video' + (src ? " has-media" : "") + '">' +
+        (src ? '<video controls playsinline preload="metadata" width="720" height="1280" src="' + src + '"' +
+          (poster ? ' poster="' + poster + '"' : "") + ' aria-label="' + esc(v.title) + '">Your browser cannot play this video.</video>' : "") +
+        '<div class="vasya-video-info"><h3 class="serif">' + esc(v.title) + "</h3>" +
+        '<p class="video-status' + (v.status === "posted" ? " posted" : "") + '">' + esc(status) + "</p>" +
+        postList(v) + "</div></article>";
+    }
+
+    var current = videos.filter(function (v) { return !v.archived; });
+    var archived = videos.filter(function (v) { return v.archived; });
+    var body = current.length ? current.map(card).join("") : '<p class="note">' +
+      (archived.length ? "No recent videos." : "No videos yet.") + "</p>";
+    if (archived.length) {
+      body += '<details class="earlier-videos"><summary>Earlier videos (' + archived.length + ")</summary>" +
+        archived.map(card).join("") + "</details>";
+    }
+    var counts = ["ready", "posted", "rendering"].map(function (st) {
+      var n = current.filter(function (v) { return v.status === st; }).length;
+      return n ? n + " " + st : "";
+    }).filter(Boolean).join(" · ");
+    return section("vasya-accounts", "Accounts", "", accountHtml) +
+      section("vasya-videos", "Videos", counts, body);
+  }
+
+  var previousTab = null;
+  function showTab() {
+    var isVasya = location.hash === "#vasya";
+    var tab = isVasya ? "vasya" : "history";
+    var historyPanel = document.getElementById("history-panel");
+    var vasyaPanel = document.getElementById("vasya-panel");
+    historyPanel.hidden = isVasya;
+    vasyaPanel.hidden = !isVasya;
+    [["tab-history", !isVasya], ["tab-vasya", isVasya]].forEach(function (t) {
+      var link = document.getElementById(t[0]);
+      if (t[1]) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    });
+    document.title = (isVasya ? "Vasya" : "History On Beat") + " · Dashboard";
+    Array.prototype.forEach.call((isVasya ? historyPanel : vasyaPanel).querySelectorAll("video"), function (v) { v.pause(); });
+    if (previousTab !== null && previousTab !== tab) window.scrollTo(0, 0);
+    previousTab = tab;
+  }
+  window.addEventListener("hashchange", showTab);
+  showTab();
+
   function load() {
     var bust = "?t=" + Date.now();
     Promise.all([
@@ -649,6 +777,12 @@
         renderTop(d.research) +
         renderBank(d.research) +
         renderNotes(d.notes);
+      document.getElementById("vasya-updated").textContent = document.getElementById("updated").textContent;
+      try {
+        document.getElementById("vasya-content").innerHTML = renderVasya(d.vasya);
+      } catch (e) {
+        document.getElementById("vasya-content").innerHTML = '<p class="load-err">Could not load the Vasya dashboard (' + esc(e.message) + "). Reload to try again.</p>";
+      }
     }).catch(function (e) {
       document.getElementById("content").innerHTML = '<p class="load-err">Could not load the dashboard data (' + esc(e.message) + "). Reload to try again.</p>";
     });
