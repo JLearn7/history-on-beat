@@ -1,24 +1,6 @@
 {
   "videos": [
     {
-      "slug": "bessie-coleman",
-      "story": "Bessie Coleman",
-      "song": "Imitadora",
-      "src": "videos/bessie-coleman.mp4?v=eb0bc69f79e2",
-      "poster": "videos/bessie-coleman.jpg?v=eb0bc69f79e2",
-      "tiktok": "",
-      "youtube": "",
-      "instagram": "",
-      "status": "ready",
-      "drop": "Dec 31, 2026, 9:15 AM ET",
-      "posted": "",
-      "statusText": "Ready – drops Dec 31, 2026, 9:15 AM ET",
-      "sourceHash": "1b2d7582b7e417dabb20900acffdb6697a97702d63855d7f8187e9c04fb1e129",
-      "encoding": "web-720x1280-9mb-v1",
-      "version": "eb0bc69f79e2",
-      "size": 8909770
-    },
-    {
       "slug": "peter-strelzyk",
       "story": "Peter Strelzyk",
       "song": "Versatile",
@@ -28,9 +10,9 @@
       "youtube": "",
       "instagram": "",
       "status": "ready",
-      "drop": "Dec 31, 2026, 2:15 PM ET",
+      "drop": "Dec 31, 2026, 9:15 AM ET",
       "posted": "",
-      "statusText": "Ready – drops Dec 31, 2026, 2:15 PM ET",
+      "statusText": "Ready – drops Dec 31, 2026, 9:15 AM ET",
       "sourceHash": "729ee8289b4c9dca82927cfa4ee644635f86ec93ff30beeaf7e5174d2669fea8",
       "encoding": "web-720x1280-9mb-v1",
       "version": "1deb8711ecca",
@@ -46,9 +28,9 @@
       "youtube": "",
       "instagram": "",
       "status": "ready",
-      "drop": "Dec 31, 2026, 6:15 PM ET",
+      "drop": "Dec 31, 2026, 2:15 PM ET",
       "posted": "",
-      "statusText": "Ready – drops Dec 31, 2026, 6:15 PM ET",
+      "statusText": "Ready – drops Dec 31, 2026, 2:15 PM ET",
       "sourceHash": "7239679d5f2abe1d2e2b7fa1f5b306aee8f75041b5f2b823c437bb80505a7a8f",
       "encoding": "web-720x1280-9mb-v1",
       "version": "3fb54f5943b9",
@@ -64,13 +46,32 @@
       "youtube": "",
       "instagram": "",
       "status": "ready",
-      "drop": "Jan 1, 2027, 9:15 AM ET",
+      "drop": "Dec 31, 2026, 6:15 PM ET",
       "posted": "",
-      "statusText": "Ready – drops Jan 1, 2027, 9:15 AM ET",
+      "statusText": "Ready – drops Dec 31, 2026, 6:15 PM ET",
       "sourceHash": "1092c34c735039a7cd283fb4e9606f8a2352b2d2f021ad010499c72a38886811",
       "encoding": "web-720x1280-9mb-v1",
       "version": "355c73f66fbe",
       "size": 8940728
+    },
+    {
+      "slug": "bessie-coleman",
+      "story": "Bessie Coleman",
+      "song": "Imitadora",
+      "src": "videos/bessie-coleman.mp4?v=eb0bc69f79e2",
+      "poster": "videos/bessie-coleman.jpg?v=eb0bc69f79e2",
+      "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725243136439520525",
+      "youtube": "https://youtube.com/shorts/RlLWudnTCKo",
+      "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhl15WVht5R/",
+      "status": "posted",
+      "drop": "",
+      "posted": "Dec 30, 2026",
+      "postedISO": "2026-12-30",
+      "statusText": "Posted Dec 30, 2026",
+      "sourceHash": "1b2d7582b7e417dabb20900acffdb6697a97702d63855d7f8187e9c04fb1e129",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "eb0bc69f79e2",
+      "size": 8909770
     },
     {
       "slug": "poon-lim",
@@ -158,7 +159,7 @@
     ]
   },
   "posts": {
-    "updated": "Dec 30, 2026, 6:32 PM ET",
+    "updated": "Dec 30, 2026, 6:37 PM ET",
     "rows": [
       {
         "story": "Ada Blackjack",
@@ -183,6 +184,17 @@
         "viewsInstagram": ""
       },
       {
+        "story": "Bessie Coleman",
+        "song": "Imitadora",
+        "date": "Dec 30, 2026",
+        "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725243136439520525",
+        "youtube": "https://youtube.com/shorts/RlLWudnTCKo",
+        "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhl15WVht5R/",
+        "viewsTiktok": "",
+        "viewsYoutube": "",
+        "viewsInstagram": ""
+      },
+      {
         "story": "Roy Sullivan",
         "song": "Versatile",
         "date": "Dec 29, 2026",
@@ -196,33 +208,27 @@
     ]
   },
   "pipeline": {
-    "updated": "Dec 30, 2026, 6:32 PM ET",
+    "updated": "Dec 30, 2026, 6:37 PM ET",
     "nextDrop": "Dec 31, 2026, 9:15 AM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
       {
-        "story": "Bessie Coleman",
-        "song": "Imitadora",
-        "stage": "Ready",
-        "drop": "Dec 31, 2026, 9:15 AM ET"
-      },
-      {
         "story": "Peter Strelzyk",
         "song": "Versatile",
         "stage": "Ready",
-        "drop": "Dec 31, 2026, 2:15 PM ET"
+        "drop": "Dec 31, 2026, 9:15 AM ET"
       },
       {
         "story": "Elizabeth Whitney Williams",
         "song": "Amostra",
         "stage": "Ready",
-        "drop": "Dec 31, 2026, 6:15 PM ET"
+        "drop": "Dec 31, 2026, 2:15 PM ET"
       },
       {
         "story": "Alexandra David-Néel",
         "song": "Bailão",
         "stage": "Ready",
-        "drop": "Jan 1, 2027, 9:15 AM ET"
+        "drop": "Dec 31, 2026, 6:15 PM ET"
       }
     ]
   },
@@ -233,11 +239,11 @@
     "plan": "Same video on TikTok, YouTube, Instagram and Facebook, 3 drops a day at 9:15 AM, 2:15 PM and 6:15 PM ET. Ada Blackjack was posted this morning. Next up: Poon Lim (2:15 PM ET) and Bessie Coleman (6:15 PM ET) on Dec 30. On Thu Dec 31, pick the best organic video for a roughly $25 TikTok Promote with the More followers goal."
   },
   "problems": {
-    "updated": "Dec 30, 2026, 6:32 PM ET",
+    "updated": "Dec 30, 2026, 6:37 PM ET",
     "items": []
   },
   "research": {
-    "updated": "Dec 30, 2026, 6:32 PM ET",
+    "updated": "Dec 30, 2026, 6:37 PM ET",
     "briefDate": "Dec 30, 2026, 5:26 AM ET",
     "topVideos": [
       {
@@ -406,8 +412,8 @@
         "title": "IMITADORA FUNK (Slowed)",
         "weight": "15%",
         "bpm": "112",
-        "posted": "",
-        "queued": "Bessie Coleman"
+        "posted": "Bessie Coleman",
+        "queued": ""
       },
       {
         "song": "Vandela",
