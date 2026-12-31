@@ -159,7 +159,7 @@
     ]
   },
   "posts": {
-    "updated": "Dec 30, 2026, 10:03 PM ET",
+    "updated": "Dec 31, 2026, 6:20 AM ET",
     "rows": [
       {
         "story": "Ada Blackjack",
@@ -208,7 +208,7 @@
     ]
   },
   "pipeline": {
-    "updated": "Dec 30, 2026, 10:03 PM ET",
+    "updated": "Dec 31, 2026, 6:20 AM ET",
     "nextDrop": "Dec 31, 2026, 9:15 AM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
@@ -229,6 +229,24 @@
         "song": "Bailão",
         "stage": "Ready",
         "drop": "Dec 31, 2026, 6:15 PM ET"
+      },
+      {
+        "story": "Nakahama Manjirō",
+        "song": "Sacanagem",
+        "stage": "Rendering",
+        "drop": "Jan 1, 2027, 9:15 AM ET"
+      },
+      {
+        "story": "Maria van Reigersberch",
+        "song": "",
+        "stage": "Picked",
+        "drop": "Jan 1, 2027, 2:15 PM ET"
+      },
+      {
+        "story": "Mina Benson Hubbard",
+        "song": "",
+        "stage": "Picked",
+        "drop": "Jan 1, 2027, 6:15 PM ET"
       }
     ]
   },
@@ -239,142 +257,222 @@
     "plan": "Double down on survival stories like Roy Sullivan and Poon Lim, which lead total views, mostly from YouTube. Keep the same video on TikTok, YouTube, Instagram and Facebook. Next drops on Thu Dec 31: Peter Strelzyk at 9:15 AM, Elizabeth Whitney Williams at 2:15 PM, and Alexandra David-Néel at 6:15 PM ET. For the planned roughly $25 TikTok Promote with the More followers goal, Roy Sullivan is the best TikTok video so far at 207 views."
   },
   "problems": {
-    "updated": "Dec 30, 2026, 10:03 PM ET",
+    "updated": "Dec 31, 2026, 6:20 AM ET",
     "items": []
   },
   "research": {
-    "updated": "Dec 30, 2026, 10:03 PM ET",
-    "briefDate": "Dec 30, 2026, 5:26 AM ET",
+    "updated": "Dec 31, 2026, 6:20 AM ET",
+    "briefDate": "Dec 31, 2026, 6:13 AM ET",
     "topVideos": [
-      {
-        "account": "@thatbritishguy10",
-        "platform": "TikTok",
-        "title": "How does the US Army feed its soldiers?",
-        "views": "3,100,000",
-        "likes": "312,700",
-        "posted": "2026-12-27 15:00",
-        "vsMedian": "8.90x",
-        "url": "https://www.tiktok.com/@thatbritishguy10/video/7723628920565812502"
-      },
       {
         "account": "@supreme_scenes",
         "platform": "TikTok",
         "title": "The story of Tilly Smith!",
-        "views": "1,100,000",
-        "likes": "221,900",
+        "views": "1,300,000",
+        "likes": "263,500",
         "posted": "2026-12-28 21:21",
-        "vsMedian": "2.86x",
+        "vsMedian": "3.29x",
         "url": "https://www.tiktok.com/@supreme_scenes/video/7724545457556360461"
       },
       {
         "account": "@supreme_scenes",
         "platform": "TikTok",
         "title": "The story of Nellie Bly!",
-        "views": "982,000",
-        "likes": "219,100",
+        "views": "1,100,000",
+        "likes": "252,700",
         "posted": "2026-12-28 23:11",
-        "vsMedian": "2.55x",
+        "vsMedian": "2.79x",
         "url": "https://www.tiktok.com/@supreme_scenes/video/7724573762527497486"
       },
       {
-        "account": "@bizzarehistory.tv",
+        "account": "@thatbritishguy10",
         "platform": "TikTok",
-        "title": "It tasted like raspberries. It killed more than 100 people. 🍓",
-        "views": "2,300,000",
-        "likes": "300,300",
-        "posted": "2026-12-27 17:50",
-        "vsMedian": "1.77x",
-        "url": "https://www.tiktok.com/@bizzarehistory.tv/video/7724120040764738855"
+        "title": "How did the US capture a sitting president?",
+        "views": "796,200",
+        "likes": "86,000",
+        "posted": "2026-12-30 07:12",
+        "vsMedian": "2.58x",
+        "url": "https://www.tiktok.com/@thatbritishguy10/video/7725068703057939734"
       },
       {
-        "account": "@plmadafaka",
-        "platform": "TikTok",
-        "title": "Through the Eyes of Winged Hussar",
-        "views": "608,600",
-        "likes": "59,400",
-        "posted": "2026-12-27 15:11",
-        "vsMedian": "1.59x",
-        "url": "https://www.tiktok.com/@plmadafaka/video/7724078880666963233"
-      },
-      {
-        "account": "@plmadafaka",
-        "platform": "TikTok",
-        "title": "Rudy, Alek i Zośka",
-        "views": "595,200",
-        "likes": "94,600",
-        "posted": "2026-12-29 04:52",
-        "vsMedian": "1.55x",
-        "url": "https://www.tiktok.com/@plmadafaka/video/7724661542611864854"
+        "account": "@hardesthistory",
+        "platform": "YouTube",
+        "title": "She Told The Gestapo She Was Mrs. CHURCHILL",
+        "views": "523,158",
+        "likes": "28,171",
+        "posted": "2026-12-28 08:00",
+        "vsMedian": "2.53x",
+        "url": "https://www.youtube.com/shorts/_2WxSVE3qH4"
       },
       {
         "account": "@supreme_scenes",
         "platform": "TikTok",
         "title": "The story of Anna Bagenholm!",
-        "views": "579,200",
-        "likes": "88,700",
+        "views": "779,100",
+        "likes": "120,100",
         "posted": "2026-12-29 10:39",
-        "vsMedian": "1.50x",
+        "vsMedian": "1.97x",
         "url": "https://www.tiktok.com/@supreme_scenes/video/7724750896600534286"
       },
       {
         "account": "@hardesthistory",
         "platform": "YouTube",
-        "title": "He Survived Hiroshima. Then He Went Home To NAGASAKI",
-        "views": "655,894",
-        "likes": "42,120",
-        "posted": "2026-12-27 12:00",
-        "vsMedian": "1.41x",
-        "url": "https://www.youtube.com/shorts/K2wVsQl8dDQ"
+        "title": "Her Boss Made Her Lick RADIOACTIVE Paint",
+        "views": "370,713",
+        "likes": "23,517",
+        "posted": "2026-12-29 20:38",
+        "vsMedian": "1.79x",
+        "url": "https://www.youtube.com/shorts/MMKYe56mWO0"
       },
       {
         "account": "@supreme_scenes",
         "platform": "TikTok",
         "title": "The story of Anatoli Burgoski!",
-        "views": "281,900",
-        "likes": "32,100",
+        "views": "555,200",
+        "likes": "62,600",
         "posted": "2026-12-29 19:19",
-        "vsMedian": "0.73x",
+        "vsMedian": "1.41x",
         "url": "https://www.tiktok.com/@supreme_scenes/video/7724885089586318605"
+      },
+      {
+        "account": "@hardesthistory",
+        "platform": "YouTube",
+        "title": "A Whole Country STOPS For This Man Every Year",
+        "views": "274,569",
+        "likes": "15,989",
+        "posted": "2026-12-28 11:41",
+        "vsMedian": "1.33x",
+        "url": "https://www.youtube.com/shorts/ATRxhBblIKY"
+      },
+      {
+        "account": "@hardesthistory",
+        "platform": "YouTube",
+        "title": "This Doctor Went Where Chernobyl's ROBOTS Died",
+        "views": "236,831",
+        "likes": "10,374",
+        "posted": "2026-12-30 08:00",
+        "vsMedian": "1.14x",
+        "url": "https://www.youtube.com/shorts/tPM1r6vHMFY"
+      },
+      {
+        "account": "@plmadafaka",
+        "platform": "TikTok",
+        "title": "Rudy, Alek i Zośka",
+        "views": "729,400",
+        "likes": "115,200",
+        "posted": "2026-12-29 04:52",
+        "vsMedian": "1.12x",
+        "url": "https://www.tiktok.com/@plmadafaka/video/7724661542611864854"
+      },
+      {
+        "account": "@plmadafaka",
+        "platform": "TikTok",
+        "title": "Odette Sansom",
+        "views": "597,700",
+        "likes": "84,800",
+        "posted": "2026-12-30 11:55",
+        "vsMedian": "0.92x",
+        "url": "https://www.tiktok.com/@plmadafaka/video/7725081321718009110"
       },
       {
         "account": "@supreme_scenes",
         "platform": "TikTok",
-        "title": "The story of Blanche Monnier",
-        "views": "274,600",
-        "likes": "42,000",
-        "posted": "2026-12-29 13:48",
+        "title": "He’s a hero!",
+        "views": "327,300",
+        "likes": "51,400",
+        "posted": "2026-12-30 10:05",
+        "vsMedian": "0.83x",
+        "url": "https://www.tiktok.com/@supreme_scenes/video/7725113316745415949"
+      },
+      {
+        "account": "@plmadafaka",
+        "platform": "TikTok",
+        "title": "Tsutomu Yamaguchi",
+        "views": "538,900",
+        "likes": "80,500",
+        "posted": "2026-12-30 07:54",
+        "vsMedian": "0.83x",
+        "url": "https://www.tiktok.com/@plmadafaka/video/7725079689404124439"
+      },
+      {
+        "account": "@bizzarehistory.tv",
+        "platform": "TikTok",
+        "title": "They filled bombs for the war. The powder turned their skin bright yellow. 💛",
+        "views": "1,000,000",
+        "likes": "151,300",
+        "posted": "2026-12-30 17:49",
         "vsMedian": "0.71x",
-        "url": "https://www.tiktok.com/@supreme_scenes/video/7724799736754081038"
+        "url": "https://www.tiktok.com/@bizzarehistory.tv/video/7725233056122031393"
+      },
+      {
+        "account": "@plmadafaka",
+        "platform": "TikTok",
+        "title": "Simo Häyhä",
+        "views": "433,000",
+        "likes": "76,400",
+        "posted": "2026-12-30 15:55",
+        "vsMedian": "0.67x",
+        "url": "https://www.tiktok.com/@plmadafaka/video/7725082731650108694"
+      },
+      {
+        "account": "@plmadafaka",
+        "platform": "TikTok",
+        "title": "Grace Fryer, Radium Girls",
+        "views": "434,400",
+        "likes": "52,500",
+        "posted": "2026-12-30 09:55",
+        "vsMedian": "0.67x",
+        "url": "https://www.tiktok.com/@plmadafaka/video/7725080576423660802"
+      },
+      {
+        "account": "@supreme_scenes",
+        "platform": "TikTok",
+        "title": "The story of Bahia Bakari!",
+        "views": "230,900",
+        "likes": "33,300",
+        "posted": "2026-12-30 13:59",
+        "vsMedian": "0.59x",
+        "url": "https://www.tiktok.com/@supreme_scenes/video/7725173682728865037"
+      },
+      {
+        "account": "@thatbritishguy10",
+        "platform": "TikTok",
+        "title": "What was it like to see a tank for the first time?",
+        "views": "172,800",
+        "likes": "19,500",
+        "posted": "2026-12-30 11:56",
+        "vsMedian": "0.56x",
+        "url": "https://www.tiktok.com/@thatbritishguy10/video/7725142077964619030"
       }
     ],
     "accounts": [
       {
         "account": "@supreme_scenes",
-        "medianViews": "385,100",
-        "posts24h": "6",
-        "posts72h": "10",
-        "lastPost": "2026-12-29 19:19"
+        "medianViews": "394,700",
+        "posts24h": "5",
+        "posts72h": "15",
+        "lastPost": "2026-12-30 23:57"
       },
       {
         "account": "@plmadafaka",
-        "medianViews": "383,550",
-        "posts24h": "0",
-        "posts72h": "2",
-        "lastPost": "2026-12-29 04:52"
+        "medianViews": "650,350",
+        "posts24h": "5",
+        "posts72h": "6",
+        "lastPost": "2026-12-30 20:00"
       },
       {
         "account": "@thatbritishguy10",
-        "medianViews": "348,150",
-        "posts24h": "2",
-        "posts72h": "8",
-        "lastPost": "2026-12-29 12:45"
+        "medianViews": "308,800",
+        "posts24h": "5",
+        "posts72h": "10",
+        "lastPost": "2026-12-31 03:00"
       },
       {
         "account": "@bizzarehistory.tv",
-        "medianViews": "1,300,000",
-        "posts24h": "0",
+        "medianViews": "1,400,000",
+        "posts24h": "2",
         "posts72h": "4",
-        "lastPost": "2026-12-28 18:38"
+        "lastPost": "2026-12-30 17:49"
       },
       {
         "account": "@lorepoly64",
@@ -385,17 +483,17 @@
       },
       {
         "account": "@rollbackanimation",
-        "medianViews": "49,850",
-        "posts24h": "0",
-        "posts72h": "0",
-        "lastPost": "2026-12-23 20:54"
+        "medianViews": "55,600",
+        "posts24h": "1",
+        "posts72h": "1",
+        "lastPost": "2026-12-31 01:06"
       },
       {
         "account": "@hardesthistory",
-        "medianViews": "465,672",
-        "posts24h": "4",
-        "posts72h": "11",
-        "lastPost": "2026-12-30 03:00"
+        "medianViews": "206,870",
+        "posts24h": "2",
+        "posts72h": "10",
+        "lastPost": "2026-12-30 17:36"
       }
     ],
     "songs": [
@@ -445,18 +543,21 @@
         "weight": "10%",
         "bpm": "116",
         "posted": "",
-        "queued": ""
+        "queued": "Nakahama Manjirō"
       }
     ],
     "bankSize": "71",
     "storiesDone": [
       "Ada Blackjack",
+      "Alexandra David-Néel",
       "Bessie Coleman",
+      "Elizabeth Whitney Williams",
+      "Peter Strelzyk",
       "Poon Lim",
       "Roy Sullivan",
-      "Peter Strelzyk",
-      "Elizabeth Whitney Williams",
-      "Alexandra David-Néel"
+      "Nakahama Manjirō",
+      "Maria van Reigersberch",
+      "Mina Benson Hubbard"
     ],
     "postingTimes": {
       "supreme_scenes": {
