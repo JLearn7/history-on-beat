@@ -1,24 +1,6 @@
 {
   "videos": [
     {
-      "slug": "alexandra-david-neel",
-      "story": "Alexandra David-Néel",
-      "song": "Bailão",
-      "src": "videos/alexandra-david-neel.mp4?v=355c73f66fbe",
-      "poster": "videos/alexandra-david-neel.jpg?v=355c73f66fbe",
-      "tiktok": "",
-      "youtube": "",
-      "instagram": "",
-      "status": "ready",
-      "drop": "Dec 31, 2026, 6:15 PM ET",
-      "posted": "",
-      "statusText": "Ready – drops Dec 31, 2026, 6:15 PM ET",
-      "sourceHash": "1092c34c735039a7cd283fb4e9606f8a2352b2d2f021ad010499c72a38886811",
-      "encoding": "web-720x1280-9mb-v1",
-      "version": "355c73f66fbe",
-      "size": 8940728
-    },
-    {
       "slug": "nakahama-manjiro",
       "story": "Nakahama Manjirō",
       "song": "Sacanagem",
@@ -71,6 +53,25 @@
       "encoding": "web-720x1280-9mb-v1",
       "version": "71e08c541162",
       "size": 8940887
+    },
+    {
+      "slug": "alexandra-david-neel",
+      "story": "Alexandra David Neel",
+      "song": "Bailão",
+      "src": "videos/alexandra-david-neel.mp4?v=355c73f66fbe",
+      "poster": "videos/alexandra-david-neel.jpg?v=355c73f66fbe",
+      "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725617241873468686",
+      "youtube": "https://youtube.com/shorts/ef6vlogW8Aw",
+      "instagram": "https://www.instagram.com/historyonbeaty/reel/DhobtspB1mN/",
+      "status": "posted",
+      "drop": "",
+      "posted": "Dec 31, 2026",
+      "postedISO": "2026-12-31",
+      "statusText": "Posted Dec 31, 2026",
+      "sourceHash": "1092c34c735039a7cd283fb4e9606f8a2352b2d2f021ad010499c72a38886811",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "355c73f66fbe",
+      "size": 8940728
     },
     {
       "slug": "elizabeth-whitney-williams",
@@ -215,7 +216,7 @@
     ]
   },
   "posts": {
-    "updated": "Dec 31, 2026, 2:32 PM ET",
+    "updated": "Dec 31, 2026, 6:45 PM ET",
     "rows": [
       {
         "story": "Peter Strelzyk",
@@ -235,6 +236,17 @@
         "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725550753141624078",
         "youtube": "https://www.youtube.com/shorts/yF3evGZPU6M",
         "instagram": "https://www.instagram.com/reel/Dhn-gPnBp89/",
+        "viewsTiktok": "",
+        "viewsYoutube": "",
+        "viewsInstagram": ""
+      },
+      {
+        "story": "Alexandra David Neel",
+        "song": "Bailão",
+        "date": "Dec 31, 2026",
+        "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725617241873468686",
+        "youtube": "https://youtube.com/shorts/ef6vlogW8Aw",
+        "instagram": "https://www.instagram.com/historyonbeaty/reel/DhobtspB1mN/",
         "viewsTiktok": "",
         "viewsYoutube": "",
         "viewsInstagram": ""
@@ -286,16 +298,10 @@
     ]
   },
   "pipeline": {
-    "updated": "Dec 31, 2026, 2:32 PM ET",
-    "nextDrop": "Dec 31, 2026, 6:15 PM ET",
+    "updated": "Dec 31, 2026, 6:45 PM ET",
+    "nextDrop": "Jan 1, 2027, 9:15 AM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
-      {
-        "story": "Alexandra David-Néel",
-        "song": "Bailão",
-        "stage": "Ready",
-        "drop": "Dec 31, 2026, 6:15 PM ET"
-      },
       {
         "story": "Nakahama Manjirō",
         "song": "Sacanagem",
@@ -323,11 +329,11 @@
     "plan": "Double down on survival stories like Roy Sullivan and Poon Lim, which lead total views, mostly from YouTube. Keep the same video on TikTok, YouTube, Instagram and Facebook. Next drops on Thu Dec 31: Peter Strelzyk at 9:15 AM, Elizabeth Whitney Williams at 2:15 PM, and Alexandra David-Néel at 6:15 PM ET. For the planned roughly $25 TikTok Promote with the More followers goal, Roy Sullivan is the best TikTok video so far at 207 views."
   },
   "problems": {
-    "updated": "Dec 31, 2026, 2:32 PM ET",
+    "updated": "Dec 31, 2026, 6:45 PM ET",
     "items": []
   },
   "research": {
-    "updated": "Dec 31, 2026, 2:32 PM ET",
+    "updated": "Dec 31, 2026, 6:45 PM ET",
     "briefDate": "Dec 31, 2026, 6:13 AM ET",
     "topVideos": [
       {
@@ -600,8 +606,8 @@
         "title": "MONTAGEM BAILÃO (feat. Mc Jhey)",
         "weight": "10%",
         "bpm": "130",
-        "posted": "",
-        "queued": "Alexandra David-Néel"
+        "posted": "Alexandra David Neel",
+        "queued": ""
       },
       {
         "song": "Sacanagem",
@@ -621,6 +627,7 @@
       "Peter Strelzyk",
       "Poon Lim",
       "Roy Sullivan",
+      "Alexandra David Neel",
       "Nakahama Manjirō",
       "Maria van Reigersberch",
       "Mina Benson Hubbard"
