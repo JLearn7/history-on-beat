@@ -1,24 +1,6 @@
 {
   "videos": [
     {
-      "slug": "elizabeth-whitney-williams",
-      "story": "Elizabeth Whitney Williams",
-      "song": "Amostra",
-      "src": "videos/elizabeth-whitney-williams.mp4?v=3fb54f5943b9",
-      "poster": "videos/elizabeth-whitney-williams.jpg?v=3fb54f5943b9",
-      "tiktok": "",
-      "youtube": "",
-      "instagram": "",
-      "status": "ready",
-      "drop": "Dec 31, 2026, 2:15 PM ET",
-      "posted": "",
-      "statusText": "Ready – drops Dec 31, 2026, 2:15 PM ET",
-      "sourceHash": "7239679d5f2abe1d2e2b7fa1f5b306aee8f75041b5f2b823c437bb80505a7a8f",
-      "encoding": "web-720x1280-9mb-v1",
-      "version": "3fb54f5943b9",
-      "size": 8946631
-    },
-    {
       "slug": "alexandra-david-neel",
       "story": "Alexandra David-Néel",
       "song": "Bailão",
@@ -71,6 +53,43 @@
       "encoding": "web-720x1280-9mb-v1",
       "version": "aa8b840d0b6c",
       "size": 8947822
+    },
+    {
+      "slug": "mina-benson-hubbard",
+      "story": "Mina Benson Hubbard",
+      "song": "Vandela",
+      "src": "videos/mina-benson-hubbard.mp4?v=71e08c541162",
+      "poster": "videos/mina-benson-hubbard.jpg?v=71e08c541162",
+      "tiktok": "",
+      "youtube": "",
+      "instagram": "",
+      "status": "ready",
+      "drop": "Jan 1, 2027, 6:15 PM ET",
+      "posted": "",
+      "statusText": "Ready – drops Jan 1, 2027, 6:15 PM ET",
+      "sourceHash": "58da5e0a3e2dcea667f95e7c09b7849de886b3f10bd7d224d7f3aeddb75bbf8d",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "71e08c541162",
+      "size": 8940887
+    },
+    {
+      "slug": "elizabeth-whitney-williams",
+      "story": "Elizabeth Whitney Williams",
+      "song": "Amostra",
+      "src": "videos/elizabeth-whitney-williams.mp4?v=3fb54f5943b9",
+      "poster": "videos/elizabeth-whitney-williams.jpg?v=3fb54f5943b9",
+      "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725550753141624078",
+      "youtube": "https://www.youtube.com/shorts/yF3evGZPU6M",
+      "instagram": "https://www.instagram.com/reel/Dhn-gPnBp89/",
+      "status": "posted",
+      "drop": "",
+      "posted": "Dec 31, 2026",
+      "postedISO": "2026-12-31",
+      "statusText": "Posted Dec 31, 2026",
+      "sourceHash": "7239679d5f2abe1d2e2b7fa1f5b306aee8f75041b5f2b823c437bb80505a7a8f",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "3fb54f5943b9",
+      "size": 8946631
     },
     {
       "slug": "peter-strelzyk",
@@ -196,7 +215,7 @@
     ]
   },
   "posts": {
-    "updated": "Dec 31, 2026, 9:34 AM ET",
+    "updated": "Dec 31, 2026, 2:32 PM ET",
     "rows": [
       {
         "story": "Peter Strelzyk",
@@ -205,6 +224,17 @@
         "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725474157864946974",
         "youtube": "https://www.youtube.com/shorts/ZzKrOJa1egg",
         "instagram": "https://www.instagram.com/historyonbeaty/reel/DhncbTAh6Ca/",
+        "viewsTiktok": "",
+        "viewsYoutube": "",
+        "viewsInstagram": ""
+      },
+      {
+        "story": "Elizabeth Whitney Williams",
+        "song": "Amostra",
+        "date": "Dec 31, 2026",
+        "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725550753141624078",
+        "youtube": "https://www.youtube.com/shorts/yF3evGZPU6M",
+        "instagram": "https://www.instagram.com/reel/Dhn-gPnBp89/",
         "viewsTiktok": "",
         "viewsYoutube": "",
         "viewsInstagram": ""
@@ -256,16 +286,10 @@
     ]
   },
   "pipeline": {
-    "updated": "Dec 31, 2026, 9:34 AM ET",
-    "nextDrop": "Dec 31, 2026, 2:15 PM ET",
+    "updated": "Dec 31, 2026, 2:32 PM ET",
+    "nextDrop": "Dec 31, 2026, 6:15 PM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
-      {
-        "story": "Elizabeth Whitney Williams",
-        "song": "Amostra",
-        "stage": "Ready",
-        "drop": "Dec 31, 2026, 2:15 PM ET"
-      },
       {
         "story": "Alexandra David-Néel",
         "song": "Bailão",
@@ -287,7 +311,7 @@
       {
         "story": "Mina Benson Hubbard",
         "song": "Vandela",
-        "stage": "Rendering",
+        "stage": "Ready",
         "drop": "Jan 1, 2027, 6:15 PM ET"
       }
     ]
@@ -299,11 +323,11 @@
     "plan": "Double down on survival stories like Roy Sullivan and Poon Lim, which lead total views, mostly from YouTube. Keep the same video on TikTok, YouTube, Instagram and Facebook. Next drops on Thu Dec 31: Peter Strelzyk at 9:15 AM, Elizabeth Whitney Williams at 2:15 PM, and Alexandra David-Néel at 6:15 PM ET. For the planned roughly $25 TikTok Promote with the More followers goal, Roy Sullivan is the best TikTok video so far at 207 views."
   },
   "problems": {
-    "updated": "Dec 31, 2026, 9:34 AM ET",
+    "updated": "Dec 31, 2026, 2:32 PM ET",
     "items": []
   },
   "research": {
-    "updated": "Dec 31, 2026, 9:34 AM ET",
+    "updated": "Dec 31, 2026, 2:32 PM ET",
     "briefDate": "Dec 31, 2026, 6:13 AM ET",
     "topVideos": [
       {
@@ -568,8 +592,8 @@
         "title": "MONTAGEM AMOSTRA (Ultra Slowed)",
         "weight": "10%",
         "bpm": "88",
-        "posted": "",
-        "queued": "Elizabeth Whitney Williams"
+        "posted": "Elizabeth Whitney Williams",
+        "queued": ""
       },
       {
         "song": "Bailão",
