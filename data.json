@@ -159,7 +159,7 @@
     ]
   },
   "posts": {
-    "updated": "Dec 30, 2026, 7:02 PM ET",
+    "updated": "Dec 30, 2026, 7:18 PM ET",
     "rows": [
       {
         "story": "Ada Blackjack",
@@ -208,7 +208,7 @@
     ]
   },
   "pipeline": {
-    "updated": "Dec 30, 2026, 7:02 PM ET",
+    "updated": "Dec 30, 2026, 7:18 PM ET",
     "nextDrop": "Dec 31, 2026, 9:15 AM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
@@ -239,11 +239,11 @@
     "plan": "Same video on TikTok, YouTube, Instagram and Facebook, 3 drops a day at 9:15 AM, 2:15 PM and 6:15 PM ET. Ada Blackjack was posted this morning. Next up: Poon Lim (2:15 PM ET) and Bessie Coleman (6:15 PM ET) on Dec 30. On Thu Dec 31, pick the best organic video for a roughly $25 TikTok Promote with the More followers goal."
   },
   "problems": {
-    "updated": "Dec 30, 2026, 7:02 PM ET",
+    "updated": "Dec 30, 2026, 7:18 PM ET",
     "items": []
   },
   "research": {
-    "updated": "Dec 30, 2026, 7:02 PM ET",
+    "updated": "Dec 30, 2026, 7:18 PM ET",
     "briefDate": "Dec 30, 2026, 5:26 AM ET",
     "topVideos": [
       {
@@ -520,15 +520,15 @@
       {
         "slug": "ep02-roomba-lada",
         "title": "Ep 2: The Roomba Lada",
-        "status": "ready",
-        "statusText": "Ready",
+        "status": "posted",
+        "statusText": "Posted Dec 30, 2026",
         "added": "2026-12-30T16:50:16-05:00",
-        "posted": "",
+        "posted": "2026-12-30",
         "posts": {
-          "tiktok": "",
-          "youtube": "",
+          "tiktok": "https://www.tiktok.com/@vasyafrombrighton/video/7725253944011705613",
+          "youtube": "https://youtube.com/shorts/1YW5Ymci9rI",
           "instagram": "",
-          "facebook": ""
+          "facebook": "https://www.facebook.com/reel/1191678749893154"
         },
         "sourceHash": "951d70579e70c4aae4ff173934b394bdcc27a4b236c6a6b563f1236193435252",
         "encoding": "web-720x1280-9mb-v1",
@@ -545,10 +545,10 @@
         "added": "2026-12-30T16:15:05-05:00",
         "posted": "2026-12-30",
         "posts": {
-          "tiktok": "https://www.tiktok.com/@vasyafrombrighton/video/7725208701774122271",
-          "youtube": "https://youtube.com/shorts/ls4WY70HfKA",
+          "tiktok": "https://www.tiktok.com/@vasyafrombrighton/video/7725253780370935071",
+          "youtube": "https://youtube.com/shorts/eSQp6dxsXwA",
           "instagram": "",
-          "facebook": "https://www.facebook.com/reel/29858159907133932"
+          "facebook": "https://www.facebook.com/reel/3146743622357450"
         },
         "sourceHash": "f80888863508d9f23a4e4f7d40f27fb61ec5e5dad53a074b067bed6b07fb0acf",
         "encoding": "web-720x1280-9mb-v1",
