@@ -159,7 +159,7 @@
     ]
   },
   "posts": {
-    "updated": "Dec 30, 2026, 6:37 PM ET",
+    "updated": "Dec 30, 2026, 7:02 PM ET",
     "rows": [
       {
         "story": "Ada Blackjack",
@@ -208,7 +208,7 @@
     ]
   },
   "pipeline": {
-    "updated": "Dec 30, 2026, 6:37 PM ET",
+    "updated": "Dec 30, 2026, 7:02 PM ET",
     "nextDrop": "Dec 31, 2026, 9:15 AM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
@@ -239,11 +239,11 @@
     "plan": "Same video on TikTok, YouTube, Instagram and Facebook, 3 drops a day at 9:15 AM, 2:15 PM and 6:15 PM ET. Ada Blackjack was posted this morning. Next up: Poon Lim (2:15 PM ET) and Bessie Coleman (6:15 PM ET) on Dec 30. On Thu Dec 31, pick the best organic video for a roughly $25 TikTok Promote with the More followers goal."
   },
   "problems": {
-    "updated": "Dec 30, 2026, 6:37 PM ET",
+    "updated": "Dec 30, 2026, 7:02 PM ET",
     "items": []
   },
   "research": {
-    "updated": "Dec 30, 2026, 6:37 PM ET",
+    "updated": "Dec 30, 2026, 7:02 PM ET",
     "briefDate": "Dec 30, 2026, 5:26 AM ET",
     "topVideos": [
       {
@@ -530,12 +530,12 @@
           "instagram": "",
           "facebook": ""
         },
-        "sourceHash": "98171988419405bfdcd4987e8cbf46f7f38293b1343c8778f11156d25c1a19e5",
+        "sourceHash": "951d70579e70c4aae4ff173934b394bdcc27a4b236c6a6b563f1236193435252",
         "encoding": "web-720x1280-9mb-v1",
-        "src": "videos/vasya-ep02-roomba-lada.mp4?v=9a211c4e8eb1",
-        "poster": "videos/vasya-ep02-roomba-lada.jpg?v=9a211c4e8eb1",
-        "version": "9a211c4e8eb1",
-        "size": 9074460
+        "src": "videos/vasya-ep02-roomba-lada.mp4?v=a7cad108b829",
+        "poster": "videos/vasya-ep02-roomba-lada.jpg?v=a7cad108b829",
+        "version": "a7cad108b829",
+        "size": 9087783
       },
       {
         "slug": "pilot",
@@ -550,12 +550,12 @@
           "instagram": "",
           "facebook": "https://www.facebook.com/reel/29858159907133932"
         },
-        "sourceHash": "96f3ba55d7262cf84c151449b97835a88e5e7cdd91726b089dcc7d9e337717c9",
+        "sourceHash": "f80888863508d9f23a4e4f7d40f27fb61ec5e5dad53a074b067bed6b07fb0acf",
         "encoding": "web-720x1280-9mb-v1",
-        "src": "videos/vasya-pilot.mp4?v=27f3888a8924",
-        "poster": "videos/vasya-pilot.jpg?v=27f3888a8924",
-        "version": "27f3888a8924",
-        "size": 9046406
+        "src": "videos/vasya-pilot.mp4?v=a358b850c442",
+        "poster": "videos/vasya-pilot.jpg?v=a358b850c442",
+        "version": "a358b850c442",
+        "size": 9047412
       }
     ]
   }
