@@ -73,6 +73,24 @@
       "size": 8923230
     },
     {
+      "slug": "william-buckley",
+      "story": "William Buckley",
+      "song": "Versatile",
+      "src": "videos/william-buckley.mp4?v=9b9fecd8feae",
+      "poster": "videos/william-buckley.jpg?v=9b9fecd8feae",
+      "tiktok": "",
+      "youtube": "",
+      "instagram": "",
+      "status": "ready",
+      "drop": "Jan 2, 2027, 6:15 PM ET",
+      "posted": "",
+      "statusText": "Ready – drops Jan 2, 2027, 6:15 PM ET",
+      "sourceHash": "3a41e536cab5f824bc4c5a648f509571f57d7c9c5403201139e2515a07b060c8",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "9b9fecd8feae",
+      "size": 8945999
+    },
+    {
       "slug": "nakahama-manjiro",
       "story": "Nakahama Manjirō",
       "song": "Sacanagem",
@@ -253,7 +271,7 @@
     ]
   },
   "posts": {
-    "updated": "Jan 1, 2027, 9:36 AM ET",
+    "updated": "Jan 1, 2027, 10:59 AM ET",
     "rows": [
       {
         "story": "Nakahama Manjirō",
@@ -346,7 +364,7 @@
     ]
   },
   "pipeline": {
-    "updated": "Jan 1, 2027, 9:36 AM ET",
+    "updated": "Jan 1, 2027, 10:59 AM ET",
     "nextDrop": "Jan 1, 2027, 2:15 PM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
@@ -377,7 +395,7 @@
       {
         "story": "William Buckley",
         "song": "Versatile",
-        "stage": "Rendering",
+        "stage": "Ready",
         "drop": "Jan 2, 2027, 6:15 PM ET"
       }
     ]
@@ -389,11 +407,11 @@
     "plan": "Double down on survival and escape stories like Poon Lim and Peter Strelzyk. Keep the same video on TikTok, YouTube, and Instagram. Next drops are ready but not posted yet: Nakahama Manjirō, Maria van Reigersberch, and Mina Benson Hubbard. Elizabeth Whitney Williams and Alexandra David-Néel are still early and weak on TikTok, so do not treat Amostra or Bailão as winners yet."
   },
   "problems": {
-    "updated": "Jan 1, 2027, 9:36 AM ET",
+    "updated": "Jan 1, 2027, 10:59 AM ET",
     "items": []
   },
   "research": {
-    "updated": "Jan 1, 2027, 9:36 AM ET",
+    "updated": "Jan 1, 2027, 10:59 AM ET",
     "briefDate": "Jan 1, 2027, 6:16 AM ET",
     "topVideos": [
       {
@@ -744,6 +762,26 @@
       }
     ],
     "videos": [
+      {
+        "slug": "ep04-endless-toast",
+        "title": "Ep 4: The Endless Toast",
+        "status": "ready",
+        "statusText": "Ready",
+        "added": "2027-01-01T10:59:39-05:00",
+        "posted": "",
+        "posts": {
+          "tiktok": "",
+          "youtube": "",
+          "instagram": "",
+          "facebook": ""
+        },
+        "sourceHash": "c6580dcbd8d179fdffe3fba23b3c0418c4edd1d8e9665e9a4643f6f450d38648",
+        "encoding": "web-720x1280-9mb-v1",
+        "src": "videos/vasya-ep04-endless-toast.mp4?v=40645209b270",
+        "poster": "videos/vasya-ep04-endless-toast.jpg?v=40645209b270",
+        "version": "40645209b270",
+        "size": 9050100
+      },
       {
         "slug": "ep02-roomba-lada",
         "title": "Ep 2: The Roomba Lada",
