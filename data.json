@@ -1,11 +1,11 @@
 {
   "videos": [
     {
-      "slug": "maria-van-reigersberch",
-      "story": "Maria van Reigersberch",
+      "slug": "abbie-burgess",
+      "story": "Abbie Burgess",
       "song": "Versatile",
-      "src": "videos/maria-van-reigersberch.mp4?v=aa8b840d0b6c",
-      "poster": "videos/maria-van-reigersberch.jpg?v=aa8b840d0b6c",
+      "src": "videos/abbie-burgess.mp4?v=00fbb97f3af2",
+      "poster": "videos/abbie-burgess.jpg?v=00fbb97f3af2",
       "tiktok": "",
       "youtube": "",
       "instagram": "",
@@ -13,10 +13,10 @@
       "drop": "Jan 1, 2027, 2:15 PM ET",
       "posted": "",
       "statusText": "Ready – drops Jan 1, 2027, 2:15 PM ET",
-      "sourceHash": "35ae79f20300a79363b10e06555eb529d0aeaca62936c1595e8c36a547f715e3",
+      "sourceHash": "4ca97d592f44ac42e23da486459c7be5882cbd8bcd3a179d807613ef397fe8be",
       "encoding": "web-720x1280-9mb-v1",
-      "version": "aa8b840d0b6c",
-      "size": 8947822
+      "version": "00fbb97f3af2",
+      "size": 8949287
     },
     {
       "slug": "mina-benson-hubbard",
@@ -37,24 +37,6 @@
       "size": 8940887
     },
     {
-      "slug": "abbie-burgess",
-      "story": "Abbie Burgess",
-      "song": "Versatile",
-      "src": "videos/abbie-burgess.mp4?v=00fbb97f3af2",
-      "poster": "videos/abbie-burgess.jpg?v=00fbb97f3af2",
-      "tiktok": "",
-      "youtube": "",
-      "instagram": "",
-      "status": "ready",
-      "drop": "Jan 2, 2027, 9:15 AM ET",
-      "posted": "",
-      "statusText": "Ready – drops Jan 2, 2027, 9:15 AM ET",
-      "sourceHash": "4ca97d592f44ac42e23da486459c7be5882cbd8bcd3a179d807613ef397fe8be",
-      "encoding": "web-720x1280-9mb-v1",
-      "version": "00fbb97f3af2",
-      "size": 8949287
-    },
-    {
       "slug": "douglas-corrigan",
       "story": "Douglas Corrigan",
       "song": "Imitadora",
@@ -64,9 +46,9 @@
       "youtube": "",
       "instagram": "",
       "status": "ready",
-      "drop": "Jan 2, 2027, 2:15 PM ET",
+      "drop": "Jan 2, 2027, 9:15 AM ET",
       "posted": "",
-      "statusText": "Ready – drops Jan 2, 2027, 2:15 PM ET",
+      "statusText": "Ready – drops Jan 2, 2027, 9:15 AM ET",
       "sourceHash": "315e4be52a949e3e2e1b146e083d0be64d36c118fef818ec95dec8b4655da8b8",
       "encoding": "web-720x1280-9mb-v1",
       "version": "4a4095d01e58",
@@ -82,13 +64,31 @@
       "youtube": "",
       "instagram": "",
       "status": "ready",
-      "drop": "Jan 2, 2027, 6:15 PM ET",
+      "drop": "Jan 2, 2027, 2:15 PM ET",
       "posted": "",
-      "statusText": "Ready – drops Jan 2, 2027, 6:15 PM ET",
+      "statusText": "Ready – drops Jan 2, 2027, 2:15 PM ET",
       "sourceHash": "3a41e536cab5f824bc4c5a648f509571f57d7c9c5403201139e2515a07b060c8",
       "encoding": "web-720x1280-9mb-v1",
       "version": "9b9fecd8feae",
       "size": 8945999
+    },
+    {
+      "slug": "maria-van-reigersberch",
+      "story": "Maria van Reigersberch",
+      "song": "Versatile",
+      "src": "videos/maria-van-reigersberch.mp4?v=aa8b840d0b6c",
+      "poster": "videos/maria-van-reigersberch.jpg?v=aa8b840d0b6c",
+      "tiktok": "",
+      "youtube": "",
+      "instagram": "",
+      "status": "ready",
+      "drop": "Jan 2, 2027, 6:15 PM ET",
+      "posted": "",
+      "statusText": "Ready – drops Jan 2, 2027, 6:15 PM ET",
+      "sourceHash": "35ae79f20300a79363b10e06555eb529d0aeaca62936c1595e8c36a547f715e3",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "aa8b840d0b6c",
+      "size": 8947822
     },
     {
       "slug": "nakahama-manjiro",
@@ -245,20 +245,20 @@
     }
   ],
   "stats": {
-    "updated": "Jan 1, 2027, 11:31 AM ET",
+    "updated": "Jan 1, 2027, 1:21 PM ET",
     "platforms": [
       {
         "platform": "TikTok",
         "profile": "https://www.tiktok.com/@historyonbeaty",
-        "followers": "6",
-        "views": "32572",
+        "followers": "7",
+        "views": "32579",
         "posts": "8"
       },
       {
         "platform": "YouTube",
         "profile": "https://www.youtube.com/@historyonbeaty",
-        "followers": "7",
-        "views": "5110",
+        "followers": "8",
+        "views": "5546",
         "posts": "8"
       },
       {
@@ -271,7 +271,7 @@
     ]
   },
   "posts": {
-    "updated": "Jan 1, 2027, 11:31 AM ET",
+    "updated": "Jan 1, 2027, 1:22 PM ET",
     "rows": [
       {
         "story": "Nakahama Manjirō",
@@ -280,8 +280,8 @@
         "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725845440394054926",
         "youtube": "https://youtube.com/shorts/mMUhW0ylyL0",
         "instagram": "https://www.instagram.com/historyonbeaty/reel/DhqBXLHBEoh/",
-        "viewsTiktok": "199",
-        "viewsYoutube": "197",
+        "viewsTiktok": "200",
+        "viewsYoutube": "232",
         "viewsInstagram": ""
       },
       {
@@ -291,8 +291,8 @@
         "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725474157864946974",
         "youtube": "https://www.youtube.com/shorts/ZzKrOJa1egg",
         "instagram": "https://www.instagram.com/historyonbeaty/reel/DhncbTAh6Ca/",
-        "viewsTiktok": "7162",
-        "viewsYoutube": "1114",
+        "viewsTiktok": "7166",
+        "viewsYoutube": "1132",
         "viewsInstagram": "164"
       },
       {
@@ -302,7 +302,7 @@
         "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725550753141624078",
         "youtube": "https://www.youtube.com/shorts/yF3evGZPU6M",
         "instagram": "https://www.instagram.com/reel/Dhn-gPnBp89/",
-        "viewsTiktok": "200",
+        "viewsTiktok": "201",
         "viewsYoutube": "1309",
         "viewsInstagram": "118"
       },
@@ -314,7 +314,7 @@
         "youtube": "https://youtube.com/shorts/ef6vlogW8Aw",
         "instagram": "https://www.instagram.com/historyonbeaty/reel/DhobtspB1mN/",
         "viewsTiktok": "161",
-        "viewsYoutube": "176",
+        "viewsYoutube": "191",
         "viewsInstagram": "136"
       },
       {
@@ -336,7 +336,7 @@
         "youtube": "https://youtube.com/shorts/T7zg_cQ4IgQ",
         "instagram": "https://www.instagram.com/historyonbeaty/reel/DhlZDBMBvBP/",
         "viewsTiktok": "14300",
-        "viewsYoutube": "858",
+        "viewsYoutube": "860",
         "viewsInstagram": "141"
       },
       {
@@ -347,7 +347,7 @@
         "youtube": "https://youtube.com/shorts/RlLWudnTCKo",
         "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhl15WVht5R/",
         "viewsTiktok": "8183",
-        "viewsYoutube": "323",
+        "viewsYoutube": "690",
         "viewsInstagram": "1188"
       },
       {
@@ -357,19 +357,19 @@
         "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7724935102232382733",
         "youtube": "https://youtube.com/shorts/1DnMnZUQRWA",
         "instagram": "https://www.instagram.com/reel/Dhjv4j_hgL0/",
-        "viewsTiktok": "787",
-        "viewsYoutube": "1125",
+        "viewsTiktok": "788",
+        "viewsYoutube": "1124",
         "viewsInstagram": "167"
       }
     ]
   },
   "pipeline": {
-    "updated": "Jan 1, 2027, 11:31 AM ET",
+    "updated": "Jan 1, 2027, 1:22 PM ET",
     "nextDrop": "Jan 1, 2027, 2:15 PM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
       {
-        "story": "Maria van Reigersberch",
+        "story": "Abbie Burgess",
         "song": "Versatile",
         "stage": "Ready",
         "drop": "Jan 1, 2027, 2:15 PM ET"
@@ -381,19 +381,19 @@
         "drop": "Jan 1, 2027, 6:15 PM ET"
       },
       {
-        "story": "Abbie Burgess",
-        "song": "Versatile",
+        "story": "Douglas Corrigan",
+        "song": "Imitadora",
         "stage": "Ready",
         "drop": "Jan 2, 2027, 9:15 AM ET"
       },
       {
-        "story": "Douglas Corrigan",
-        "song": "Imitadora",
+        "story": "William Buckley",
+        "song": "Versatile",
         "stage": "Ready",
         "drop": "Jan 2, 2027, 2:15 PM ET"
       },
       {
-        "story": "William Buckley",
+        "story": "Maria van Reigersberch",
         "song": "Versatile",
         "stage": "Ready",
         "drop": "Jan 2, 2027, 6:15 PM ET"
@@ -401,17 +401,17 @@
     ]
   },
   "notes": {
-    "updated": "Jan 1, 2027, 11:31 AM ET",
-    "trends": "As of Jan 1, 2027, 11:31 AM ET, Poon Lim leads TikTok at 14,300 views, with Vandela. Bessie Coleman is second on TikTok at 8,183 and leads Instagram at 1,188 (as of Dec 31, 10:12 PM ET); her YouTube views rose from 6 at 7:51 AM ET today to 323. Peter Strelzyk is third on TikTok at 7,162, with 1,114 on YouTube. Elizabeth Whitney Williams leads YouTube at 1,309, while TikTok is only 200. Roy Sullivan has 1,125 views on YouTube. Today's Nakahama Manjirō video has 199 views on TikTok and 197 on YouTube. TikTok and YouTube numbers are from Jan 1, 11:31 AM ET; Instagram numbers remain from Dec 31, 10:12 PM ET. For Vasya, TikTok and YouTube are from Jan 1, 11:31 AM ET; Facebook remains from Dec 31, 7:57 PM ET.",
+    "updated": "Jan 1, 2027, 1:21 PM ET",
+    "trends": "As of Jan 1, 2027, 1:21 PM ET, Poon Lim leads TikTok at 14,300 views, with Vandela. Bessie Coleman is second on TikTok at 8,183 and leads Instagram at 1,188 (as of Dec 31, 10:12 PM ET); her YouTube views rose from 323 at 11:31 AM ET today to 690. Peter Strelzyk is third on TikTok at 7,166, with 1,132 on YouTube. Elizabeth Whitney Williams leads YouTube at 1,309, while TikTok is only 201. Roy Sullivan has 1,124 views on YouTube. Today's Nakahama Manjirō video has 200 views on TikTok and 232 on YouTube. TikTok and YouTube numbers are from Jan 1, 1:21 PM ET; Instagram numbers remain from Dec 31, 10:12 PM ET. For Vasya, TikTok and YouTube are from Jan 1, 1:21 PM ET; Facebook remains from Dec 31, 7:57 PM ET.",
     "competitors": "Today's brief still favors named-person stories. Supreme Scenes breakouts were Tilly Smith at 1.3 million views and Nellie Bly at 1.1 million, both about 61 seconds.",
-    "plan": "Double down on survival and escape stories like Poon Lim and Peter Strelzyk. Keep the same video on TikTok, YouTube, and Instagram. Next drops are Maria van Reigersberch today at 2:15 PM ET and Mina Benson Hubbard today at 6:15 PM ET. Elizabeth Whitney Williams and Alexandra David-Néel are still early and weak on TikTok, so do not treat Amostra or Bailão as winners yet."
+    "plan": "Double down on survival and escape stories like Poon Lim and Peter Strelzyk. Keep the same video on TikTok, YouTube, and Instagram. Next drops are Abbie Burgess today at 2:15 PM ET and Mina Benson Hubbard today at 6:15 PM ET. Elizabeth Whitney Williams and Alexandra David-Néel are still early and weak on TikTok, so do not treat Amostra or Bailão as winners yet."
   },
   "problems": {
-    "updated": "Jan 1, 2027, 11:31 AM ET",
+    "updated": "Jan 1, 2027, 1:22 PM ET",
     "items": []
   },
   "research": {
-    "updated": "Jan 1, 2027, 11:31 AM ET",
+    "updated": "Jan 1, 2027, 1:22 PM ET",
     "briefDate": "Jan 1, 2027, 6:16 AM ET",
     "topVideos": [
       {
@@ -643,7 +643,7 @@
         "weight": "40%",
         "bpm": "98",
         "posted": "Roy Sullivan, Ada Blackjack, Peter Strelzyk",
-        "queued": "Maria van Reigersberch, Abbie Burgess, William Buckley"
+        "queued": "Abbie Burgess, William Buckley, Maria van Reigersberch"
       },
       {
         "song": "Imitadora",
@@ -797,11 +797,11 @@
         },
         "stats": {
           "tiktok": {
-            "views": 73,
+            "views": 75,
             "likes": 0
           },
           "youtube": {
-            "views": 736,
+            "views": 735,
             "likes": 9
           },
           "facebook": {
@@ -830,7 +830,7 @@
         },
         "stats": {
           "tiktok": {
-            "views": 20,
+            "views": 21,
             "likes": 0
           },
           "youtube": {
@@ -851,19 +851,19 @@
       }
     ],
     "stats": {
-      "updated": "Jan 1, 2027, 11:31 AM ET",
+      "updated": "Jan 1, 2027, 1:21 PM ET",
       "platforms": [
         {
           "platform": "tiktok",
           "followers": 0,
-          "views": 93,
+          "views": 96,
           "likes": 0,
           "partial": false
         },
         {
           "platform": "youtube",
           "followers": 2,
-          "views": 2169,
+          "views": 2168,
           "likes": null,
           "partial": false
         },
