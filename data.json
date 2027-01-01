@@ -55,6 +55,24 @@
       "size": 8940887
     },
     {
+      "slug": "abbie-burgess",
+      "story": "Abbie Burgess",
+      "song": "Versatile",
+      "src": "videos/abbie-burgess.mp4?v=00fbb97f3af2",
+      "poster": "videos/abbie-burgess.jpg?v=00fbb97f3af2",
+      "tiktok": "",
+      "youtube": "",
+      "instagram": "",
+      "status": "ready",
+      "drop": "Jan 2, 2027, 9:15 AM ET",
+      "posted": "",
+      "statusText": "Ready – drops Jan 2, 2027, 9:15 AM ET",
+      "sourceHash": "4ca97d592f44ac42e23da486459c7be5882cbd8bcd3a179d807613ef397fe8be",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "00fbb97f3af2",
+      "size": 8949287
+    },
+    {
       "slug": "alexandra-david-neel",
       "story": "Alexandra David Neel",
       "song": "Bailão",
@@ -216,7 +234,7 @@
     ]
   },
   "posts": {
-    "updated": "Jan 1, 2027, 6:22 AM ET",
+    "updated": "Jan 1, 2027, 7:52 AM ET",
     "rows": [
       {
         "story": "Peter Strelzyk",
@@ -298,7 +316,7 @@
     ]
   },
   "pipeline": {
-    "updated": "Jan 1, 2027, 6:22 AM ET",
+    "updated": "Jan 1, 2027, 7:52 AM ET",
     "nextDrop": "Jan 1, 2027, 9:15 AM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
@@ -323,13 +341,13 @@
       {
         "story": "Abbie Burgess",
         "song": "Versatile",
-        "stage": "Rendering",
+        "stage": "Ready",
         "drop": "Jan 2, 2027, 9:15 AM ET"
       },
       {
         "story": "Douglas Corrigan",
-        "song": "",
-        "stage": "Picked",
+        "song": "Imitadora",
+        "stage": "Rendering",
         "drop": "Jan 2, 2027, 2:15 PM ET"
       },
       {
@@ -347,11 +365,11 @@
     "plan": "Double down on survival and escape stories like Poon Lim and Peter Strelzyk. Keep the same video on TikTok, YouTube, and Instagram. Next drops are ready but not posted yet: Nakahama Manjirō, Maria van Reigersberch, and Mina Benson Hubbard. Elizabeth Whitney Williams and Alexandra David-Néel are still early and weak on TikTok, so do not treat Amostra or Bailão as winners yet."
   },
   "problems": {
-    "updated": "Jan 1, 2027, 6:22 AM ET",
+    "updated": "Jan 1, 2027, 7:52 AM ET",
     "items": []
   },
   "research": {
-    "updated": "Jan 1, 2027, 6:22 AM ET",
+    "updated": "Jan 1, 2027, 7:52 AM ET",
     "briefDate": "Jan 1, 2027, 6:16 AM ET",
     "topVideos": [
       {
@@ -591,7 +609,7 @@
         "weight": "15%",
         "bpm": "112",
         "posted": "Bessie Coleman",
-        "queued": ""
+        "queued": "Douglas Corrigan"
       },
       {
         "song": "Vandela",
