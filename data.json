@@ -1,24 +1,6 @@
 {
   "videos": [
     {
-      "slug": "mina-benson-hubbard",
-      "story": "Mina Benson Hubbard",
-      "song": "Vandela",
-      "src": "videos/mina-benson-hubbard.mp4?v=9b20313a0f6a",
-      "poster": "videos/mina-benson-hubbard.jpg?v=9b20313a0f6a",
-      "tiktok": "",
-      "youtube": "",
-      "instagram": "",
-      "status": "ready",
-      "drop": "Jan 1, 2027, 6:15 PM ET",
-      "posted": "",
-      "statusText": "Ready – drops Jan 1, 2027, 6:15 PM ET",
-      "sourceHash": "c01edd3100f5aeafadd6d1674c7d2f86fcc9535066fc1b32b0e261e02239e23d",
-      "encoding": "web-720x1280-9mb-v1",
-      "version": "9b20313a0f6a",
-      "size": 8935807
-    },
-    {
       "slug": "douglas-corrigan",
       "story": "Douglas Corrigan",
       "song": "Imitadora",
@@ -71,6 +53,25 @@
       "encoding": "web-720x1280-9mb-v1",
       "version": "b42b9e50e03d",
       "size": 8948094
+    },
+    {
+      "slug": "mina-benson-hubbard",
+      "story": "Mina Benson Hubbard",
+      "song": "Vandela",
+      "src": "videos/mina-benson-hubbard.mp4?v=9b20313a0f6a",
+      "poster": "videos/mina-benson-hubbard.jpg?v=9b20313a0f6a",
+      "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725983327668292895",
+      "youtube": "https://youtube.com/shorts/Vlg_BmaLuZA",
+      "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhq-pT1BKVR/",
+      "status": "posted",
+      "drop": "",
+      "posted": "Jan 1, 2027",
+      "postedISO": "2027-01-01",
+      "statusText": "Posted Jan 1, 2027",
+      "sourceHash": "c01edd3100f5aeafadd6d1674c7d2f86fcc9535066fc1b32b0e261e02239e23d",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "9b20313a0f6a",
+      "size": 8935807
     },
     {
       "slug": "abbie-burgess",
@@ -229,8 +230,6 @@
       "slug": "roy-sullivan",
       "story": "Roy Sullivan",
       "song": "Versatile",
-      "src": "videos/roy-sullivan.mp4?v=69e2cce9b373",
-      "poster": "videos/roy-sullivan.jpg?v=69e2cce9b373",
       "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7724935102232382733",
       "youtube": "https://youtube.com/shorts/1DnMnZUQRWA",
       "instagram": "https://www.instagram.com/reel/Dhjv4j_hgL0/",
@@ -239,10 +238,7 @@
       "posted": "Dec 29, 2026",
       "postedISO": "2026-12-29",
       "statusText": "Posted Dec 29, 2026",
-      "sourceHash": "7e73c6e2f5353756bc95ed6ad954a55be0ab51aa2cad2ee36e24203d1b527a9b",
-      "encoding": "web-720x1280-9mb-v1",
-      "version": "69e2cce9b373",
-      "size": 8959009
+      "archived": true
     }
   ],
   "stats": {
@@ -272,7 +268,7 @@
     ]
   },
   "posts": {
-    "updated": "Jan 1, 2027, 4:53 PM ET",
+    "updated": "Jan 1, 2027, 6:29 PM ET",
     "rows": [
       {
         "story": "Nakahama Manjirō",
@@ -294,6 +290,17 @@
         "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhqjv-Mhyid/",
         "viewsTiktok": "201",
         "viewsYoutube": "623",
+        "viewsInstagram": ""
+      },
+      {
+        "story": "Mina Benson Hubbard",
+        "song": "Vandela",
+        "date": "Jan 1, 2027",
+        "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725983327668292895",
+        "youtube": "https://youtube.com/shorts/Vlg_BmaLuZA",
+        "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhq-pT1BKVR/",
+        "viewsTiktok": "",
+        "viewsYoutube": "",
         "viewsInstagram": ""
       },
       {
@@ -376,16 +383,10 @@
     ]
   },
   "pipeline": {
-    "updated": "Jan 1, 2027, 4:53 PM ET",
-    "nextDrop": "Jan 1, 2027, 6:15 PM ET",
+    "updated": "Jan 1, 2027, 6:29 PM ET",
+    "nextDrop": "Jan 2, 2027, 9:15 AM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
-      {
-        "story": "Mina Benson Hubbard",
-        "song": "Vandela",
-        "stage": "Ready",
-        "drop": "Jan 1, 2027, 6:15 PM ET"
-      },
       {
         "story": "Douglas Corrigan",
         "song": "Imitadora",
@@ -413,11 +414,11 @@
     "plan": "Double down on survival and escape stories like Poon Lim and Peter Strelzyk. Keep the same video on TikTok, YouTube, and Instagram. Next drop is Mina Benson Hubbard today at 6:15 PM ET, followed tomorrow by Douglas Corrigan, William Buckley, and Maria van Reigersberch. Elizabeth Whitney Williams and Alexandra David-Néel are still early and weak on TikTok, so do not treat Amostra or Bailão as winners yet."
   },
   "problems": {
-    "updated": "Jan 1, 2027, 4:53 PM ET",
+    "updated": "Jan 1, 2027, 6:29 PM ET",
     "items": []
   },
   "research": {
-    "updated": "Jan 1, 2027, 4:53 PM ET",
+    "updated": "Jan 1, 2027, 6:29 PM ET",
     "briefDate": "Jan 1, 2027, 6:16 AM ET",
     "topVideos": [
       {
@@ -664,8 +665,8 @@
         "title": "MONTAGEM VANDELA (Slowed)",
         "weight": "15%",
         "bpm": "98",
-        "posted": "Poon Lim",
-        "queued": "Mina Benson Hubbard"
+        "posted": "Poon Lim, Mina Benson Hubbard",
+        "queued": ""
       },
       {
         "song": "Amostra",
