@@ -1,24 +1,6 @@
 {
   "videos": [
     {
-      "slug": "nakahama-manjiro",
-      "story": "Nakahama Manjirō",
-      "song": "Sacanagem",
-      "src": "videos/nakahama-manjiro.mp4?v=cc7bb55a2b8e",
-      "poster": "videos/nakahama-manjiro.jpg?v=cc7bb55a2b8e",
-      "tiktok": "",
-      "youtube": "",
-      "instagram": "",
-      "status": "ready",
-      "drop": "Jan 1, 2027, 9:15 AM ET",
-      "posted": "",
-      "statusText": "Ready – drops Jan 1, 2027, 9:15 AM ET",
-      "sourceHash": "6c0bb9396e60f053726741d282aa351aabc8bd8c033d15c0ec83fcc8fec5b2f8",
-      "encoding": "web-720x1280-9mb-v1",
-      "version": "cc7bb55a2b8e",
-      "size": 8704332
-    },
-    {
       "slug": "maria-van-reigersberch",
       "story": "Maria van Reigersberch",
       "song": "Versatile",
@@ -71,6 +53,43 @@
       "encoding": "web-720x1280-9mb-v1",
       "version": "00fbb97f3af2",
       "size": 8949287
+    },
+    {
+      "slug": "douglas-corrigan",
+      "story": "Douglas Corrigan",
+      "song": "Imitadora",
+      "src": "videos/douglas-corrigan.mp4?v=652593a88f69",
+      "poster": "videos/douglas-corrigan.jpg?v=652593a88f69",
+      "tiktok": "",
+      "youtube": "",
+      "instagram": "",
+      "status": "ready",
+      "drop": "Jan 2, 2027, 2:15 PM ET",
+      "posted": "",
+      "statusText": "Ready – drops Jan 2, 2027, 2:15 PM ET",
+      "sourceHash": "315e4be52a949e3e2e1b146e083d0be64d36c118fef818ec95dec8b4655da8b8",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "652593a88f69",
+      "size": 8924625
+    },
+    {
+      "slug": "nakahama-manjiro",
+      "story": "Nakahama Manjirō",
+      "song": "Sacanagem",
+      "src": "videos/nakahama-manjiro.mp4?v=cc7bb55a2b8e",
+      "poster": "videos/nakahama-manjiro.jpg?v=cc7bb55a2b8e",
+      "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725845440394054926",
+      "youtube": "https://youtube.com/shorts/mMUhW0ylyL0",
+      "instagram": "https://www.instagram.com/historyonbeaty/reel/DhqBXLHBEoh/",
+      "status": "posted",
+      "drop": "",
+      "posted": "Jan 1, 2027",
+      "postedISO": "2027-01-01",
+      "statusText": "Posted Jan 1, 2027",
+      "sourceHash": "6c0bb9396e60f053726741d282aa351aabc8bd8c033d15c0ec83fcc8fec5b2f8",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "cc7bb55a2b8e",
+      "size": 8704332
     },
     {
       "slug": "alexandra-david-neel",
@@ -234,8 +253,19 @@
     ]
   },
   "posts": {
-    "updated": "Jan 1, 2027, 7:53 AM ET",
+    "updated": "Jan 1, 2027, 9:35 AM ET",
     "rows": [
+      {
+        "story": "Nakahama Manjirō",
+        "song": "Sacanagem",
+        "date": "Jan 1, 2027",
+        "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725845440394054926",
+        "youtube": "https://youtube.com/shorts/mMUhW0ylyL0",
+        "instagram": "https://www.instagram.com/historyonbeaty/reel/DhqBXLHBEoh/",
+        "viewsTiktok": "",
+        "viewsYoutube": "",
+        "viewsInstagram": ""
+      },
       {
         "story": "Peter Strelzyk",
         "song": "Versatile",
@@ -316,16 +346,10 @@
     ]
   },
   "pipeline": {
-    "updated": "Jan 1, 2027, 7:53 AM ET",
-    "nextDrop": "Jan 1, 2027, 9:15 AM ET",
+    "updated": "Jan 1, 2027, 9:35 AM ET",
+    "nextDrop": "Jan 1, 2027, 2:15 PM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
-      {
-        "story": "Nakahama Manjirō",
-        "song": "Sacanagem",
-        "stage": "Ready",
-        "drop": "Jan 1, 2027, 9:15 AM ET"
-      },
       {
         "story": "Maria van Reigersberch",
         "song": "Versatile",
@@ -347,13 +371,13 @@
       {
         "story": "Douglas Corrigan",
         "song": "Imitadora",
-        "stage": "Rendering",
+        "stage": "Ready",
         "drop": "Jan 2, 2027, 2:15 PM ET"
       },
       {
         "story": "William Buckley",
-        "song": "",
-        "stage": "Picked",
+        "song": "Versatile",
+        "stage": "Rendering",
         "drop": "Jan 2, 2027, 6:15 PM ET"
       }
     ]
@@ -365,11 +389,11 @@
     "plan": "Double down on survival and escape stories like Poon Lim and Peter Strelzyk. Keep the same video on TikTok, YouTube, and Instagram. Next drops are ready but not posted yet: Nakahama Manjirō, Maria van Reigersberch, and Mina Benson Hubbard. Elizabeth Whitney Williams and Alexandra David-Néel are still early and weak on TikTok, so do not treat Amostra or Bailão as winners yet."
   },
   "problems": {
-    "updated": "Jan 1, 2027, 7:53 AM ET",
+    "updated": "Jan 1, 2027, 9:35 AM ET",
     "items": []
   },
   "research": {
-    "updated": "Jan 1, 2027, 7:53 AM ET",
+    "updated": "Jan 1, 2027, 9:35 AM ET",
     "briefDate": "Jan 1, 2027, 6:16 AM ET",
     "topVideos": [
       {
@@ -601,7 +625,7 @@
         "weight": "40%",
         "bpm": "98",
         "posted": "Roy Sullivan, Ada Blackjack, Peter Strelzyk",
-        "queued": "Maria van Reigersberch, Abbie Burgess"
+        "queued": "Maria van Reigersberch, Abbie Burgess, William Buckley"
       },
       {
         "song": "Imitadora",
@@ -640,8 +664,8 @@
         "title": "Eu Adoro Sacanagem x Beretta (Slowed)",
         "weight": "10%",
         "bpm": "116",
-        "posted": "",
-        "queued": "Nakahama Manjirō"
+        "posted": "Nakahama Manjirō",
+        "queued": ""
       }
     ],
     "bankSize": "71",
