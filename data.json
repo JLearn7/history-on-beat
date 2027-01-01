@@ -58,8 +58,8 @@
       "slug": "maria-van-reigersberch",
       "story": "Maria van Reigersberch",
       "song": "Versatile",
-      "src": "videos/maria-van-reigersberch.mp4?v=aa8b840d0b6c",
-      "poster": "videos/maria-van-reigersberch.jpg?v=aa8b840d0b6c",
+      "src": "videos/maria-van-reigersberch.mp4?v=b42b9e50e03d",
+      "poster": "videos/maria-van-reigersberch.jpg?v=b42b9e50e03d",
       "tiktok": "",
       "youtube": "",
       "instagram": "",
@@ -67,10 +67,10 @@
       "drop": "Jan 2, 2027, 6:15 PM ET",
       "posted": "",
       "statusText": "Ready – drops Jan 2, 2027, 6:15 PM ET",
-      "sourceHash": "35ae79f20300a79363b10e06555eb529d0aeaca62936c1595e8c36a547f715e3",
+      "sourceHash": "fd77162a38f70eebadd9466c3c7eba073122e21a9b211d2baf9ce73ebe6530b2",
       "encoding": "web-720x1280-9mb-v1",
-      "version": "aa8b840d0b6c",
-      "size": 8947822
+      "version": "b42b9e50e03d",
+      "size": 8948094
     },
     {
       "slug": "abbie-burgess",
@@ -272,7 +272,7 @@
     ]
   },
   "posts": {
-    "updated": "Jan 1, 2027, 2:36 PM ET",
+    "updated": "Jan 1, 2027, 4:14 PM ET",
     "rows": [
       {
         "story": "Nakahama Manjirō",
@@ -376,7 +376,7 @@
     ]
   },
   "pipeline": {
-    "updated": "Jan 1, 2027, 2:36 PM ET",
+    "updated": "Jan 1, 2027, 4:14 PM ET",
     "nextDrop": "Jan 1, 2027, 6:15 PM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
@@ -413,11 +413,11 @@
     "plan": "Double down on survival and escape stories like Poon Lim and Peter Strelzyk. Keep the same video on TikTok, YouTube, and Instagram. Next drops are Abbie Burgess today at 2:15 PM ET and Mina Benson Hubbard today at 6:15 PM ET. Elizabeth Whitney Williams and Alexandra David-Néel are still early and weak on TikTok, so do not treat Amostra or Bailão as winners yet."
   },
   "problems": {
-    "updated": "Jan 1, 2027, 2:36 PM ET",
+    "updated": "Jan 1, 2027, 4:14 PM ET",
     "items": []
   },
   "research": {
-    "updated": "Jan 1, 2027, 2:36 PM ET",
+    "updated": "Jan 1, 2027, 4:14 PM ET",
     "briefDate": "Jan 1, 2027, 6:16 AM ET",
     "topVideos": [
       {
@@ -771,15 +771,15 @@
       {
         "slug": "ep04-endless-toast",
         "title": "Ep 4: The Endless Toast",
-        "status": "ready",
-        "statusText": "Ready",
+        "status": "posted",
+        "statusText": "Posted Jan 1, 2027",
         "added": "2027-01-01T10:59:39-05:00",
-        "posted": "",
+        "posted": "2027-01-01",
         "posts": {
           "tiktok": "",
-          "youtube": "",
+          "youtube": "https://www.youtube.com/shorts/M_cZtUG87B4",
           "instagram": "",
-          "facebook": ""
+          "facebook": "https://www.facebook.com/reel/2422866685218807/"
         },
         "sourceHash": "c6580dcbd8d179fdffe3fba23b3c0418c4edd1d8e9665e9a4643f6f450d38648",
         "encoding": "web-720x1280-9mb-v1",
@@ -871,7 +871,7 @@
           "followers": 2,
           "views": 2168,
           "likes": null,
-          "partial": false
+          "partial": true
         },
         {
           "platform": "instagram",
@@ -885,7 +885,7 @@
           "followers": 0,
           "views": 441,
           "likes": null,
-          "partial": false
+          "partial": true
         }
       ]
     }
