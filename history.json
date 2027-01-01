@@ -35,6 +35,24 @@
         "views": "2115",
         "posts": "7"
       }
+    },
+    {
+      "date": "2027-01-01",
+      "tiktok": {
+        "followers": "6",
+        "views": "30240",
+        "posts": "7"
+      },
+      "youtube": {
+        "followers": "7",
+        "views": "4347",
+        "posts": "7"
+      },
+      "instagram": {
+        "followers": "2",
+        "views": "2115",
+        "posts": "7"
+      }
     }
   ]
 }
