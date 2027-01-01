@@ -272,7 +272,7 @@
     ]
   },
   "posts": {
-    "updated": "Jan 1, 2027, 4:22 PM ET",
+    "updated": "Jan 1, 2027, 4:53 PM ET",
     "rows": [
       {
         "story": "Nakahama Manjirō",
@@ -376,7 +376,7 @@
     ]
   },
   "pipeline": {
-    "updated": "Jan 1, 2027, 4:22 PM ET",
+    "updated": "Jan 1, 2027, 4:53 PM ET",
     "nextDrop": "Jan 1, 2027, 6:15 PM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
@@ -413,11 +413,11 @@
     "plan": "Double down on survival and escape stories like Poon Lim and Peter Strelzyk. Keep the same video on TikTok, YouTube, and Instagram. Next drop is Mina Benson Hubbard today at 6:15 PM ET, followed tomorrow by Douglas Corrigan, William Buckley, and Maria van Reigersberch. Elizabeth Whitney Williams and Alexandra David-Néel are still early and weak on TikTok, so do not treat Amostra or Bailão as winners yet."
   },
   "problems": {
-    "updated": "Jan 1, 2027, 4:22 PM ET",
+    "updated": "Jan 1, 2027, 4:53 PM ET",
     "items": []
   },
   "research": {
-    "updated": "Jan 1, 2027, 4:22 PM ET",
+    "updated": "Jan 1, 2027, 4:53 PM ET",
     "briefDate": "Jan 1, 2027, 6:16 AM ET",
     "topVideos": [
       {
@@ -776,7 +776,7 @@
         "added": "2027-01-01T10:59:39-05:00",
         "posted": "2027-01-01",
         "posts": {
-          "tiktok": "",
+          "tiktok": "https://www.tiktok.com/@vasyafrombrighton/video/7725960165878500622",
           "youtube": "https://www.youtube.com/shorts/M_cZtUG87B4",
           "instagram": "",
           "facebook": "https://www.facebook.com/reel/2422866685218807/"
@@ -870,7 +870,7 @@
           "followers": 1,
           "views": 101,
           "likes": 0,
-          "partial": false
+          "partial": true
         },
         {
           "platform": "youtube",
