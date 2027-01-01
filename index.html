@@ -247,6 +247,34 @@
     .vasya-video-info { padding: 28px; align-self: center; }
   }
 
+  .vasya-stats-updated { font-size: 20px; color: var(--muted); margin: 8px 0 20px; }
+  .vasya-stats { width: 100%; border-collapse: collapse; margin: 0 0 16px; font-size: 20px; font-variant-numeric: tabular-nums; }
+  .vasya-stats th, .vasya-stats td { text-align: right; padding: 16px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  .vasya-stats thead th { font-size: 20px; line-height: 1.25; font-weight: 500; color: var(--muted); border-bottom: 1px solid var(--line-strong); padding-top: 8px; padding-bottom: 10px; }
+  .vasya-stats th:first-child { text-align: left; padding-left: 0; }
+  .vasya-stats th:last-child, .vasya-stats td:last-child { padding-right: 0; }
+  .vasya-stats tbody th { font-weight: 500; font-size: 24px; }
+  .vasya-stats td { font-size: 32px; line-height: 1.15; font-weight: 500; }
+  .vasya-stats .vasya-unknown { color: var(--muted); }
+  .vasya-stats-sub { display: block; font-size: 20px; line-height: 1.4; font-weight: 400; color: var(--muted); margin-top: 4px; }
+  .vasya-stats-note { font-size: 20px; line-height: 1.45; color: var(--muted); margin: 0 0 28px; }
+  .vasya-posts dd { display: flex; align-items: baseline; justify-content: flex-end; gap: 4px 20px; flex-wrap: wrap; }
+  .vasya-view-count { font-weight: 600; font-variant-numeric: tabular-nums; }
+  .vasya-mobile-likes { display: none; }
+  @media (max-width: 759px) {
+    .vasya-stats .vasya-like-col { display: none; }
+    .vasya-mobile-likes { display: block; }
+  }
+  @media (max-width: 480px) {
+    .vasya-stats th, .vasya-stats td { padding: 14px 4px; }
+    .vasya-stats th:first-child { padding-left: 0; }
+    .vasya-stats th:last-child, .vasya-stats td:last-child { padding-right: 0; }
+    .vasya-stats tbody th { font-size: 20px; }
+    .vasya-stats td { font-size: 27px; }
+    .vasya-posts > div { gap: 4px 10px; font-size: 20px; }
+    .vasya-posts dd { gap: 2px 14px; }
+  }
+
 </style>
 </head>
 <body>
@@ -692,12 +720,59 @@
         (a.status === "setting up" ? '<p class="account-note">Setting up</p>' : "") + '</div>';
     }).join("") + "</div>";
 
+    var stats = data.stats || null;
+    function quantity(n, singular, plural) {
+      return fmt(n) + " " + (Number(n) === 1 ? singular : plural);
+    }
+    var statsHtml = "";
+    if (stats) {
+      var rows = stats.platforms || [];
+      var showLikes = rows.some(function (r) { return has(r.likes); });
+      var anyUnknown = false, anyPartial = false;
+      function value(n) {
+        if (!has(n)) {
+          anyUnknown = true;
+          return '<span class="vasya-unknown">—</span>';
+        }
+        return fmt(n);
+      }
+      var table = '<p class="vasya-stats-updated">' +
+        (has(stats.updated) ? "Updated " + esc(stats.updated).replace(/ ET$/, "&nbsp;ET") : "No stats recorded yet") + "</p>" +
+        '<table class="vasya-stats"><thead><tr><th scope="col">Platform</th><th scope="col">Followers</th><th scope="col">Total views</th>' +
+        (showLikes ? '<th scope="col" class="vasya-like-col">Likes</th>' : "") +
+        "</tr></thead><tbody>";
+      table += VASYA_PLATFORMS.map(function (p) {
+        var r = rows.filter(function (x) { return x.platform === p[0]; })[0] || {};
+        var views = value(r.views);
+        if (r.partial && has(r.views)) {
+          anyPartial = true;
+          views += '<span class="vasya-stats-sub">Partial</span>';
+        }
+        if (has(r.likes)) views += '<span class="vasya-stats-sub vasya-mobile-likes">' + quantity(r.likes, "like", "likes") + "</span>";
+        return '<tr><th scope="row">' + p[1] + "</th><td>" + value(r.followers) + "</td><td>" + views + "</td>" +
+          (showLikes ? '<td class="vasya-like-col">' + value(r.likes) + "</td>" : "") +
+          "</tr>";
+      }).join("");
+      table += "</tbody></table>";
+      var notes = [];
+      if (anyUnknown) notes.push("A dash means the number is unknown.");
+      if (anyPartial) notes.push("Partial totals include only videos with recorded views.");
+      notes.push("YouTube followers are subscribers.");
+      table += '<p class="vasya-stats-note">' + notes.join(" ") + "</p>";
+      statsHtml = section("vasya-stats", "Stats", "", table);
+    }
+
     function postList(v) {
       return '<dl class="vasya-posts">' + VASYA_PLATFORMS.map(function (p) {
         var url = safeUrl((v.posts || {})[p[0]]);
         var missing = p[0] === "instagram" && accounts.some(function (a) { return a.platform === "instagram" && a.status === "setting up"; })
           ? "Account setting up" : "Not posted";
-        return "<div><dt>" + p[1] + "</dt><dd>" +
+        var s = (v.stats || {})[p[0]] || {};
+        var counts = "";
+        if (has(s.views)) counts += '<span class="vasya-view-count">' + quantity(s.views, "view", "views") + "</span>";
+        else if (url && stats) counts += '<span class="none" title="Views unknown" aria-label="Views unknown">—</span>';
+        if (has(s.likes)) counts += '<span class="none">' + quantity(s.likes, "like", "likes") + "</span>";
+        return "<div><dt>" + p[1] + "</dt><dd>" + counts +
           (url ? '<a href="' + url + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(p[1] + " post: " + v.title) + '">View post</a>'
                : '<span class="none">' + missing + "</span>") +
           "</dd></div>";
@@ -729,7 +804,7 @@
       var n = current.filter(function (v) { return v.status === st; }).length;
       return n ? n + " " + st : "";
     }).filter(Boolean).join(" · ");
-    return section("vasya-accounts", "Accounts", "", accountHtml) +
+    return statsHtml + section("vasya-accounts", "Accounts", "", accountHtml) +
       section("vasya-videos", "Videos", counts, body);
   }
 
@@ -777,7 +852,7 @@
         renderTop(d.research) +
         renderBank(d.research) +
         renderNotes(d.notes);
-      document.getElementById("vasya-updated").textContent = document.getElementById("updated").textContent;
+      document.getElementById("vasya-updated").textContent = d.vasya && d.vasya.stats ? "" : document.getElementById("updated").textContent;
       try {
         document.getElementById("vasya-content").innerHTML = renderVasya(d.vasya);
       } catch (e) {

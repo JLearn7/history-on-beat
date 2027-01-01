@@ -216,7 +216,7 @@
     ]
   },
   "posts": {
-    "updated": "Dec 31, 2026, 6:45 PM ET",
+    "updated": "Dec 31, 2026, 7:58 PM ET",
     "rows": [
       {
         "story": "Peter Strelzyk",
@@ -298,7 +298,7 @@
     ]
   },
   "pipeline": {
-    "updated": "Dec 31, 2026, 6:45 PM ET",
+    "updated": "Dec 31, 2026, 7:58 PM ET",
     "nextDrop": "Jan 1, 2027, 9:15 AM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
@@ -329,11 +329,11 @@
     "plan": "Double down on survival stories like Roy Sullivan and Poon Lim, which lead total views, mostly from YouTube. Keep the same video on TikTok, YouTube, Instagram and Facebook. Next drops on Thu Dec 31: Peter Strelzyk at 9:15 AM, Elizabeth Whitney Williams at 2:15 PM, and Alexandra David-Néel at 6:15 PM ET. For the planned roughly $25 TikTok Promote with the More followers goal, Roy Sullivan is the best TikTok video so far at 207 views."
   },
   "problems": {
-    "updated": "Dec 31, 2026, 6:45 PM ET",
+    "updated": "Dec 31, 2026, 7:58 PM ET",
     "items": []
   },
   "research": {
-    "updated": "Dec 31, 2026, 6:45 PM ET",
+    "updated": "Dec 31, 2026, 7:58 PM ET",
     "briefDate": "Dec 31, 2026, 6:13 AM ET",
     "topVideos": [
       {
@@ -704,6 +704,14 @@
           "instagram": "",
           "facebook": "https://www.facebook.com/reel/1191678749893154"
         },
+        "stats": {
+          "tiktok": {
+            "views": 62
+          },
+          "youtube": {
+            "views": 696
+          }
+        },
         "sourceHash": "951d70579e70c4aae4ff173934b394bdcc27a4b236c6a6b563f1236193435252",
         "encoding": "web-720x1280-9mb-v1",
         "src": "videos/vasya-ep02-roomba-lada.mp4?v=a7cad108b829",
@@ -724,6 +732,14 @@
           "instagram": "",
           "facebook": "https://www.facebook.com/reel/3146743622357450"
         },
+        "stats": {
+          "tiktok": {
+            "views": 16
+          },
+          "youtube": {
+            "views": 926
+          }
+        },
         "sourceHash": "f80888863508d9f23a4e4f7d40f27fb61ec5e5dad53a074b067bed6b07fb0acf",
         "encoding": "web-720x1280-9mb-v1",
         "src": "videos/vasya-pilot.mp4?v=a358b850c442",
@@ -731,6 +747,39 @@
         "version": "a358b850c442",
         "size": 9047412
       }
-    ]
+    ],
+    "stats": {
+      "updated": "Dec 31, 2026, 3:00 PM ET",
+      "platforms": [
+        {
+          "platform": "tiktok",
+          "followers": 0,
+          "views": 78,
+          "likes": 0,
+          "partial": false
+        },
+        {
+          "platform": "youtube",
+          "followers": null,
+          "views": 1622,
+          "likes": null,
+          "partial": false
+        },
+        {
+          "platform": "instagram",
+          "followers": null,
+          "views": null,
+          "likes": null,
+          "partial": false
+        },
+        {
+          "platform": "facebook",
+          "followers": null,
+          "views": null,
+          "likes": null,
+          "partial": false
+        }
+      ]
+    }
   }
 }
