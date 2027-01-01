@@ -1,29 +1,11 @@
 {
   "videos": [
     {
-      "slug": "abbie-burgess",
-      "story": "Abbie Burgess",
-      "song": "Versatile",
-      "src": "videos/abbie-burgess.mp4?v=00fbb97f3af2",
-      "poster": "videos/abbie-burgess.jpg?v=00fbb97f3af2",
-      "tiktok": "",
-      "youtube": "",
-      "instagram": "",
-      "status": "ready",
-      "drop": "Jan 1, 2027, 2:15 PM ET",
-      "posted": "",
-      "statusText": "Ready – drops Jan 1, 2027, 2:15 PM ET",
-      "sourceHash": "4ca97d592f44ac42e23da486459c7be5882cbd8bcd3a179d807613ef397fe8be",
-      "encoding": "web-720x1280-9mb-v1",
-      "version": "00fbb97f3af2",
-      "size": 8949287
-    },
-    {
       "slug": "mina-benson-hubbard",
       "story": "Mina Benson Hubbard",
       "song": "Vandela",
-      "src": "videos/mina-benson-hubbard.mp4?v=71e08c541162",
-      "poster": "videos/mina-benson-hubbard.jpg?v=71e08c541162",
+      "src": "videos/mina-benson-hubbard.mp4?v=9b20313a0f6a",
+      "poster": "videos/mina-benson-hubbard.jpg?v=9b20313a0f6a",
       "tiktok": "",
       "youtube": "",
       "instagram": "",
@@ -31,10 +13,10 @@
       "drop": "Jan 1, 2027, 6:15 PM ET",
       "posted": "",
       "statusText": "Ready – drops Jan 1, 2027, 6:15 PM ET",
-      "sourceHash": "58da5e0a3e2dcea667f95e7c09b7849de886b3f10bd7d224d7f3aeddb75bbf8d",
+      "sourceHash": "c01edd3100f5aeafadd6d1674c7d2f86fcc9535066fc1b32b0e261e02239e23d",
       "encoding": "web-720x1280-9mb-v1",
-      "version": "71e08c541162",
-      "size": 8940887
+      "version": "9b20313a0f6a",
+      "size": 8935807
     },
     {
       "slug": "douglas-corrigan",
@@ -89,6 +71,25 @@
       "encoding": "web-720x1280-9mb-v1",
       "version": "aa8b840d0b6c",
       "size": 8947822
+    },
+    {
+      "slug": "abbie-burgess",
+      "story": "Abbie Burgess",
+      "song": "Versatile",
+      "src": "videos/abbie-burgess.mp4?v=00fbb97f3af2",
+      "poster": "videos/abbie-burgess.jpg?v=00fbb97f3af2",
+      "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725923183458585870",
+      "youtube": "https://youtube.com/shorts/sXMVOlePmac",
+      "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhqjv-Mhyid/",
+      "status": "posted",
+      "drop": "",
+      "posted": "Jan 1, 2027",
+      "postedISO": "2027-01-01",
+      "statusText": "Posted Jan 1, 2027",
+      "sourceHash": "4ca97d592f44ac42e23da486459c7be5882cbd8bcd3a179d807613ef397fe8be",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "00fbb97f3af2",
+      "size": 8949287
     },
     {
       "slug": "nakahama-manjiro",
@@ -271,7 +272,7 @@
     ]
   },
   "posts": {
-    "updated": "Jan 1, 2027, 1:22 PM ET",
+    "updated": "Jan 1, 2027, 2:36 PM ET",
     "rows": [
       {
         "story": "Nakahama Manjirō",
@@ -282,6 +283,17 @@
         "instagram": "https://www.instagram.com/historyonbeaty/reel/DhqBXLHBEoh/",
         "viewsTiktok": "200",
         "viewsYoutube": "232",
+        "viewsInstagram": ""
+      },
+      {
+        "story": "Abbie Burgess",
+        "song": "Versatile",
+        "date": "Jan 1, 2027",
+        "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725923183458585870",
+        "youtube": "https://youtube.com/shorts/sXMVOlePmac",
+        "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhqjv-Mhyid/",
+        "viewsTiktok": "",
+        "viewsYoutube": "",
         "viewsInstagram": ""
       },
       {
@@ -364,16 +376,10 @@
     ]
   },
   "pipeline": {
-    "updated": "Jan 1, 2027, 1:22 PM ET",
-    "nextDrop": "Jan 1, 2027, 2:15 PM ET",
+    "updated": "Jan 1, 2027, 2:36 PM ET",
+    "nextDrop": "Jan 1, 2027, 6:15 PM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
-      {
-        "story": "Abbie Burgess",
-        "song": "Versatile",
-        "stage": "Ready",
-        "drop": "Jan 1, 2027, 2:15 PM ET"
-      },
       {
         "story": "Mina Benson Hubbard",
         "song": "Vandela",
@@ -407,11 +413,11 @@
     "plan": "Double down on survival and escape stories like Poon Lim and Peter Strelzyk. Keep the same video on TikTok, YouTube, and Instagram. Next drops are Abbie Burgess today at 2:15 PM ET and Mina Benson Hubbard today at 6:15 PM ET. Elizabeth Whitney Williams and Alexandra David-Néel are still early and weak on TikTok, so do not treat Amostra or Bailão as winners yet."
   },
   "problems": {
-    "updated": "Jan 1, 2027, 1:22 PM ET",
+    "updated": "Jan 1, 2027, 2:36 PM ET",
     "items": []
   },
   "research": {
-    "updated": "Jan 1, 2027, 1:22 PM ET",
+    "updated": "Jan 1, 2027, 2:36 PM ET",
     "briefDate": "Jan 1, 2027, 6:16 AM ET",
     "topVideos": [
       {
@@ -642,8 +648,8 @@
         "title": "Versatile (Hardstylish Remix Slowed)",
         "weight": "40%",
         "bpm": "98",
-        "posted": "Roy Sullivan, Ada Blackjack, Peter Strelzyk",
-        "queued": "Abbie Burgess, William Buckley, Maria van Reigersberch"
+        "posted": "Roy Sullivan, Ada Blackjack, Peter Strelzyk, Abbie Burgess",
+        "queued": "William Buckley, Maria van Reigersberch"
       },
       {
         "song": "Imitadora",
