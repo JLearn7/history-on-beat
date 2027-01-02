@@ -55,6 +55,24 @@
       "size": 8948094
     },
     {
+      "slug": "apsley-cherry-garrard",
+      "story": "Apsley Cherry-Garrard",
+      "song": "Sacanagem",
+      "src": "videos/apsley-cherry-garrard.mp4?v=dbcfa3b39a7e",
+      "poster": "videos/apsley-cherry-garrard.jpg?v=dbcfa3b39a7e",
+      "tiktok": "",
+      "youtube": "",
+      "instagram": "",
+      "status": "ready",
+      "drop": "Jan 3, 2027, 9:15 AM ET",
+      "posted": "",
+      "statusText": "Ready – drops Jan 3, 2027, 9:15 AM ET",
+      "sourceHash": "f7c2aa457a6667f888c7eb6bcbfe123455365fa388da9ea900cb03c6cbfa8504",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "dbcfa3b39a7e",
+      "size": 8788702
+    },
+    {
       "slug": "mina-benson-hubbard",
       "story": "Mina Benson Hubbard",
       "song": "Vandela",
@@ -83,6 +101,7 @@
       "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725923183458585870",
       "youtube": "https://youtube.com/shorts/sXMVOlePmac",
       "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhqjv-Mhyid/",
+      "facebook": "https://www.facebook.com/reel/4597022553885369",
       "status": "posted",
       "drop": "",
       "posted": "Jan 1, 2027",
@@ -121,6 +140,7 @@
       "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725617241873468686",
       "youtube": "https://youtube.com/shorts/ef6vlogW8Aw",
       "instagram": "https://www.instagram.com/historyonbeaty/reel/DhobtspB1mN/",
+      "facebook": "https://www.facebook.com/reel/29684397897880366",
       "status": "posted",
       "drop": "",
       "posted": "Dec 31, 2026",
@@ -140,6 +160,7 @@
       "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725550753141624078",
       "youtube": "https://www.youtube.com/shorts/yF3evGZPU6M",
       "instagram": "https://www.instagram.com/reel/Dhn-gPnBp89/",
+      "facebook": "https://www.facebook.com/reel/1201603665544031",
       "status": "posted",
       "drop": "",
       "posted": "Dec 31, 2026",
@@ -178,6 +199,7 @@
       "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725243136439520525",
       "youtube": "https://youtube.com/shorts/RlLWudnTCKo",
       "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhl15WVht5R/",
+      "facebook": "https://www.facebook.com/reel/1542759444390454",
       "status": "posted",
       "drop": "",
       "posted": "Dec 30, 2026",
@@ -197,6 +219,7 @@
       "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725178566203444493",
       "youtube": "https://youtube.com/shorts/T7zg_cQ4IgQ",
       "instagram": "https://www.instagram.com/historyonbeaty/reel/DhlZDBMBvBP/",
+      "facebook": "https://www.facebook.com/reel/1949574709809269",
       "status": "posted",
       "drop": "",
       "posted": "Dec 30, 2026",
@@ -234,6 +257,7 @@
       "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7724935102232382733",
       "youtube": "https://youtube.com/shorts/1DnMnZUQRWA",
       "instagram": "https://www.instagram.com/reel/Dhjv4j_hgL0/",
+      "facebook": "https://www.facebook.com/reel/1190985980241955",
       "status": "posted",
       "drop": "",
       "posted": "Dec 29, 2026",
@@ -269,7 +293,7 @@
     ]
   },
   "posts": {
-    "updated": "Jan 2, 2027, 7:17 AM ET",
+    "updated": "Jan 2, 2027, 8:30 AM ET",
     "rows": [
       {
         "story": "Nakahama Manjirō",
@@ -291,7 +315,9 @@
         "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhqjv-Mhyid/",
         "viewsTiktok": "205",
         "viewsYoutube": "1296",
-        "viewsInstagram": "1330"
+        "viewsInstagram": "1330",
+        "facebook": "https://www.facebook.com/reel/4597022553885369",
+        "viewsFacebook": ""
       },
       {
         "story": "Mina Benson Hubbard",
@@ -302,7 +328,9 @@
         "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhq-pT1BKVR/",
         "viewsTiktok": "182",
         "viewsYoutube": "401",
-        "viewsInstagram": "127"
+        "viewsInstagram": "127",
+        "facebook": "https://www.facebook.com/reel/1570065605015312/",
+        "viewsFacebook": ""
       },
       {
         "story": "Peter Strelzyk",
@@ -324,7 +352,9 @@
         "instagram": "https://www.instagram.com/reel/Dhn-gPnBp89/",
         "viewsTiktok": "206",
         "viewsYoutube": "1341",
-        "viewsInstagram": "126"
+        "viewsInstagram": "126",
+        "facebook": "https://www.facebook.com/reel/1201603665544031",
+        "viewsFacebook": ""
       },
       {
         "story": "Alexandra David Neel",
@@ -335,7 +365,9 @@
         "instagram": "https://www.instagram.com/historyonbeaty/reel/DhobtspB1mN/",
         "viewsTiktok": "161",
         "viewsYoutube": "371",
-        "viewsInstagram": "142"
+        "viewsInstagram": "142",
+        "facebook": "https://www.facebook.com/reel/29684397897880366",
+        "viewsFacebook": ""
       },
       {
         "story": "Ada Blackjack",
@@ -346,7 +378,9 @@
         "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhk369khKxJ/",
         "viewsTiktok": "1584",
         "viewsYoutube": "10",
-        "viewsInstagram": "215"
+        "viewsInstagram": "215",
+        "facebook": "https://www.facebook.com/reel/1882654156383910/",
+        "viewsFacebook": ""
       },
       {
         "story": "Poon Lim",
@@ -357,7 +391,9 @@
         "instagram": "https://www.instagram.com/historyonbeaty/reel/DhlZDBMBvBP/",
         "viewsTiktok": "14300",
         "viewsYoutube": "899",
-        "viewsInstagram": "144"
+        "viewsInstagram": "144",
+        "facebook": "https://www.facebook.com/reel/1949574709809269",
+        "viewsFacebook": ""
       },
       {
         "story": "Bessie Coleman",
@@ -368,7 +404,9 @@
         "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhl15WVht5R/",
         "viewsTiktok": "8191",
         "viewsYoutube": "1080",
-        "viewsInstagram": "1191"
+        "viewsInstagram": "1191",
+        "facebook": "https://www.facebook.com/reel/1542759444390454",
+        "viewsFacebook": ""
       },
       {
         "story": "Roy Sullivan",
@@ -379,14 +417,16 @@
         "instagram": "https://www.instagram.com/reel/Dhjv4j_hgL0/",
         "viewsTiktok": "792",
         "viewsYoutube": "1138",
-        "viewsInstagram": "171"
+        "viewsInstagram": "171",
+        "facebook": "https://www.facebook.com/reel/1190985980241955",
+        "viewsFacebook": ""
       }
     ]
   },
   "pipeline": {
-    "updated": "Jan 2, 2027, 7:17 AM ET",
+    "updated": "Jan 2, 2027, 8:30 AM ET",
     "nextDrop": "Jan 2, 2027, 9:15 AM ET",
-    "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
+    "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube, Instagram and Facebook.",
     "rows": [
       {
         "story": "Douglas Corrigan",
@@ -409,13 +449,13 @@
       {
         "story": "Apsley Cherry-Garrard",
         "song": "Sacanagem",
-        "stage": "Rendering",
+        "stage": "Ready",
         "drop": "Jan 3, 2027, 9:15 AM ET"
       },
       {
         "story": "Annie Londonderry",
-        "song": "",
-        "stage": "Picked",
+        "song": "Versatile",
+        "stage": "Rendering",
         "drop": "Jan 3, 2027, 2:15 PM ET"
       },
       {
@@ -433,11 +473,11 @@
     "plan": "Double down on survival and escape stories like Poon Lim and Peter Strelzyk, and keep posting the same video on TikTok, YouTube, and Instagram. Abbie Burgess is worth watching on Instagram and YouTube, but not on TikTok yet. Tomorrow, Jan 2, Douglas Corrigan is next at 9:15 AM ET, then William Buckley at 2:15 PM ET and Maria van Reigersberch at 6:15 PM ET. Elizabeth Whitney Williams and Alexandra David-Néel are still weak on TikTok, so do not treat Amostra or Bailão as winners."
   },
   "problems": {
-    "updated": "Jan 2, 2027, 7:17 AM ET",
+    "updated": "Jan 2, 2027, 8:30 AM ET",
     "items": []
   },
   "research": {
-    "updated": "Jan 2, 2027, 7:17 AM ET",
+    "updated": "Jan 2, 2027, 8:30 AM ET",
     "briefDate": "Jan 2, 2027, 6:11 AM ET",
     "topVideos": [
       {
@@ -629,7 +669,7 @@
         "weight": "40%",
         "bpm": "98",
         "posted": "Roy Sullivan, Ada Blackjack, Peter Strelzyk, Abbie Burgess",
-        "queued": "William Buckley, Maria van Reigersberch"
+        "queued": "William Buckley, Maria van Reigersberch, Annie Londonderry"
       },
       {
         "song": "Imitadora",

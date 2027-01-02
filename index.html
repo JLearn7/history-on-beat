@@ -126,7 +126,7 @@
   .post .meta { color: var(--muted); font-size: 19px; margin: 0 0 14px; }
   .links { display: grid; grid-template-columns: 1fr; gap: 14px; }
   @media (min-width: 640px) { .links { grid-template-columns: repeat(3, 1fr); } }
-  .links .pl a { font-size: 19px; }
+  .links .pl a, .facebook-link { font-size: 19px; }
   .links .pl .views { font-size: 40px; line-height: 1.1; margin-top: 4px; font-variant-numeric: tabular-nums; }
   .links .pl .none { color: var(--muted); font-size: 19px; }
 
@@ -588,8 +588,11 @@
         return '<div class="pl">' + label + '<div class="views">' + (url ? fmt(x[2]) : '<span class="dash">—</span>') + "</div>" +
           (url ? (has(x[2]) ? '<span class="small">views</span>' : '<span class="small">views · ' + FIRST + "</span>") : "") + "</div>";
       }).join("");
+      var fb = safeUrl(r.facebook);
+      var facebook = fb ? '<p class="facebook-link"><a href="' + fb + '" target="_blank" rel="noopener noreferrer">Facebook</a>' +
+        (has(r.viewsFacebook) ? ' · ' + fmt(r.viewsFacebook) + ' views' : '') + '</p>' : '';
       return '<div class="post"><div class="name serif">' + esc(r.story) + '</div><p class="meta">' +
-        [r.song, r.date].filter(has).map(esc).join(" · ") + '</p><div class="links">' + links + "</div></div>";
+        [r.song, r.date].filter(has).map(esc).join(" · ") + '</p><div class="links">' + links + "</div>" + facebook + "</div>";
     }).join("");
     return section("published", "Published", p.updated, body, rows.length ? rows.length + (rows.length === 1 ? " story" : " stories") + " posted" : "");
   }
