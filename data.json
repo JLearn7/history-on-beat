@@ -1,24 +1,6 @@
 {
   "videos": [
     {
-      "slug": "douglas-corrigan",
-      "story": "Douglas Corrigan",
-      "song": "Imitadora",
-      "src": "videos/douglas-corrigan.mp4?v=4a4095d01e58",
-      "poster": "videos/douglas-corrigan.jpg?v=4a4095d01e58",
-      "tiktok": "",
-      "youtube": "",
-      "instagram": "",
-      "status": "ready",
-      "drop": "Jan 2, 2027, 9:15 AM ET",
-      "posted": "",
-      "statusText": "Ready – drops Jan 2, 2027, 9:15 AM ET",
-      "sourceHash": "315e4be52a949e3e2e1b146e083d0be64d36c118fef818ec95dec8b4655da8b8",
-      "encoding": "web-720x1280-9mb-v1",
-      "version": "4a4095d01e58",
-      "size": 8923230
-    },
-    {
       "slug": "william-buckley",
       "story": "William Buckley",
       "song": "Versatile",
@@ -71,6 +53,44 @@
       "encoding": "web-720x1280-9mb-v1",
       "version": "dbcfa3b39a7e",
       "size": 8788702
+    },
+    {
+      "slug": "annie-londonderry",
+      "story": "Annie Londonderry",
+      "song": "Versatile",
+      "src": "videos/annie-londonderry.mp4?v=e47bf126ea2f",
+      "poster": "videos/annie-londonderry.jpg?v=e47bf126ea2f",
+      "tiktok": "",
+      "youtube": "",
+      "instagram": "",
+      "status": "ready",
+      "drop": "Jan 3, 2027, 2:15 PM ET",
+      "posted": "",
+      "statusText": "Ready – drops Jan 3, 2027, 2:15 PM ET",
+      "sourceHash": "eb132a533c3f3c99893dcde69256a157ee8fa76ff42014c5765afb196d34b4c5",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "e47bf126ea2f",
+      "size": 8892129
+    },
+    {
+      "slug": "douglas-corrigan",
+      "story": "Douglas Corrigan",
+      "song": "Imitadora",
+      "src": "videos/douglas-corrigan.mp4?v=4a4095d01e58",
+      "poster": "videos/douglas-corrigan.jpg?v=4a4095d01e58",
+      "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7726215262927703310",
+      "youtube": "https://youtube.com/shorts/iHdu4eNSrF4",
+      "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhslf81hzjE/",
+      "facebook": "https://www.facebook.com/reel/2693529104434377",
+      "status": "posted",
+      "drop": "",
+      "posted": "Jan 2, 2027",
+      "postedISO": "2027-01-02",
+      "statusText": "Posted Jan 2, 2027",
+      "sourceHash": "315e4be52a949e3e2e1b146e083d0be64d36c118fef818ec95dec8b4655da8b8",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "4a4095d01e58",
+      "size": 8923230
     },
     {
       "slug": "mina-benson-hubbard",
@@ -234,8 +254,6 @@
       "slug": "ada-blackjack",
       "story": "Ada Blackjack",
       "song": "Versatile",
-      "src": "videos/ada-blackjack.mp4?v=b048b82b3928",
-      "poster": "videos/ada-blackjack.jpg?v=b048b82b3928",
       "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7725104203340745998",
       "youtube": "https://youtube.com/shorts/B4azy1XuAfE",
       "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhk369khKxJ/",
@@ -245,10 +263,7 @@
       "posted": "Dec 30, 2026",
       "postedISO": "2026-12-30",
       "statusText": "Posted Dec 30, 2026",
-      "sourceHash": "55d9144ddeb63649d9e5cbc7ab11b35d7b13f3516274a9b1e9e971fe97773ab1",
-      "encoding": "web-720x1280-9mb-v1",
-      "version": "b048b82b3928",
-      "size": 8947679
+      "archived": true
     },
     {
       "slug": "roy-sullivan",
@@ -293,8 +308,21 @@
     ]
   },
   "posts": {
-    "updated": "Jan 2, 2027, 8:30 AM ET",
+    "updated": "Jan 2, 2027, 9:28 AM ET",
     "rows": [
+      {
+        "story": "Douglas Corrigan",
+        "song": "Imitadora",
+        "date": "Jan 2, 2027",
+        "tiktok": "https://www.tiktok.com/@historyonbeaty/video/7726215262927703310",
+        "youtube": "https://youtube.com/shorts/iHdu4eNSrF4",
+        "instagram": "https://www.instagram.com/historyonbeaty/reel/Dhslf81hzjE/",
+        "viewsTiktok": "",
+        "viewsYoutube": "",
+        "viewsInstagram": "",
+        "facebook": "https://www.facebook.com/reel/2693529104434377",
+        "viewsFacebook": ""
+      },
       {
         "story": "Nakahama Manjirō",
         "song": "Sacanagem",
@@ -424,16 +452,10 @@
     ]
   },
   "pipeline": {
-    "updated": "Jan 2, 2027, 8:30 AM ET",
-    "nextDrop": "Jan 2, 2027, 9:15 AM ET",
+    "updated": "Jan 2, 2027, 9:28 AM ET",
+    "nextDrop": "Jan 2, 2027, 2:15 PM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube, Instagram and Facebook.",
     "rows": [
-      {
-        "story": "Douglas Corrigan",
-        "song": "Imitadora",
-        "stage": "Ready",
-        "drop": "Jan 2, 2027, 9:15 AM ET"
-      },
       {
         "story": "William Buckley",
         "song": "Versatile",
@@ -455,13 +477,13 @@
       {
         "story": "Annie Londonderry",
         "song": "Versatile",
-        "stage": "Rendering",
+        "stage": "Ready",
         "drop": "Jan 3, 2027, 2:15 PM ET"
       },
       {
         "story": "Peter Burkill",
-        "song": "",
-        "stage": "Picked",
+        "song": "Amostra",
+        "stage": "Rendering",
         "drop": "Jan 3, 2027, 6:15 PM ET"
       }
     ]
@@ -473,11 +495,11 @@
     "plan": "Double down on survival and escape stories like Poon Lim and Peter Strelzyk, and keep posting the same video on TikTok, YouTube, and Instagram. Abbie Burgess is worth watching on Instagram and YouTube, but not on TikTok yet. Tomorrow, Jan 2, Douglas Corrigan is next at 9:15 AM ET, then William Buckley at 2:15 PM ET and Maria van Reigersberch at 6:15 PM ET. Elizabeth Whitney Williams and Alexandra David-Néel are still weak on TikTok, so do not treat Amostra or Bailão as winners."
   },
   "problems": {
-    "updated": "Jan 2, 2027, 8:30 AM ET",
+    "updated": "Jan 2, 2027, 9:28 AM ET",
     "items": []
   },
   "research": {
-    "updated": "Jan 2, 2027, 8:30 AM ET",
+    "updated": "Jan 2, 2027, 9:28 AM ET",
     "briefDate": "Jan 2, 2027, 6:11 AM ET",
     "topVideos": [
       {
@@ -676,8 +698,8 @@
         "title": "IMITADORA FUNK (Slowed)",
         "weight": "15%",
         "bpm": "112",
-        "posted": "Bessie Coleman",
-        "queued": "Douglas Corrigan"
+        "posted": "Bessie Coleman, Douglas Corrigan",
+        "queued": ""
       },
       {
         "song": "Vandela",
@@ -693,7 +715,7 @@
         "weight": "10%",
         "bpm": "88",
         "posted": "Elizabeth Whitney Williams",
-        "queued": ""
+        "queued": "Peter Burkill"
       },
       {
         "song": "Bailão",
