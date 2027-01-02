@@ -268,7 +268,7 @@
     ]
   },
   "posts": {
-    "updated": "Jan 1, 2027, 10:08 PM ET",
+    "updated": "Jan 2, 2027, 6:17 AM ET",
     "rows": [
       {
         "story": "Nakahama Manjirō",
@@ -383,7 +383,7 @@
     ]
   },
   "pipeline": {
-    "updated": "Jan 1, 2027, 10:08 PM ET",
+    "updated": "Jan 2, 2027, 6:17 AM ET",
     "nextDrop": "Jan 2, 2027, 9:15 AM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube and Instagram.",
     "rows": [
@@ -404,6 +404,24 @@
         "song": "Versatile",
         "stage": "Ready",
         "drop": "Jan 2, 2027, 6:15 PM ET"
+      },
+      {
+        "story": "Apsley Cherry-Garrard",
+        "song": "Sacanagem",
+        "stage": "Rendering",
+        "drop": "Jan 3, 2027, 9:15 AM ET"
+      },
+      {
+        "story": "Annie Londonderry",
+        "song": "",
+        "stage": "Picked",
+        "drop": "Jan 3, 2027, 2:15 PM ET"
+      },
+      {
+        "story": "Peter Burkill",
+        "song": "",
+        "stage": "Picked",
+        "drop": "Jan 3, 2027, 6:15 PM ET"
       }
     ]
   },
@@ -414,212 +432,172 @@
     "plan": "Double down on survival and escape stories like Poon Lim and Peter Strelzyk, and keep posting the same video on TikTok, YouTube, and Instagram. Abbie Burgess is worth watching on Instagram and YouTube, but not on TikTok yet. Tomorrow, Jan 2, Douglas Corrigan is next at 9:15 AM ET, then William Buckley at 2:15 PM ET and Maria van Reigersberch at 6:15 PM ET. Elizabeth Whitney Williams and Alexandra David-Néel are still weak on TikTok, so do not treat Amostra or Bailão as winners."
   },
   "problems": {
-    "updated": "Jan 1, 2027, 10:08 PM ET",
+    "updated": "Jan 2, 2027, 6:17 AM ET",
     "items": []
   },
   "research": {
-    "updated": "Jan 1, 2027, 10:08 PM ET",
-    "briefDate": "Jan 1, 2027, 6:16 AM ET",
+    "updated": "Jan 2, 2027, 6:17 AM ET",
+    "briefDate": "Jan 2, 2027, 6:11 AM ET",
     "topVideos": [
       {
         "account": "@thatbritishguy10",
         "platform": "TikTok",
         "title": "How did the US capture a sitting president?",
-        "views": "1,200,000",
-        "likes": "131,100",
+        "views": "1,500,000",
+        "likes": "162,400",
         "posted": "2026-12-30 07:12",
-        "vsMedian": "4.15x",
+        "vsMedian": "6.89x",
         "url": "https://www.tiktok.com/@thatbritishguy10/video/7725068703057939734"
       },
       {
         "account": "@hardesthistory",
         "platform": "YouTube",
-        "title": "Her Boss Made Her Lick RADIOACTIVE Paint",
-        "views": "444,979",
-        "likes": "26,707",
-        "posted": "2026-12-29 20:38",
-        "vsMedian": "3.48x",
-        "url": "https://www.youtube.com/shorts/MMKYe56mWO0"
-      },
-      {
-        "account": "@hardesthistory",
-        "platform": "YouTube",
         "title": "This Doctor Went Where Chernobyl's ROBOTS Died",
-        "views": "389,391",
-        "likes": "13,909",
+        "views": "435,226",
+        "likes": "15,020",
         "posted": "2026-12-30 08:00",
-        "vsMedian": "3.04x",
+        "vsMedian": "3.22x",
         "url": "https://www.youtube.com/shorts/tPM1r6vHMFY"
-      },
-      {
-        "account": "@supreme_scenes",
-        "platform": "TikTok",
-        "title": "The story of Anna Bagenholm!",
-        "views": "868,400",
-        "likes": "133,500",
-        "posted": "2026-12-29 10:39",
-        "vsMedian": "2.16x",
-        "url": "https://www.tiktok.com/@supreme_scenes/video/7724750896600534286"
-      },
-      {
-        "account": "@supreme_scenes",
-        "platform": "TikTok",
-        "title": "The story of Anatoli Burgoski!",
-        "views": "648,300",
-        "likes": "69,200",
-        "posted": "2026-12-29 19:19",
-        "vsMedian": "1.61x",
-        "url": "https://www.tiktok.com/@supreme_scenes/video/7724885089586318605"
       },
       {
         "account": "@bizzarehistory.tv",
         "platform": "TikTok",
         "title": "They filled bombs for the war. The powder turned their skin bright yellow. 💛",
-        "views": "2,100,000",
-        "likes": "305,300",
+        "views": "2,500,000",
+        "likes": "358,600",
         "posted": "2026-12-30 17:49",
-        "vsMedian": "1.50x",
+        "vsMedian": "1.79x",
         "url": "https://www.tiktok.com/@bizzarehistory.tv/video/7725233056122031393"
       },
       {
         "account": "@hardesthistory",
         "platform": "YouTube",
-        "title": "They Beat The RED ARMY With A Bible",
-        "views": "152,390",
-        "likes": "6,010",
-        "posted": "2026-12-29 08:00",
-        "vsMedian": "1.19x",
-        "url": "https://www.youtube.com/shorts/y51ZSvfPpgw"
+        "title": "Winged Hussar POV: We RAN AWAY. It Was A TRAP",
+        "views": "208,844",
+        "likes": "7,267",
+        "posted": "2026-12-31 08:00",
+        "vsMedian": "1.55x",
+        "url": "https://www.youtube.com/shorts/eQBZ_XUScIc"
+      },
+      {
+        "account": "@thatbritishguy10",
+        "platform": "TikTok",
+        "title": "What was it like to see a tank for the first time?",
+        "views": "319,100",
+        "likes": "38,400",
+        "posted": "2026-12-30 11:56",
+        "vsMedian": "1.47x",
+        "url": "https://www.tiktok.com/@thatbritishguy10/video/7725142077964619030"
+      },
+      {
+        "account": "@plmadafaka",
+        "platform": "TikTok",
+        "title": "Simo Häyhä",
+        "views": "1,000,000",
+        "likes": "183,900",
+        "posted": "2026-12-30 15:55",
+        "vsMedian": "1.32x",
+        "url": "https://www.tiktok.com/@plmadafaka/video/7725082731650108694"
       },
       {
         "account": "@plmadafaka",
         "platform": "TikTok",
         "title": "Tsutomu Yamaguchi",
-        "views": "819,800",
-        "likes": "124,300",
+        "views": "998,400",
+        "likes": "151,900",
         "posted": "2026-12-30 07:54",
-        "vsMedian": "1.16x",
+        "vsMedian": "1.32x",
         "url": "https://www.tiktok.com/@plmadafaka/video/7725079689404124439"
       },
       {
         "account": "@plmadafaka",
         "platform": "TikTok",
         "title": "Odette Sansom",
-        "views": "801,000",
-        "likes": "115,700",
+        "views": "920,300",
+        "likes": "131,900",
         "posted": "2026-12-30 11:55",
-        "vsMedian": "1.13x",
+        "vsMedian": "1.22x",
         "url": "https://www.tiktok.com/@plmadafaka/video/7725081321718009110"
-      },
-      {
-        "account": "@plmadafaka",
-        "platform": "TikTok",
-        "title": "Simo Häyhä",
-        "views": "777,700",
-        "likes": "142,400",
-        "posted": "2026-12-30 15:55",
-        "vsMedian": "1.10x",
-        "url": "https://www.tiktok.com/@plmadafaka/video/7725082731650108694"
-      },
-      {
-        "account": "@supreme_scenes",
-        "platform": "TikTok",
-        "title": "The story of Blanche Monnier",
-        "views": "424,700",
-        "likes": "62,600",
-        "posted": "2026-12-29 13:48",
-        "vsMedian": "1.06x",
-        "url": "https://www.tiktok.com/@supreme_scenes/video/7724799736754081038"
       },
       {
         "account": "@supreme_scenes",
         "platform": "TikTok",
         "title": "He’s a hero!",
-        "views": "404,500",
-        "likes": "63,400",
+        "views": "444,600",
+        "likes": "69,300",
         "posted": "2026-12-30 10:05",
-        "vsMedian": "1.01x",
+        "vsMedian": "1.09x",
         "url": "https://www.tiktok.com/@supreme_scenes/video/7725113316745415949"
       },
       {
-        "account": "@hardesthistory",
-        "platform": "YouTube",
-        "title": "Winged Hussar POV: We RAN AWAY. It Was A TRAP",
-        "views": "116,578",
-        "likes": "4,923",
-        "posted": "2026-12-31 08:00",
-        "vsMedian": "0.91x",
-        "url": "https://www.youtube.com/shorts/eQBZ_XUScIc"
+        "account": "@plmadafaka",
+        "platform": "TikTok",
+        "title": "Grace Fryer, Radium Girls",
+        "views": "757,500",
+        "likes": "92,700",
+        "posted": "2026-12-30 09:55",
+        "vsMedian": "1.00x",
+        "url": "https://www.tiktok.com/@plmadafaka/video/7725080576423660802"
       },
       {
-        "account": "@hardesthistory",
-        "platform": "YouTube",
-        "title": "Stalin Freed ONE Prisoner. He Got 115,000 Out",
-        "views": "73,021",
-        "likes": "2,445",
-        "posted": "2026-12-31 16:00",
-        "vsMedian": "0.57x",
-        "url": "https://www.youtube.com/shorts/Bu9pQYtIP7Y"
+        "account": "@plmadafaka",
+        "platform": "TikTok",
+        "title": "Tadeusz Pietrzykowski",
+        "views": "468,500",
+        "likes": "52,000",
+        "posted": "2027-01-01 16:00",
+        "vsMedian": "0.62x",
+        "url": "https://www.tiktok.com/@plmadafaka/video/7725934613662534934"
       },
       {
         "account": "@thatbritishguy10",
         "platform": "TikTok",
-        "title": "How do you get hundreds of planes into a country without its radar seeing them?",
-        "views": "135,500",
-        "likes": "9,565",
-        "posted": "2026-12-31 09:00",
-        "vsMedian": "0.47x",
-        "url": "https://www.tiktok.com/@thatbritishguy10/video/7725068696770710806"
-      },
-      {
-        "account": "@thatbritishguy10",
-        "platform": "TikTok",
-        "title": "How do fighter jets refuel mid air?",
-        "views": "129,000",
-        "likes": "10,300",
-        "posted": "2026-12-31 14:30",
-        "vsMedian": "0.45x",
-        "url": "https://www.tiktok.com/@thatbritishguy10/video/7725445785847991574"
+        "title": "How did an enemy jet land at an American base without anyone stopping it?",
+        "views": "119,700",
+        "likes": "9,769",
+        "posted": "2027-01-01 08:24",
+        "vsMedian": "0.55x",
+        "url": "https://www.tiktok.com/@thatbritishguy10/video/7725829535215684886"
       },
       {
         "account": "@hardesthistory",
         "platform": "YouTube",
-        "title": "The Nazis Offered 5 MILLION for This Woman",
-        "views": "56,318",
-        "likes": "5,957",
-        "posted": "2026-12-31 20:00",
-        "vsMedian": "0.44x",
-        "url": "https://www.youtube.com/shorts/sfaDweplDdM"
+        "title": "The Boxer Who Fought For Bread In AUSCHWITZ",
+        "views": "70,217",
+        "likes": "3,473",
+        "posted": "2027-01-01 16:00",
+        "vsMedian": "0.52x",
+        "url": "https://www.youtube.com/shorts/amgoVkdRyVo"
       }
     ],
     "accounts": [
       {
         "account": "@supreme_scenes",
-        "medianViews": "401,750",
-        "posts24h": "4",
-        "posts72h": "15",
-        "lastPost": "2026-12-31 18:32"
+        "medianViews": "406,550",
+        "posts24h": "3",
+        "posts72h": "12",
+        "lastPost": "2027-01-01 20:54"
       },
       {
         "account": "@plmadafaka",
-        "medianViews": "706,400",
-        "posts24h": "0",
-        "posts72h": "5",
-        "lastPost": "2026-12-30 20:00"
+        "medianViews": "755,250",
+        "posts24h": "1",
+        "posts72h": "6",
+        "lastPost": "2027-01-01 16:00"
       },
       {
         "account": "@thatbritishguy10",
-        "medianViews": "289,200",
-        "posts24h": "2",
-        "posts72h": "9",
-        "lastPost": "2026-12-31 14:30"
+        "medianViews": "217,800",
+        "posts24h": "1",
+        "posts72h": "8",
+        "lastPost": "2027-01-01 08:24"
       },
       {
         "account": "@bizzarehistory.tv",
         "medianViews": "1,400,000",
         "posts24h": "1",
-        "posts72h": "3",
-        "lastPost": "2026-12-31 10:14"
+        "posts72h": "4",
+        "lastPost": "2027-01-01 09:53"
       },
       {
         "account": "@lorepoly64",
@@ -630,17 +608,17 @@
       },
       {
         "account": "@rollbackanimation",
-        "medianViews": "56,000",
+        "medianViews": "45,200",
         "posts24h": "0",
         "posts72h": "1",
         "lastPost": "2026-12-31 01:06"
       },
       {
         "account": "@hardesthistory",
-        "medianViews": "127,915",
-        "posts24h": "4",
-        "posts72h": "10",
-        "lastPost": "2026-12-31 20:00"
+        "medianViews": "135,139",
+        "posts24h": "2",
+        "posts72h": "8",
+        "lastPost": "2027-01-02 05:59"
       }
     ],
     "songs": [
@@ -690,14 +668,16 @@
         "weight": "10%",
         "bpm": "116",
         "posted": "Nakahama Manjirō",
-        "queued": ""
+        "queued": "Apsley Cherry-Garrard"
       }
     ],
     "bankSize": "71",
     "storiesDone": [
+      "Abbie Burgess",
       "Ada Blackjack",
       "Alexandra David-Néel",
       "Bessie Coleman",
+      "Douglas Corrigan",
       "Elizabeth Whitney Williams",
       "Maria van Reigersberch",
       "Mina Benson Hubbard",
@@ -705,10 +685,11 @@
       "Peter Strelzyk",
       "Poon Lim",
       "Roy Sullivan",
+      "William Buckley",
       "Alexandra David Neel",
-      "Abbie Burgess",
-      "Douglas Corrigan",
-      "William Buckley"
+      "Apsley Cherry-Garrard",
+      "Annie Londonderry",
+      "Peter Burkill"
     ],
     "postingTimes": {
       "supreme_scenes": {
