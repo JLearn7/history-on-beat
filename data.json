@@ -73,6 +73,24 @@
       "size": 8892148
     },
     {
+      "slug": "peter-burkill",
+      "story": "Peter Burkill",
+      "song": "Amostra",
+      "src": "videos/peter-burkill.mp4?v=4b6235342237",
+      "poster": "videos/peter-burkill.jpg?v=4b6235342237",
+      "tiktok": "",
+      "youtube": "",
+      "instagram": "",
+      "status": "ready",
+      "drop": "Jan 3, 2027, 6:15 PM ET",
+      "posted": "",
+      "statusText": "Ready – drops Jan 3, 2027, 6:15 PM ET",
+      "sourceHash": "48ad18e0f43340f63c7c02acc60b4158c9ac2c8bbb88ccd5563624e249b5c617",
+      "encoding": "web-720x1280-9mb-v1",
+      "version": "4b6235342237",
+      "size": 8940395
+    },
+    {
       "slug": "douglas-corrigan",
       "story": "Douglas Corrigan",
       "song": "Imitadora",
@@ -308,7 +326,7 @@
     ]
   },
   "posts": {
-    "updated": "Jan 2, 2027, 9:29 AM ET",
+    "updated": "Jan 2, 2027, 10:53 AM ET",
     "rows": [
       {
         "story": "Douglas Corrigan",
@@ -452,7 +470,7 @@
     ]
   },
   "pipeline": {
-    "updated": "Jan 2, 2027, 9:29 AM ET",
+    "updated": "Jan 2, 2027, 10:53 AM ET",
     "nextDrop": "Jan 2, 2027, 2:15 PM ET",
     "schedule": "Drops daily at 9:15 AM, 2:15 PM and 6:15 PM ET on TikTok, YouTube, Instagram and Facebook.",
     "rows": [
@@ -483,7 +501,7 @@
       {
         "story": "Peter Burkill",
         "song": "Amostra",
-        "stage": "Rendering",
+        "stage": "Ready",
         "drop": "Jan 3, 2027, 6:15 PM ET"
       }
     ]
@@ -495,11 +513,11 @@
     "plan": "Double down on survival and escape stories like Poon Lim and Peter Strelzyk, and keep posting the same video on TikTok, YouTube, and Instagram. Abbie Burgess is worth watching on Instagram and YouTube, but not on TikTok yet. Tomorrow, Jan 2, Douglas Corrigan is next at 9:15 AM ET, then William Buckley at 2:15 PM ET and Maria van Reigersberch at 6:15 PM ET. Elizabeth Whitney Williams and Alexandra David-Néel are still weak on TikTok, so do not treat Amostra or Bailão as winners."
   },
   "problems": {
-    "updated": "Jan 2, 2027, 9:29 AM ET",
+    "updated": "Jan 2, 2027, 10:53 AM ET",
     "items": []
   },
   "research": {
-    "updated": "Jan 2, 2027, 9:29 AM ET",
+    "updated": "Jan 2, 2027, 10:53 AM ET",
     "briefDate": "Jan 2, 2027, 6:11 AM ET",
     "topVideos": [
       {
@@ -813,6 +831,26 @@
       }
     ],
     "videos": [
+      {
+        "slug": "ep05-florida-dacha",
+        "title": "Ep 5: Florida Dacha",
+        "status": "ready",
+        "statusText": "Ready",
+        "added": "2027-01-02T10:53:50-05:00",
+        "posted": "",
+        "posts": {
+          "tiktok": "",
+          "youtube": "",
+          "instagram": "",
+          "facebook": ""
+        },
+        "sourceHash": "bfd5cadce22560062a53eed234d78f444a770f37fdc743ec99a5e7261da6c570",
+        "encoding": "web-720x1280-9mb-v1",
+        "src": "videos/vasya-ep05-florida-dacha.mp4?v=485ae29c8655",
+        "poster": "videos/vasya-ep05-florida-dacha.jpg?v=485ae29c8655",
+        "version": "485ae29c8655",
+        "size": 9053029
+      },
       {
         "slug": "ep04-endless-toast",
         "title": "Ep 4: The Endless Toast",
